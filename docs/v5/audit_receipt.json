@@ -1,48 +1,49 @@
 {
   "status": "pass",
-  "source_release": "system1_v5_liquid12_2026-11-17",
-  "source_manifest_sha256": "53f01bc5721b7d9d06bff6adbc2dfc24773bb02a1449b7c26af27fde26ef7913",
-  "base_models_retained": 46,
+  "source_release": "system1_v5_baseten_ms_deepseek_2026-11-22",
+  "source_manifest_sha256": "7c9fea618219162c329b32bf304fd2dc93dafc62a23772598679c931d5432d69",
+  "base_models_retained": 50,
   "models_added": [
-    "bison1",
-    "groundhog1",
-    "microsoft_decision11",
-    "reference_deepseek41_flash1017"
+    "liquid13_ultra"
   ],
   "questions": 1456,
   "categories": 43,
-  "measured_configurations": 50,
+  "screen_models": [
+    "lingdt_fast10"
+  ],
+  "screen_records": 100,
+  "measured_configurations": 51,
   "main_configurations": 36,
   "below_cutoff_configurations": 6,
-  "superseded_configurations": 8,
-  "individual_timing_records": 72800,
-  "individual_cost_records": 72800,
-  "individual_correctness_records": 72800,
+  "superseded_configurations": 9,
+  "individual_timing_records": 74256,
+  "individual_cost_records": 74256,
+  "individual_correctness_records": 74256,
   "prior_primary_rows_and_objects_unchanged": true,
   "csv_append_proofs": {
     "timing_evidence.csv.gz": {
-      "original_rows": 66976,
-      "appended_rows": 5824,
+      "original_rows": 72800,
+      "appended_rows": 1456,
       "old_csv_bytes_exact_prefix": true,
-      "original_uncompressed_sha256": "b0231c953d256373e3ca24b61c4b543391a44b0547d4673940014279eeb0a602"
+      "original_uncompressed_sha256": "01eecaed31c965e159713144cca9668f05c2b099c2b617f0f387ea977abbe0d0"
     },
     "cost_evidence.csv.gz": {
-      "original_rows": 66976,
-      "appended_rows": 5824,
+      "original_rows": 72800,
+      "appended_rows": 1456,
       "old_csv_bytes_exact_prefix": true,
-      "original_uncompressed_sha256": "7404a09444ebd71096da90f30e38fa4c63f095949a05ed5d7c346a7cdf6c7801"
+      "original_uncompressed_sha256": "fe2f3c87dcfad1a798ddcece885e69a71ff1a9f81b35c809850b3aba3028de97"
     },
     "correctness_evidence.csv.gz": {
-      "original_rows": 66976,
-      "appended_rows": 5824,
+      "original_rows": 72800,
+      "appended_rows": 1456,
       "old_csv_bytes_exact_prefix": true,
-      "original_uncompressed_sha256": "9d81af8188f9b7a12c35bf6fae96833cd739220b54f6453a5dcae6bfc7fffed9"
+      "original_uncompressed_sha256": "c27091cf7598b1918855ca502c3ffceb1fc08c2a61db20a33e1227b22566ddd6"
     },
     "all_category_scores.csv": {
-      "original_rows": 1978,
-      "appended_rows": 172,
+      "original_rows": 2150,
+      "appended_rows": 43,
       "old_csv_bytes_exact_prefix": true,
-      "original_uncompressed_sha256": "0c4c75a8bd4a713bbc2d0b048960214b1f72907067afd3a4041013c14686863b"
+      "original_uncompressed_sha256": "82bdd433e545b4a133aa4c25847af10acdd727e99b8dbda33984260108638771"
     }
   },
   "unchanged_files_sha256": {
@@ -65,6 +66,7 @@
     "liquid12_model_audits.json": "0ae65a333a61e648a6a6ff7be83cb6a6cae7b283b8a8d4b47ffdfcda5f534caa",
     "liquid12_ultra_FINAL_ANALYSIS.json": "e1038192ed64ae9c16a822c996fc1ca7edb181ec088d5a10735db6fa2bb4fd07",
     "d3_flash_usage_evidence.csv.gz": "1b84e889fc61f23e82eb352c694e08691d6e535b7a214eef8cddd5a74d6a7b9e",
+    "nov22_usage_evidence.csv.gz": "9be822ab635bfaccada6e7fe92c20c2e85f29a56c9d1c3296501b1a26e60314a",
     "pplx_version_comparison.json": "af0e1164d2dc5e49566e513d8f9d5f4d839b7938fa08b0fb2b008fa9dc299ad1",
     "d3_flash_hardware.json": "7da444040f33db19f20dd73613fbd74be8fcf493c72fe73e1ac85c8765f11895",
     "HOSTED_REFRESH_NOTES.md": "f8dd36867b79e444b89e656a47b9cae05f6cd865e50b06ed5912f2b0085e1db0",
@@ -74,6 +76,7 @@
     "fx_receipt.json": "250bc63fb5679abac870132c4490129b91e28dcea06f81b88029e596cc8e14f5",
     "luna_partial_category_scores.csv": "6b05943004f54a090b05e13c72b6c0c7e05787034d69f08608b4d1765af52c9a",
     "singvl_model_audit.json": "5ed06745c705ea8d1b2a4c6f0b849036b8aa7b55e78c9fe17cb13924ed0296a7",
+    "nov22_paired_comparisons.json": "bb3544a5016dee0cf56977ecd6bfbd6805573b0f26ddf722de7474cc3a27caa5",
     "asus_native_screen_audit.json": "978252cc5b33314b64eab29f7b141621632a202a4e2853786736d495f97675f7",
     "REAX_TERRA_COMPARISON.md": "546c7e281175b9030e109dccb8e6fca3ce3e019634024fde12b2a6bf9e2c1276",
     "hosted_model_audits.json": "65036770a21d3480065a3e134240c24a57fd63313c47a801bf5534e66d629f69",
@@ -85,6 +88,7 @@
     "asus_native_screen_profiles.json": "b941e3690b0f489eb2b5bf859d3f871290685e78ab0cd3937bcf693290c61e22",
     "parent_drex_audit_receipt.json": "a6d1cc15e1a9e98f1ff322782525e6384069ecb154887f9bf2a0b5a8b7bdff8c",
     "PROJECT_LICENSE_MIT.txt": "c0bbb612283a2743d755831b475fd0df6f92873fbdfad80b78f3cb52f3e898d3",
+    "nov22_model_audits.json": "82a4f145bf9a001924440c89b9836292047056f7262004e597d4553eee522c6f",
     "nimble_subq_model_audits.json": "77ff2fb36c58c3578e6d0a088375da3ca5d24e86a03e81aba17e355429c8d10c",
     "NIMBLE_SUBQ_NOTES.md": "b1c376984687350aeb1f66855df20d2c7310d82ff07a776d64b195ea1d49ec3d",
     "DREX_VERSION_NOTES.md": "da4d4ff9c966f17eac8199faae59d2f64fbb620cbb289531423f8f545c5b6a8b",
@@ -92,6 +96,7 @@
     "drex_transport_phases.json": "3e14e5d3517447ca8619a6d127c10989e2c1e4b1d83db2117c89c4d932ce8aed",
     "nimble_version_comparison.json": "5e80e13868cc7c9b9c1e9c4e572179c6789f328811b8898ba468365cbf3f2042",
     "liquid12_usage_evidence.csv.gz": "76b8a2296107f5cadebce8535fc53587942793d6b0208922999fcc4cef00187e",
+    "parent_liquid12_audit_receipt.json": "80b7af9dfaa2abc8644809e531f99ae3fcb7d0720ab17cbe41e6980989ca1ece",
     "singvl_usage_evidence.csv.gz": "7243109271f96ecc06c7b3aa9f4fe8673d5f151aa16a8ae3373241a94eccd327",
     "liquid12_STRENGTHS_WEAKNESSES.json": "96b7da085c4a26e9894c1a8172f41acf98c0333f46e140a932e3d1020d421505",
     "parent_hosted_audit_receipt.json": "25070337896faa1f011a4b6d461502aec99a0fccda0859f7b6c587206162d758",
@@ -110,6 +115,7 @@
     "selection_provenance.json": "beeae83a7133e47542098d78cfb50ffe43dc88ec912895aa80cf4ade38ca1788",
     "baseline_v5_audit_receipt.json": "177c690eeb6f1f33cebb23d57306c709127527598a237b76f361ba823585d1a7",
     "hosted_refresh_usage_evidence.csv.gz": "ce006db42d85fc27941325f6b7dc5c86c83a07ca56596ef4b8256d4d20516c39",
+    "parent_liquid12_manifest.json": "53f01bc5721b7d9d06bff6adbc2dfc24773bb02a1449b7c26af27fde26ef7913",
     "nimble_subq_usage_evidence.csv.gz": "14723326c48307c2bc5dcd0880fe2c1bb18f2f599acf147595e30aca14633e1c",
     "gemini_decision1_model_audit.json": "dd217e62e222d74f6caa4cfe608fd889b4aa2deead4b6108e0d7c0b6ef2fa9d9",
     "asus_native_screen_timing.csv.gz": "34e531a0e98999002cd01729efdbc45755dbb88b181ac7c3d995e4856c3d3c62",
@@ -152,14 +158,46 @@
     "third_party_licenses/MAIQ_MIT_REPOSITORY.txt": "1a16c49e96342ba1a61f33c9c7f2c22cc9c2bcbde47c42e0416b93afdbd3a183",
     "third_party_licenses/AQUA_APACHE-2.0.txt": "189bff4f09eccdbc1790f7a9085ddd031ddf050f27929608fa4ba8a57e14a7c3"
   },
-  "source_measurement_summary_sha256": "1b043c459379d3d226545bab994489e435622947ce3a89340c332d22d14e3c45",
+  "source_measurement_summary_sha256": "f50c1f97b76f21708188207702a390642729b921e80f2fc693c4f867ead64a99",
   "no_scored_retries": true,
   "readiness_excluded": true,
-  "build_code_sha256": "e94eb3cf75a4e02d6a38f2ae1535c8b70752fbae5c36700081df9b24f6af7a50",
-  "approval_sha256": "a9dd8b62ba02d248aa4666203890ba9f238f763e93af1f51a75c46a14919207e",
-  "independent_raw_review_sha256": {
-    "deepseek": "a89fad11c8c87e6751050a73f221c68850ea2f67030a8a7f724f27ddca6b0e63",
-    "native": "e2c16eaa5cf7b1422b6915af57684f506c1693ea5a0fbbe9d9541fd41c7643a3"
-  },
-  "source_matched_results_sha256": "d4a3233b0a5f738866567464464b67fed7bbe95058ea478ca03ae4ac7620adfb"
+  "build_code_sha256": "7e562679fd3fdea544b603f827811395a37049781fa9d937c6c2396a6365aaf7",
+  "approval_sha256": "4521a568479f53639facc4085a42ee7091c8b8b43b53a83acd3d3b4d780415f4",
+  "collection_source_sha256": {
+    "audit.py": "6a9cf5ee050f9c50f2d5e318ea65e1a772350ac18ddebadac5beb7260c778b61",
+    "independent_review/lingdt_final.json": "96c6aa5115b4129a9a6d14597593427bb63fcf540cd9a0e3a68de1b4a987bb16",
+    "independent_review/lingdt_join.json": "85066cc59a18a24811bfc62c6c841d554a4dd8caf01fa717eca1ee1b8a8978ed",
+    "independent_review/liquid_final.json": "0cfece39e19e003c16103c7149e081dd83e9d14b6bb6a9470e60a1957e7d3f31",
+    "independent_review/liquid_join.json": "f79e79b06131168432d6c4ba9e0fbf8419f16db17f29b9f8b2ad18f7bf6a23ca",
+    "lingdt_fast10/SCREEN_COMPLETE.json": "7cc07c1d2e400b5fad5e1997d6a668f7327129b7e2296f1983e7179ab7226318",
+    "lingdt_fast10/audit_summary.json": "5a67aaa44deb69b5c6e079e08960fd16ce3442ecf53c8793ecf0102162ce054e",
+    "lingdt_fast10/endpoint_after.json": "c68c2b06688d7928f2ac9c6bf960fb1fd5ab2c71f2444eec1007b22906c59a26",
+    "lingdt_fast10/endpoint_before.json": "986220ebdce7b55ea6b7d55ae2bc6a434c133f5d0488f69e6a5728756469ce3a",
+    "lingdt_fast10/item_evidence.jsonl": "ef26c1f362de569fbfc558a932ab1aaba2fec53eb3efd2f9dd8f46fbbcc70730",
+    "lingdt_fast10/manifest.json": "d291cfe28727b1209938a27203c3e751c2edf43c59da18902501457d843f66af",
+    "lingdt_fast10/quota_after_screen.json": "fb70dd3374d8a0993205a2473842bc7e91362492ff537d4c0a51ebf60b1f4705",
+    "lingdt_fast10/readiness.json": "78404da8bc5e494069baf75246991198345427b685f64179d7c96434f6132939",
+    "lingdt_fast10/screen_matched_results.json": "58b1bedd667ef7a08403ababb01385e2e9a0c5b114ade3933313eb57945c96b6",
+    "liquid13_ultra/COMPLETE.json": "82c49167e7ec61a31a3765c39a7302ca86832469280036dd5010149bc2dc1404",
+    "liquid13_ultra/CONTINUATION_STOP.json": "75295d131fbc3dd21d34cb5b30bba866f00ade213e912d1ced22517fcb728705",
+    "liquid13_ultra/STOP.json": "c3d0c6ea006e908bc95e6dd1d7572ee16e051d8b43c5692a55429bf818a010de",
+    "liquid13_ultra/audit_summary.json": "059ce99e4cd002306fe55a8266058b4956479c4312b211d2d6ab542b5be88ad4",
+    "liquid13_ultra/continuation_manifest.json": "4d4111e1bdec9c7c2064ed134c51008796b1f62de9cd2cf270a126bc01d36015",
+    "liquid13_ultra/endpoint_after.json": "4b24de2a2c483e1cbc774293e18b87f90bfce2fa00bed007e46f513b116f04fa",
+    "liquid13_ultra/endpoint_before.json": "b794b3aec0cee59795aedfff91550e5ad65bb364384b0d751a2e09181a026284",
+    "liquid13_ultra/item_evidence.jsonl": "cedb6cfab30201c718a7e49f37aec457dc6a91192bbfe96e524f9394c24ecbd9",
+    "liquid13_ultra/manifest.json": "24cf91e3ee843752f594cf15991c00b7ab880fa20a2dc9ba5acbbee95291420d",
+    "liquid13_ultra/rate_limit_pause_0239.json": "8fa42a4b7378ca301af16d0674127b0d46d2090b92380fa3f5b22408500f0eb4",
+    "liquid13_ultra/rate_limit_pause_0269.json": "ef6453592a3ba81d2a68b0549aefd614f7d3ba8b13e45ff4fd8b663ab81a4808",
+    "liquid13_ultra/readiness.json": "d1854601a4628a7e587871adb3781859ebf31e1fe5f2d84263dd57157ecb1d67",
+    "liquid13_ultra/serial_continuation_manifest.json": "6b30118c4b29f50cd6c524ef7fa802a02c40810f508c849bd653bc9cf4376102",
+    "matched.py": "c508bee951294e77951d6b79d60474a945ef402c0261592d0bc864b8fc01bf91",
+    "matched_results.json": "63192a87db517749c8cfa0ba0ecd64e93176b22d7979d3992d33e45482fcb028",
+    "model_results.json": "f50c1f97b76f21708188207702a390642729b921e80f2fc693c4f867ead64a99",
+    "phase_diagnostics.json": "f6dc95bc3fc458c3ee0bb2a507deca329fdc878cca0fe53025c92747baf2bbf5",
+    "runner.py": "344083902dc19540f9712fd9dbcb172706261756b0820cfb07a21128c0b03aba",
+    "runner_lingdt.py": "37a2bae7a468727cf292cb18e197aa09d0557339290a845180681a76c74701ef",
+    "runner_liquid_continue.py": "222a2fd799841805b20029a2ee39f4139813f5f9cc43ed0a157b82374b73b9b0",
+    "runner_liquid_serial.py": "95eb51a365f7e2ca3760871e386754fc0c24e5a031a58def087bdc1b5bd647bd"
+  }
 }

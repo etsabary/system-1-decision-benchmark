@@ -347,5 +347,17 @@ answers. The release validator checks these relationships and the entire dated
 predecessor chain.
 
 ```sh
-python3 scripts/validate_system1_v5_baseten_ms_deepseek_2026_11_22.py results/releases/system1_v5_baseten_ms_deepseek_2026-11-22 results/releases/system1_v5_liquid12_2026-11-17 --mirror docs/v5
+python3 scripts/validate_system1_v5_baseten_ms_deepseek_2026_11_22.py results/releases/system1_v5_baseten_ms_deepseek_2026-11-22 results/releases/system1_v5_liquid12_2026-11-17
+```
+
+## December 3 hosted comparisons
+
+`publish_system1_v5_liquid13_lingdt_2026_12_03.py` renders the audited OpenRouter sessions. The frozen bank contains
+1,456 questions in 43 categories and uses an exact 45% threshold. The validator
+recomputes primary scores, pooled timings, known charges and same-input
+comparisons from the public evidence. Separate screen ledgers carry strict
+probability validation and choice-only diagnostic outcomes.
+
+```sh
+python3 scripts/validate_system1_v5_liquid13_lingdt_2026_12_03.py results/releases/system1_v5_liquid13_lingdt_2026-12-03 results/releases/system1_v5_baseten_ms_deepseek_2026-11-22 --mirror docs/v5
 ```

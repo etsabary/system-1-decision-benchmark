@@ -1,5 +1,5 @@
 {
-  "version": "v5-provisional-baseten-ms-deepseek",
+  "version": "v5-provisional-liquid13-lingdt",
   "questions": 1456,
   "categories": 43,
   "minimum_overall_accuracy": 0.45,
@@ -1780,12 +1780,37 @@
       },
       "new_request_failures": 217,
       "cost_qualification": "1,456 API-reported, 0 tariff estimates, 0 without charge evidence. Known subtotal USD 0.05799740352. Readiness excluded."
+    },
+    "liquid13_ultra": {
+      "model_id": "liquid13_ultra",
+      "label": "Liquid d1.3-ultra",
+      "role": "Hosted native",
+      "configuration": "Liquid through OpenRouter · liquid/d1.3-ultra-20261130 · native Decisions",
+      "n": 1456,
+      "correct": 1030,
+      "accuracy": 0.7074175824175825,
+      "valid": 1450,
+      "coverage": 0.9958791208791209,
+      "answer_accuracy_among_usable": 0.7103448275862069,
+      "accuracy_upper_if_all_unusable_correct": 0.7115384615384616,
+      "macro_category_accuracy": 0.7238889272795087,
+      "mean_ms": 350.772803518379,
+      "median_ms": 226.64979149703868,
+      "p95_ms": 1210.0175627710996,
+      "identity_limit": "liquid/d1.3-ultra-20261130. Precision is unspecified in the provider metadata.",
+      "new_collection_limit": "First attempt on each of the 1,456 frozen inputs. Reported latency pools every attempt including any unsuccessful primary, and readiness stays outside the bank. Collection switched from concurrent workers to serial dispatch after upstream rate limits. All 6 HTTP 429 primaries remain in the denominator. Native usage counters are retained.",
+      "collection_dates_toronto": {
+        "2026-12-03": 1456
+      },
+      "new_request_failures": 6,
+      "cost_qualification": "1,450 API-reported, 0 tariff estimates, 6 without charge evidence. Known subtotal USD 0.028808934. Readiness excluded."
     }
   },
   "ranked_model_ids": [
     "reference_terra61",
     "reax_1_3",
     "reference_sol",
+    "liquid13_ultra",
     "d3_ultra",
     "fastino_glide_v23_bf16",
     "drex_max_v11",
@@ -1793,7 +1818,6 @@
     "bison1",
     "mammoth1",
     "heygen_decision1_turbo_openrouter_20261112",
-    "liquid12_ultra",
     "turion_jev31b",
     "nimble_v41_max",
     "heygen_decision1_openrouter_20261112",
@@ -1838,7 +1862,8 @@
     "liquid_d1",
     "liquid11_decision",
     "liquid_ultra",
-    "microsoft_decision"
+    "microsoft_decision",
+    "liquid12_ultra"
   ],
   "supersession_decisions": [
     {
@@ -1852,6 +1877,12 @@
       "new_model_id": "microsoft_decision11",
       "decision": "supersede_previous_default_configuration",
       "reason": "Full-bank separately measured successor; the preceding measurement remains intact."
+    },
+    {
+      "previous_model_id": "liquid12_ultra",
+      "new_model_id": "liquid13_ultra",
+      "decision": "supersede_previous_default_configuration",
+      "reason": "Full-bank separately measured Ultra successor. The earlier Ultra measurement is archived. Liquid d1.2 standard stays eligible."
     }
   ]
 }
