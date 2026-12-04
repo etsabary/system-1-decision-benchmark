@@ -1,10 +1,10 @@
 # System 1 Decision Benchmark · provisional v5
 
-This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 46 preceding complete configurations retain their recorded answers. The November 22 configurations add full-bank sessions on the same frozen inputs. The complete v4 bank and reports remain unchanged.
+This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 50 preceding complete configurations retain their recorded answers. The December 3 results use those same frozen inputs. The complete v4 bank and reports remain unchanged.
 
-**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. All 46 preceding complete configurations are preserved and the November 22 hosted tests are added; 36 configurations appear in the active graph after the threshold and explicit version-selection decision, with 8 superseded reference(s).
+**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. All 50 preceding complete configurations are preserved alongside the December 3 results; 36 configurations appear in the active graph after the threshold and explicit version-selection decision, with 9 superseded reference(s).
 
-[Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
+[December 3 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec3-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
 
 ## Main comparison
 
@@ -15,6 +15,7 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | GPT-6.1 Terra · no reasoning | 1188/1,456 | 81.59% | 🟥 1,160 ms | 🟥 1,729 ms | 🟥 $0.75733 + ? | 🟥 $0.52014 + ? | 1454/1,456 | 1454 reported; 0 estimates; 0 free-access; 2 no-price/usage |
 | REAX 1.3 · ensemble | 1077/1,456 | 73.97% | 🟧 946 ms | 🟥 1,541 ms | 🟥 $1.14224 FX est. | 🟥 $0.78451 FX est. | 1456/1,456 | EUR 1.0204992 reported (1456 records); 1456 USD FX estimates; 0 unknown |
 | GPT-6 Sol · no reasoning | 1059/1,456 | 72.73% | 🟧 986 ms | 🟥 1,520 ms | 🟥 $1.51532 | 🟥 $1.04074 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
+| Liquid d1.3-ultra | 1030/1,456 | 70.74% | 🟩 227 ms | 🟥 1,210 ms | 🟨 $0.02881 + ? | 🟨 $0.01979 + ? | 1450/1,456 | 1450 reported; 0 estimates; 0 free-access; 6 no-price/usage |
 | D3 Ultra | 1024/1,456 | 70.33% | 🟩 172 ms | 🟨 338 ms | ⬜ Free access + ? | ⬜ Free access + ? | 1456/1,456 | 0 reported; 0 estimates; 1236 free-access; 220 no-price/usage |
 | Fastino GLiDE v2.3 BF16 | 1008/1,456 | 69.23% | 🟩 216 ms | 🟧 530 ms | 🟨 $0.02993 | 🟨 $0.02056 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Drex Max v1.1 · Nace native | 996/1,456 | 68.41% | 🟨 345 ms | 🟨 490 ms | 🟨 $0.02355 + ? | 🟨 $0.01618 + ? | 1454/1,456 | 0 reported; 1454 estimates; 0 free-access; 2 no-price/usage |
@@ -22,7 +23,6 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | Baseten Bison 1 | 980/1,456 | 67.31% | 🟨 280 ms | 🟧 955 ms | 🟥 $0.08062 | 🟥 $0.05537 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Mammoth-1 (latest named alias) | 970/1,456 | 66.62% | 🟩 188 ms | 🟧 727 ms | 🟧 $0.04833 + ? | 🟧 $0.03320 + ? | 1455/1,456 | 0 reported; 511 estimates; 724 free-access; 221 no-price/usage |
 | HeyGen Decision 1 Turbo · preview | 959/1,456 | 65.87% | 🟨 271 ms | 🟧 899 ms | 🟥 $0.13255 | 🟥 $0.09104 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
-| Liquid d1.2-ultra | 956/1,456 | 65.66% | 🟨 270 ms | 🟧 983 ms | 🟨 $0.02893 | 🟨 $0.01987 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Turion Jev 31B | 954/1,456 | 65.52% | 🟧 510 ms | 🟥 1,029 ms | 🟩 $0.00110 + ? | 🟩 $0.00076 + ? | 1455/1,456 | 140 reported; 0 estimates; 0 free-access; 1316 no-price/usage |
 | Nimble v4.1 Max | 950/1,456 | 65.25% | 🟩 193 ms | 🟩 248 ms | 🟨 $0.03104 | 🟨 $0.02132 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | HeyGen Decision 1 · Nov 12 | 937/1,456 | 64.35% | 🟨 340 ms | 🟧 947 ms | 🟥 $0.16276 | 🟥 $0.11178 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
@@ -49,6 +49,32 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | Super Decider | 669/1,456 | 45.95% | 🟩 215 ms | 🟨 263 ms | 🟨 $0.02412 | 🟨 $0.01657 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Perplexity Decider Flash v1.3 · native | 667/1,456 | 45.81% | 🟩 125 ms | 🟩 147 ms | 🟩 $0.00767 | 🟩 $0.00527 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 
+## December 3 hosted comparisons
+
+### Liquid d1.3-ultra
+
+Liquid d1.3-ultra scored 1,030/1,456 (70.74%), with 1,450 usable responses and rank 4/36. The median was 226.65 ms and p95 1,210.02 ms. OpenRouter reported $0.028808934 in charges, with 6 unknown. It scored +74 on the same bank versus d1.2-ultra (956/1,456, 269.87 ms median, 983.44 ms p95 and $0.02893). On the 1,450 commonly usable inputs, the new and older Ultra models scored 1,030 and 953, respectively.
+
+Largest category gains were Quantitative reasoning 82 to 132/200, Information-flow security 23 to 32/36, Scheduling 37 to 46/54.
+
+Largest category drops were Sequential procedures 19 to 14/47, Spatial tracking 24 to 19/35, Recognizing multiple requested actions 34 to 30/34.
+
+Liquid d1.3-ultra replaces d1.2-ultra in the active comparison. The earlier Ultra measurements remain downloadable, and d1.2 standard remains eligible as a separate tier.
+
+All 1,450 usable responses reported zero output tokens.
+
+Liquid used the native OpenRouter Decisions API pinned to Liquid, with liquid/d1.3-ultra resolving to liquid/d1.3-ultra-20261130. Collection dates in Toronto were 2026-12-03. The phases covered attempts 1–215 with 3 workers, 216–224 with 3 workers, 225–1,456 with 1 worker. All 6 upstream HTTP 429 responses stayed in the attempted denominator. Continuations processed only unattempted inputs. Pooled latency includes unsuccessful attempts and excludes pacing pauses between requests. The two versions were measured in separate sessions.
+
+The provider metadata left Liquid's serving precision unspecified.
+
+### LingDT Decision Fast 1.0 free screen
+
+LingDT Decision Fast 1.0 scored 18/100 under the benchmark's strict native response rule, with 61/100 usable. The same responses scored 29/100 when only the choice was scored. 39 responses failed the strict probability-sum tolerance of 10⁻⁶ with deviations consistent with four-decimal rounding. The choice-only score is diagnostic. The 100-input screen has no full-bank score or rank.
+
+Strict scores on the same screen inputs were Liquid d1.2-ultra 62/100, Baseten Bison 1 69/100, StartLux Instant 4B Q8 46/100, Liquid d1.3-ultra 68/100.
+
+The free Ant Digital FP8 route reported $0 across 100 scored requests, with a 1,044.18 ms median and 1,521.33 ms p95. The catalog snapshot was antdigital/lingdt-decision-fast-1.0-20261126:free. The response model field was antdigital/lingdt-decision-fast-1.0-20261126. Readiness requests are excluded from both sessions.
+
 ## November 22 hosted comparisons
 
 4 separate full-bank evaluations use the same 1,456 inputs, 43 categories and 45% cutoff. The new Baseten variants join the comparison alongside Mammoth and Elephant. Microsoft-Decision-1.1 is the new default measurement. The previous Microsoft result remains archival. DeepSeek V4.1 Flash adds an LLM reference via the pinned DeepInfra FP8 route.
@@ -72,6 +98,7 @@ Each native route reported one output-accounting token per usable decision. The 
 The November 22 sessions ran up to three concurrent requests per model and overlapped across models. Latency differences describe the measured sessions and could also reflect concurrency, routing or service load. Individual timing includes unsuccessful primaries. Readiness requests stay outside scored counts and costs. A tariff estimate and an unknown actual charge are different evidence from an API-reported amount.
 
 
+
 ## November 17 snapshot: Liquid d1.2
 
 Two native Liquid versions add 2,912 usable first attempts with no errors, scored retries or client truncation. The frozen bank remains 1,456 questions across 43 categories; exactly 45% requires 656 correct. At the November 17 release, there were 46 complete configurations, with 33 active, six below cutoff and seven superseded. At the user's direction d1.2 replaces d1 and d1.1, while d1.2-ultra replaces d1-ultra. The two new tiers remain concurrent; every older measurement is archived separately from below-cutoff results.
@@ -87,7 +114,6 @@ On the same 1,456 inputs Ultra scored 151 more correct than standard. There were
 New API-reported OpenRouter USD charges cover all 1,456 requests per model: Ultra USD 0.028928760; standard USD 0.01377560. Old Ultra's known USD 0.028907928 has two unknown charges; old d1.1's USD 0.01377218 has one. Those incomplete historical subtotals do not establish a full-bank cost saving. New median/p95 were 269.87/983.44 ms (Ultra) and 224.86/391.23 ms (standard), versus 206.63/482.94 ms and 189.91/529.50 ms previously. Ultra was slower at both measures; standard had a slower median and faster p95. Separate sessions do not isolate model weights as the cause.
 
 Collected November 17 through OpenRouter's native /api/alpha/decisions route pinned to Liquid, with fallbacks disabled. Requested liquid/d1.2-ultra and liquid/d1.2 returned dated snapshots liquid/d1.2-ultra-20261116 and liquid/d1.2-20261116. Precision is unknown; provider declarations do not independently attest immutable weights or generation implementation. Each model retained 18 matching configuration checks. All reported output counters were zero, with no generated reasoning text observed; independent zero-generation attestation is unavailable. Separate readiness charges USD 0.0000021/0.000001 are excluded. Pooled per-item latency includes every primary, including Ultra's 8,560.52 ms request, and excludes idle pacing and pauses; it is not sustained throughput. The fixed bank does not test option-order invariance or the declared long-context limit. Category examples are post hoc and descriptive; all 43 category counts, current competition ranks and leader counts are available. AQuA selection dependence and unresolved MAIQ original human-item rights remain. Source collection-analysis ranks refer to the frozen November 15 cohort; liquid12_current_analysis.json uses the November 17 cohort of 33 active models.
-
 
 ## November 15 snapshot: Nimble and SubQ
 
@@ -110,13 +136,14 @@ Native direct /v1/systemone requested and returned nimble-v4.1-max (Bespoke Labs
 
 
 
+
 ## November 13 sessions: Perplexity v1.3 and HeyGen Decision 1
 
 Four full-bank native hosted sessions add 5,824 first attempts, all usable, with no errors, scored retries or client truncation. The frozen 1,456-question/43-category bank and exact 45% cutoff are unchanged. At that dated release there were 42 complete configurations, 34 active, six below cutoff and two superseded versions. This section describes those November 13 sessions; their current ranks are stated below. Perplexity Decider v1.3 replaces v1.2 in the active comparison under the standing current-version policy; all older measurements and primary records remain unchanged. The new direct route/version/date and cost basis remain separately labelled.
 
 Perplexity Decider v1.3 scored 984/1,456 (67.58%), versus v1.2’s 949; median response time was 215.68 ms versus 245.84 ms. Flash v1.3 scored 667/1,456 (45.81%) at a 124.87 ms median. HeyGen Decision 1 scored 937/1,456 (64.35%) at 340.16 ms, and Turbo preview 959/1,456 (65.87%) at 270.98 ms. Turbo adds 22 correct answers with lower measured median and API-reported cost. The paired HeyGen outcomes were 863 both correct, 74 standard-only, 96 Turbo-only and 423 neither. Both remain distinct native decision models; Turbo is preview, not an ordinary generative LLM reference.
 
-Current active ranks: Perplexity Decider v1.3 · native 7/36, HeyGen Decision 1 Turbo · preview 10/36, HeyGen Decision 1 · Nov 12 14/36, Perplexity Decider Flash v1.3 · native 36/36.
+Current active ranks: Perplexity Decider v1.3 · native 8/36, HeyGen Decision 1 Turbo · preview 11/36, HeyGen Decision 1 · Nov 12 14/36, Perplexity Decider Flash v1.3 · native 36/36.
 
 Perplexity’s native input tariffs of USD 0.02/M (Decider) and 0.01/M (Flash) yield captured estimates of USD 0.01534610 and 0.00767305. All 1,456 primaries per model have estimates, but actual API monetary charges are unreported for all 1,456; they are not reported zero charges. Separate readiness estimates of USD 0.00000194 and 0.00000097 are excluded. HeyGen API-reported charges total USD 0.16275784 standard and 0.13255038 Turbo, with no missing charges; their separate USD 0.00001666 and 0.00001071 readiness charges are excluded. These are session subtotals and captured tariffs, not future price guarantees.
 
@@ -172,7 +199,7 @@ Teal model names indicate hosted decisions, purple local baselines, rose the two
 
 ## Response time and cost
 
-Timings and costs use individual selected primary records. All 46 preceding configurations are unchanged; the November 22 configurations add separately measured sessions. Morph Reflex and REAX 1.3 retain their preceding full-bank sessions. Median and p95 include selected unsuccessful requests; they are never averages of category medians. Monetary amounts are selected-record charges or estimates, not guaranteed future prices.
+Timings and costs use individual selected primary records. All 50 preceding configurations are unchanged; the December 3 sessions have separate evidence. Morph Reflex and REAX 1.3 retain their preceding full-bank sessions. Median and p95 include selected unsuccessful requests; they are never averages of category medians. Monetary amounts are selected-record charges or estimates, not guaranteed future prices.
 
 Morph Reflex’s selected 1,456 primaries have API-reported USD charges of $0.032662362. REAX 1.3 reports EUR 1.0204992 across 1456 selected primaries. Its USD $1.14224475456 comparison is an FX estimate, using EUR 1 = USD 1.1193 from the ECB reference rate dated 2026-11-09. The converted USD amount was not reported by the provider. Exact native EUR nanos, conversion records and the captured rate receipt are downloadable. Readiness calls and other unscored requests remain outside these totals.
 
@@ -267,6 +294,7 @@ Initial model loading, synthetic readiness and oversize checks, earlier 2,048-co
 
 
 
+
 ## Below the 45% cutoff
 
 V5 uses the retained 1,456-question bank and 45% cutoff. Historical v4 scores below use its original 2,157 questions and former 62% cutoff.
@@ -290,6 +318,7 @@ Version replacement is separate from the 45% cutoff. All measurements and record
 - **Liquid d1.1: 777/1,456 (53.37%)**; median/p95 190/529 ms; known cost $0.01377 + ?. Superseded by the separately tested native version, not below cutoff.
 - **Liquid d1-ultra: 942/1,456 (64.70%)**; median/p95 207/483 ms; known cost $0.02891 + ?. Superseded by the separately tested native version, not below cutoff.
 - **Microsoft-Decision-1: 637/1,456 (43.75%)**; median/p95 284/790 ms; known cost $0.03001. Superseded by the separately tested native version, not below cutoff.
+- **Liquid d1.2-ultra: 956/1,456 (65.66%)**; median/p95 270/983 ms; known cost $0.02893. Superseded by the separately tested native version, not below cutoff.
 
 ## Historical v4 exploratory screens
 
@@ -396,6 +425,13 @@ Ranks in archived collection notes and release-time analysis files describe thei
 - [November 22 per-item usage and route evidence](nov22_usage_evidence.csv.gz)
 - [November 22 matched model outcomes](nov22_paired_comparisons.json)
 - [Frozen November 17 manifest](parent_liquid12_manifest.json)
+- [Screen summaries and matched comparisons](dec3_screen_summary.json)
+- [Per-item screen evidence](dec3_screen_evidence.csv.gz)
+- [Full-bank model audit](dec3_model_audits.json)
+- [Per-item full-bank usage evidence](dec3_usage_evidence.csv.gz)
+- [Full-bank paired comparisons](dec3_paired_comparisons.json)
+- [Preserved November 22 release manifest](parent_nov22_manifest.json)
+- [Preserved November 22 audit receipt](parent_nov22_audit_receipt.json)
 - [Liquid version tradeoffs and collection limits](LIQUID12_NOTES.md)
 - [Two native first-primary audits](liquid12_model_audits.json)
 - [Native usage, reported USD and source hashes](liquid12_usage_evidence.csv.gz)
@@ -414,6 +450,6 @@ Ranks in archived collection notes and release-time analysis files describe thei
 The [scripts/](https://github.com/etsabary/system-1-decision-benchmark/blob/main/scripts/README.md) support offline validation without credentials. The [preceding hosted v5 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v5_hosted_2026-11-09/report.html), [initial v5 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v5_provisional_2026-11-09/report.html), [full v4 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v4_openai_2026-11-06/report.html), [v3](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v3_presentation_2026-11-01/report.html) and [v2](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v2_presentation_2026-11-01/report.html) remain unchanged. Model-selected choices and the gold scoring key remain private.
 
 ```sh
-python3 scripts/validate_system1_v5_baseten_ms_deepseek_2026_11_22.py results/releases/system1_v5_baseten_ms_deepseek_2026-11-22 results/releases/system1_v5_liquid12_2026-11-17
+python3 scripts/validate_system1_v5_liquid13_lingdt_2026_12_03.py results/releases/system1_v5_liquid13_lingdt_2026-12-03 results/releases/system1_v5_baseten_ms_deepseek_2026-11-22 --mirror docs/v5
 python3 scripts/validate_october21_release.py
 ```

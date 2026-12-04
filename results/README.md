@@ -2,11 +2,12 @@
 
 ## Current: provisional System 1 Decision Benchmark v5
 
-[1,456 questions across 43 categories](releases/system1_v5_baseten_ms_deepseek_2026-11-22/report.html), with **36 qualifying configurations at exactly 45%** and **50 complete configurations**. Baseten Bison 1 scored 980/1,456 (67.31%). Baseten Groundhog 1 scored 824/1,456 (56.59%). Microsoft-Decision-1.1 scored 827/1,456 (56.80%). DeepSeek V4.1 Flash 1017 · reasoning off scored 528/1,456 (36.26%).
+[1,456 questions across 43 categories](releases/system1_v5_liquid13_lingdt_2026-12-03/report.html), with **36 qualifying configurations at exactly 45%** and **51 complete configurations**. Liquid d1.3-ultra scored 1,030/1,456 (70.74%). LingDT Fast scored 18/100 on a separate screen.
 
-All 46 preceding model and cost records and the first 66,976 records of each main timing, cost and correctness ledger are preserved.
+The first 72,800 records of each main timing, cost and correctness ledger and all 50 preceding model and cost summaries are preserved.
 
-- [Scores](releases/system1_v5_baseten_ms_deepseek_2026-11-22/statistics.json), [category results](releases/system1_v5_baseten_ms_deepseek_2026-11-22/all_category_scores.csv), [cost evidence](releases/system1_v5_baseten_ms_deepseek_2026-11-22/cost_statistics.json) and [matched model comparisons](releases/system1_v5_baseten_ms_deepseek_2026-11-22/nov22_paired_comparisons.json).
+- [December 3 results](releases/system1_v5_liquid13_lingdt_2026-12-03/report.html#dec3-update), [scores](releases/system1_v5_liquid13_lingdt_2026-12-03/statistics.json), [category results](releases/system1_v5_liquid13_lingdt_2026-12-03/all_category_scores.csv), [cost evidence](releases/system1_v5_liquid13_lingdt_2026-12-03/cost_statistics.json) and [screen evidence](releases/system1_v5_liquid13_lingdt_2026-12-03/dec3_screen_summary.json).
+- [Preserved November 22 hosted release](releases/system1_v5_baseten_ms_deepseek_2026-11-22/README_V5.md).
 - [Preserved November 17 Liquid release](releases/system1_v5_liquid12_2026-11-17/README_V5.md).
 - [Preserved v5 before Liquid replacements](releases/system1_v5_nimble_subq_2026-11-15/README_V5.md). All preceding measurements remain unchanged.
 
