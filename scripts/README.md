@@ -359,5 +359,16 @@ comparisons from the public evidence. Separate screen ledgers carry strict
 probability validation and choice-only diagnostic outcomes.
 
 ```sh
-python3 scripts/validate_system1_v5_liquid13_lingdt_2026_12_03.py results/releases/system1_v5_liquid13_lingdt_2026-12-03 results/releases/system1_v5_baseten_ms_deepseek_2026-11-22 --mirror docs/v5
+python3 scripts/validate_system1_v5_liquid13_lingdt_2026_12_03.py results/releases/system1_v5_liquid13_lingdt_2026-12-03 results/releases/system1_v5_baseten_ms_deepseek_2026-11-22
+```
+
+## December 11 hosted comparisons
+
+`publish_system1_v5_snap13_drex12_2026_12_11.py` renders the SubQ Snap 1.3 and Drex Max v1.2 direct SystemOne sessions.
+The validator checks the frozen 1,456 questions, exact 45% threshold, original
+ledgers and historical screens, pooled timings, item-level cost qualifications,
+and matched version and category outcomes. These scripts run offline.
+
+```sh
+python3 scripts/validate_system1_v5_snap13_drex12_2026_12_11.py results/releases/system1_v5_snap13_drex12_2026-12-11 results/releases/system1_v5_liquid13_lingdt_2026-12-03 --mirror docs/v5
 ```

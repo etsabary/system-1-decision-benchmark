@@ -1,5 +1,5 @@
 {
-  "version": "v5-provisional-liquid13-lingdt",
+  "version": "v5-provisional-snap13-drex12",
   "questions": 1456,
   "categories": 43,
   "minimum_overall_accuracy": 0.45,
@@ -1804,6 +1804,54 @@
       },
       "new_request_failures": 6,
       "cost_qualification": "1,450 API-reported, 0 tariff estimates, 6 without charge evidence. Known subtotal USD 0.028808934. Readiness excluded."
+    },
+    "subq_snap13": {
+      "model_id": "subq_snap13",
+      "label": "SubQ Snap 1.3",
+      "role": "Hosted native",
+      "configuration": "Subquadratic direct · subq-snap-1.3 · native SystemOne",
+      "n": 1456,
+      "correct": 947,
+      "accuracy": 0.6504120879120879,
+      "valid": 1456,
+      "coverage": 1.0,
+      "answer_accuracy_among_usable": 0.6504120879120879,
+      "accuracy_upper_if_all_unusable_correct": 0.6504120879120879,
+      "macro_category_accuracy": 0.7043019413807556,
+      "mean_ms": 362.3649174442857,
+      "median_ms": 306.9226455008902,
+      "p95_ms": 749.4199170032516,
+      "identity_limit": "The direct provider returned subq-snap-1.3 on its version-specific route. Hosted precision and weight identity were not independently established.",
+      "new_collection_limit": "One serial first attempt per frozen input. Pooled complete-response timings include failed requests and exclude pacing and synthetic readiness. Native output counters are preserved.",
+      "collection_dates_toronto": {
+        "2026-12-11": 1456
+      },
+      "new_request_failures": 0,
+      "cost_qualification": "0 reported request charges, 0 tariff estimates, 1,456 with no priced evidence. Readiness excluded."
+    },
+    "drex_max_v12": {
+      "model_id": "drex_max_v12",
+      "label": "Drex Max v1.2",
+      "role": "Hosted native",
+      "configuration": "Nace direct · drex-max-v1.2 · native SystemOne",
+      "n": 1456,
+      "correct": 1000,
+      "accuracy": 0.6868131868131868,
+      "valid": 1456,
+      "coverage": 1.0,
+      "answer_accuracy_among_usable": 0.6868131868131868,
+      "accuracy_upper_if_all_unusable_correct": 0.6868131868131868,
+      "macro_category_accuracy": 0.7297306856969558,
+      "mean_ms": 350.07340401234916,
+      "median_ms": 335.4490835008619,
+      "p95_ms": 465.0670932514913,
+      "identity_limit": "The direct provider returned drex-max-v1.2 on its version-specific route. Hosted precision and weight identity were not independently established.",
+      "new_collection_limit": "One serial first attempt per frozen input. Pooled complete-response timings include failed requests and exclude pacing and synthetic readiness. Native output counters are preserved.",
+      "collection_dates_toronto": {
+        "2026-12-11": 1456
+      },
+      "new_request_failures": 0,
+      "cost_qualification": "0 reported request charges, 1,456 tariff estimates, 0 with no priced evidence. Readiness excluded."
     }
   },
   "ranked_model_ids": [
@@ -1813,15 +1861,15 @@
     "liquid13_ultra",
     "d3_ultra",
     "fastino_glide_v23_bf16",
-    "drex_max_v11",
+    "drex_max_v12",
     "pplx_decider13_native_20261112",
     "bison1",
     "mammoth1",
     "heygen_decision1_turbo_openrouter_20261112",
     "turion_jev31b",
     "nimble_v41_max",
+    "subq_snap13",
     "heygen_decision1_openrouter_20261112",
-    "subq_snap12",
     "amos_large",
     "reference_sonnet",
     "kettei_fat",
@@ -1863,7 +1911,9 @@
     "liquid11_decision",
     "liquid_ultra",
     "microsoft_decision",
-    "liquid12_ultra"
+    "liquid12_ultra",
+    "subq_snap12",
+    "drex_max_v11"
   ],
   "supersession_decisions": [
     {
@@ -1883,6 +1933,18 @@
       "new_model_id": "liquid13_ultra",
       "decision": "supersede_previous_default_configuration",
       "reason": "Full-bank separately measured Ultra successor. The earlier Ultra measurement is archived. Liquid d1.2 standard stays eligible."
+    },
+    {
+      "previous_model_id": "subq_snap12",
+      "new_model_id": "subq_snap13",
+      "decision": "supersede_previous_default_configuration",
+      "reason": "SubQ retired Snap 1.2 and redirects it to Snap 1.3. The measured new default gains 20 correct answers, with higher median and p95 latency in these runs."
+    },
+    {
+      "previous_model_id": "drex_max_v11",
+      "new_model_id": "drex_max_v12",
+      "decision": "supersede_previous_default_configuration",
+      "reason": "Nace retired native v1.1 and its catalogue redirects the old ID to v1.2. The measured new default gains four correct answers and lowers median and p95 latency, with a higher input tariff."
     }
   ]
 }

@@ -2,11 +2,12 @@
 
 ## Current: provisional System 1 Decision Benchmark v5
 
-[1,456 questions across 43 categories](releases/system1_v5_liquid13_lingdt_2026-12-03/report.html), with **36 qualifying configurations at exactly 45%** and **51 complete configurations**. Liquid d1.3-ultra scored 1,030/1,456 (70.74%). LingDT Fast scored 18/100 on a separate screen.
+[1,456 questions across 43 categories](releases/system1_v5_snap13_drex12_2026-12-11/report.html), with **36 qualifying configurations at exactly 45%** and **53 complete configurations**. SubQ Snap 1.3 scored 947/1,456 (65.04%). Drex Max v1.2 scored 1,000/1,456 (68.68%).
 
-The first 72,800 records of each main timing, cost and correctness ledger and all 50 preceding model and cost summaries are preserved.
+The first 74,256 records of each main timing, cost and correctness ledger and all 51 preceding model and cost summaries are preserved.
 
-- [December 3 results](releases/system1_v5_liquid13_lingdt_2026-12-03/report.html#dec3-update), [scores](releases/system1_v5_liquid13_lingdt_2026-12-03/statistics.json), [category results](releases/system1_v5_liquid13_lingdt_2026-12-03/all_category_scores.csv), [cost evidence](releases/system1_v5_liquid13_lingdt_2026-12-03/cost_statistics.json) and [screen evidence](releases/system1_v5_liquid13_lingdt_2026-12-03/dec3_screen_summary.json).
+- [December 11 results](releases/system1_v5_snap13_drex12_2026-12-11/report.html#dec11-update), [scores](releases/system1_v5_snap13_drex12_2026-12-11/statistics.json), [category results](releases/system1_v5_snap13_drex12_2026-12-11/all_category_scores.csv), [cost evidence](releases/system1_v5_snap13_drex12_2026-12-11/cost_statistics.json) and [paired comparisons](releases/system1_v5_snap13_drex12_2026-12-11/dec11_paired_comparisons.json).
+- [Preserved December 3 hosted release and LingDT screen](releases/system1_v5_liquid13_lingdt_2026-12-03/README_V5.md).
 - [Preserved November 22 hosted release](releases/system1_v5_baseten_ms_deepseek_2026-11-22/README_V5.md).
 - [Preserved November 17 Liquid release](releases/system1_v5_liquid12_2026-11-17/README_V5.md).
 - [Preserved v5 before Liquid replacements](releases/system1_v5_nimble_subq_2026-11-15/README_V5.md). All preceding measurements remain unchanged.
