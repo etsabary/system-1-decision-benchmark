@@ -1,6 +1,6 @@
 # Historical initial v5 selection notes only
 
-The original body below describes the initial 32-configuration, 26-model provisional v5 recalculation and its reuse-only inference scope. This dated successor has 51 complete configurations and 36 active graph models. It preserves all earlier sessions and adds separately audited December 3 results. The 1,456-question bank, original removal cohort and 45% cutoff are unchanged. See [DREX_VERSION_NOTES.md](DREX_VERSION_NOTES.md), [prior hosted-session notes](HOSTED_MODEL_NOTES.md) and [current results](statistics.json) for the applicable versions and scopes. The original selection-note body follows as historical provenance.
+The original body below describes the initial 32-configuration, 26-model provisional v5 recalculation and its reuse-only inference scope. This dated successor has 53 complete configurations and 36 active graph models. It preserves all earlier sessions and adds separately audited December 11 results. The 1,456-question bank, original removal cohort and 45% cutoff are unchanged. See [DREX_VERSION_NOTES.md](DREX_VERSION_NOTES.md), [prior hosted-session notes](HOSTED_MODEL_NOTES.md) and [current results](statistics.json) for the applicable versions and scopes. The original selection-note body follows as historical provenance.
 
 ---
 

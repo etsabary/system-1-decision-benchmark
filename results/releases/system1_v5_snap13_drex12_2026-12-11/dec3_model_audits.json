@@ -1,0 +1,88 @@
+{
+  "liquid13_ultra": {
+    "n": 1456,
+    "correct": 1030,
+    "usable": 1450,
+    "mean_ms": 350.772803518379,
+    "median_ms": 226.64979149703868,
+    "p95_ms": 1210.0175627710996,
+    "first_primaries_only": true,
+    "scored_retries": 0,
+    "requested_model": "liquid/d1.3-ultra",
+    "declared_snapshot": "liquid/d1.3-ultra-20261130",
+    "provider": "Liquid",
+    "provider_tag": "liquid",
+    "route": "https://openrouter.ai/api/alpha/decisions",
+    "precision": "unknown",
+    "statuses": {
+      "ok": 1450,
+      "http_failure": 6
+    },
+    "returned_model_counts": {
+      "liquid/d1.3-ultra-20261130": 1450
+    },
+    "collection_phases": [
+      {
+        "first_sequence": 1,
+        "workers": 3,
+        "minimum_worker_start_gap_s": 0.4,
+        "manifest_sha256": "24cf91e3ee843752f594cf15991c00b7ab880fa20a2dc9ba5acbbee95291420d",
+        "last_sequence": 215,
+        "http_429_count": 3,
+        "mean_ms": 412.17858915022293,
+        "median_ms": 223.80691702710465,
+        "p95_ms": 1410.8933251234696
+      },
+      {
+        "first_sequence": 216,
+        "workers": 3,
+        "minimum_worker_start_gap_s": 1.2,
+        "manifest_sha256": "4d4111e1bdec9c7c2064ed134c51008796b1f62de9cd2cf270a126bc01d36015",
+        "last_sequence": 224,
+        "http_429_count": 1,
+        "mean_ms": 202.82667133465617,
+        "median_ms": 203.86454102117568,
+        "p95_ms": 246.84580019675195
+      },
+      {
+        "first_sequence": 225,
+        "workers": 1,
+        "minimum_worker_start_gap_s": 1.0,
+        "manifest_sha256": "6b30118c4b29f50cd6c524ef7fa802a02c40810f508c849bd653bc9cf4376102",
+        "last_sequence": 1456,
+        "http_429_count": 2,
+        "mean_ms": 341.137471764164,
+        "median_ms": 227.08810397307388,
+        "p95_ms": 1167.4038999946788
+      }
+    ],
+    "invalid_finish_reasons": {},
+    "readiness_sha256": "d1854601a4628a7e587871adb3781859ebf31e1fe5f2d84263dd57157ecb1d67",
+    "run_manifest_sha256": "24cf91e3ee843752f594cf15991c00b7ab880fa20a2dc9ba5acbbee95291420d",
+    "collection_dates_toronto": {
+      "2026-12-03": 1456
+    },
+    "source_item_evidence_sha256": "cedb6cfab30201c718a7e49f37aec457dc6a91192bbfe96e524f9394c24ecbd9",
+    "readiness_excluded": true,
+    "cost_summary": {
+      "model_id": "liquid13_ultra",
+      "n": 1456,
+      "reported_count": 1450,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 6,
+      "local_unmeasured_count": 0,
+      "reported_subtotal_usd": "0.028808934",
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": "0.028808934",
+      "known_usd_per_1000": "0.01978635576923076923076923077",
+      "actual_charge_unknown_count": 6,
+      "actual_charge_telemetry": "partially reported"
+    },
+    "raw_output_tokens": 0,
+    "known_output_counter_count": 1450,
+    "reported_zero_reasoning_count": 0,
+    "nonzero_reasoning_count": 0,
+    "reasoning_text_count": 0
+  }
+}
