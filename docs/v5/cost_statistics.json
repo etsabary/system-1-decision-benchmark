@@ -1,6 +1,6 @@
 {
   "currency": "USD",
-  "scope": "54 complete configurations on the frozen 1,456-question bank. T-Decision hardware and electricity are unmetered.",
+  "scope": "56 complete configurations on the frozen 1,456-question bank. New OpenRouter references use API-reported USD with missing charges identified.",
   "models": {
     "fastino_glide_v23_bf16": {
       "model_id": "fastino_glide_v23_bf16",
@@ -751,6 +751,36 @@
       "estimate_only_subtotal_usd": null,
       "known_subtotal_usd": null,
       "known_usd_per_1000": null
+    },
+    "hy4_flash_or": {
+      "model_id": "hy4_flash_or",
+      "n": 1456,
+      "reported_count": 1456,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 0,
+      "reported_subtotal_usd": "0.051191528",
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": "0.051191528",
+      "known_usd_per_1000": "0.03515901648351648351648351648",
+      "actual_charge_unknown_count": 0,
+      "actual_charge_telemetry": "reported"
+    },
+    "qwen4_max_or": {
+      "model_id": "qwen4_max_or",
+      "n": 1456,
+      "reported_count": 1456,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 0,
+      "reported_subtotal_usd": "1.071330675",
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": "1.071330675",
+      "known_usd_per_1000": "0.7358040350274725274725274725",
+      "actual_charge_unknown_count": 0,
+      "actual_charge_telemetry": "reported"
     }
   }
 }

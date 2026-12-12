@@ -2,11 +2,13 @@
 
 ## Current: provisional System 1 Decision Benchmark v5
 
-[1,456 questions across 43 categories](releases/system1_v5_local_labels_2026-12-11/report.html), with **37 qualifying configurations at exactly 45%** and **54 complete configurations**. T-Decision-1 9B Q5_K_M scored **807/1,456 (55.43%)**, the highest recorded local result on this bank.
+[1,456 questions across 43 categories](releases/system1_v5_hy4_qwen4_2026-12-11/report.html), with **38 qualifying configurations at exactly 45%** and **56 complete configurations**. T-Decision-1 9B Q5_K_M scored **807/1,456 (55.43%)**, the highest recorded local result on this bank.
 
-All 53 prior model and cost summaries and each 77,168-record main ledger prefix are preserved. Two separate 50-question speed screens cover the 2B and 4B variants.
+All 54 prior model and cost summaries and each 78,624-record main ledger prefix are preserved. Two separate 50-question speed screens cover the 2B and 4B variants.
 
-- [T-Decision-1 report](releases/system1_v5_local_labels_2026-12-11/report.html#t-decision-update), [scores](releases/system1_v5_t_decision_2026-12-11/statistics.json), [categories](releases/system1_v5_t_decision_2026-12-11/all_category_scores.csv), [local audits](releases/system1_v5_t_decision_2026-12-11/t_decision_model_audits.json) and [paired results](releases/system1_v5_t_decision_2026-12-11/t_decision_paired_comparisons.json).
+- [HY4 Flash and Qwen 4 Max results](releases/system1_v5_hy4_qwen4_2026-12-11/report.html#openrouter-references), [scores](releases/system1_v5_hy4_qwen4_2026-12-11/statistics.json) and [same-input comparisons](releases/system1_v5_hy4_qwen4_2026-12-11/dec11_openrouter_matched_results.json).
+- [Frozen local display update](releases/system1_v5_local_labels_2026-12-11/README_V5.md).
+- [T-Decision-1 report](releases/system1_v5_hy4_qwen4_2026-12-11/report.html#t-decision-update), [scores](releases/system1_v5_t_decision_2026-12-11/statistics.json), [categories](releases/system1_v5_t_decision_2026-12-11/all_category_scores.csv), [local audits](releases/system1_v5_t_decision_2026-12-11/t_decision_model_audits.json) and [paired results](releases/system1_v5_t_decision_2026-12-11/t_decision_paired_comparisons.json).
 - [Frozen T-Decision-1 measurement release](releases/system1_v5_t_decision_2026-12-11/README_V5.md).
 - [Preserved December 11 hosted results](releases/system1_v5_snap13_drex12_2026-12-11/README_V5.md).
 - [Preserved December 3 hosted release and LingDT screen](releases/system1_v5_liquid13_lingdt_2026-12-03/README_V5.md).

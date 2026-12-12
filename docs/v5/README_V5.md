@@ -1,10 +1,10 @@
 # System 1 Decision Benchmark · provisional v5
 
-This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 53 preceding complete configurations retain their recorded answers. The T-Decision-1 measurements use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
+This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 54 preceding configurations retain their recorded answers. Both OpenRouter references use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
 
-**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. All 53 preceding complete configurations are preserved alongside T-Decision-1 9B; 37 configurations appear in the active graph after the threshold and explicit version-selection decision, with 11 superseded reference(s).
+**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. All 56 complete configurations are retained and 38 configurations appear in the active graph after the threshold and explicit version-selection decision, with 11 superseded reference(s).
 
-[T-Decision-1 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#t-decision-update) · [December 11 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec11-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
+[HY4 Flash and Qwen 4 Max](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#openrouter-references) · [T-Decision-1 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#t-decision-update) · [December 11 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec11-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
 
 ## Main comparison
 
@@ -37,6 +37,7 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | Morph Reflex | 841/1,456 | 57.76% | 🟨 354 ms | 🟧 514 ms | 🟨 $0.03266 | 🟨 $0.02243 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Levanto Sage 2 | 829/1,456 | 56.94% | 🟩 232 ms | 🟨 355 ms | 🟨 $0.03570 | 🟨 $0.02452 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Microsoft-Decision-1.1 | 827/1,456 | 56.80% | 🟨 325 ms | 🟧 996 ms | 🟨 $0.02941 | 🟨 $0.02020 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
+| Qwen 4 Max · no reasoning | 826/1,456 | 56.73% | 🟧 838 ms | 🟥 1,911 ms | 🟥 $1.07133 | 🟥 $0.73580 | 1445/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Baseten Groundhog 1 | 824/1,456 | 56.59% | 🟨 271 ms | 🟧 866 ms | 🟨 $0.02822 | 🟨 $0.01938 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | T-Decision-1 9B Q5_K_M | 807/1,456 | 55.43% | 🟧 638 ms | 🟥 9,276 ms | ⬜ Unmetered local | ⬜ Unmetered local | 1456/1,456 | Hardware and electricity unmeasured |
 | Liquid d1.2 | 805/1,456 | 55.29% | 🟩 225 ms | 🟨 391 ms | 🟩 $0.01378 | 🟩 $0.00946 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
@@ -52,7 +53,37 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | Super Decider | 669/1,456 | 45.95% | 🟩 215 ms | 🟨 263 ms | 🟨 $0.02412 | 🟨 $0.01657 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Perplexity Decider Flash v1.3 · native | 667/1,456 | 45.81% | 🟩 125 ms | 🟩 147 ms | 🟩 $0.00767 | 🟩 $0.00527 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 
+## HY4 Flash and Qwen 4 Max with reasoning disabled
+
+Two ordinary chat LLM references tested with reasoning disabled. Each received the same fixed 1,456 prompts as the earlier Terra test with the 16-token cap, a pinned OpenRouter provider, and no fallback. Catalogue entries declare the dated endpoints. Every response returned its undated model alias. The records verify routing and reported behavior. The served weights lack independent verification. The Qwen 4 Max result covers OpenRouter chat. QwenCloud’s native decision-model is a separate service outside this evaluation.
+
+### HY4 Flash · no reasoning
+
+626/1,456 correct (42.99%), 1,455 usable. Median 1315.18 ms, p95 1909.39 ms. Below the 45% main comparison threshold. OpenRouter reported $0.051191528 USD for 1,456 requests.
+
+OpenRouter Chat Completions routed tencent/hy4-flash through tencent/fp8 with catalogue endpoint tencent/hy4-flash-20261116 and FP8. 1,456/1,456 first attempts reported zero reasoning tokens with no reasoning text. 1,456 recorded nonzero answer output tokens. Unusable attempts include 1 invalid outputs, 0 HTTP/API failures and 0 transport failures. One HY4 Flash reply finished normally and returned an option ID outside the allowed set.
+
+Among categories with at least 20 questions, its highest scores were Temporal intervals (19/25), Numerical pattern recognition (15/20). Its lowest were Causal intervention (9/37), Sequential procedures (12/47). Category scores describe this bank and its selection history.
+
+Against GPT-6.1 Terra on the same inputs, it got 68 right that Terra missed and missed 630 that Terra got right. Terra answered 1,188/1,456 correctly at 1160.22 ms median and 1728.75 ms p95. Terra’s known charge subtotal was US$0.75732600 with 2 unreported charges. The routing, collection dates, and model configurations differ. Its closest score among the selected DeepSeek, T-Decision and Drex comparisons was DeepSeek V4.1 Flash 1017 · reasoning off at 528/1,456 correct and a 725.77 ms median. Their paired outcome included 308 correct only here and 210 correct only for DeepSeek V4.1 Flash 1017 · reasoning off. Its known USD subtotal was $0.05799740352, with 0 unknown charges.
+
+### Qwen 4 Max · no reasoning
+
+826/1,456 correct (56.73%), 1,445 usable. Median 837.60 ms, p95 1911.37 ms. Rank 24 of 38 among qualifying configurations. OpenRouter reported $1.071330675 USD for 1,456 requests.
+
+OpenRouter Chat Completions routed qwen/qwen4-max through alibaba/us-east-1 with catalogue endpoint qwen/qwen4-max-20261115 and precision undisclosed. 1,456/1,456 first attempts reported zero reasoning tokens with no reasoning text. 1,456 recorded nonzero answer output tokens. Unusable attempts include 11 invalid outputs, 0 HTTP/API failures and 0 transport failures. 11 invalid replies had a length finish at the shared 16-token cap.
+
+Among categories with at least 20 questions, its highest scores were Necessary conditions (30/32), One-to-one assignments (39/44). Its lowest were Sequential procedures (6/47), Robust decisions without a prior (10/39). Category scores describe this bank and its selection history.
+
+Against GPT-6.1 Terra on the same inputs, it got 81 right that Terra missed and missed 443 that Terra got right. Terra answered 1,188/1,456 correctly at 1160.22 ms median and 1728.75 ms p95. Terra’s known charge subtotal was US$0.75732600 with 2 unreported charges. The routing, collection dates, and model configurations differ. Its closest score among the selected DeepSeek, T-Decision and Drex comparisons was T-Decision-1 9B Q5_K_M at 807/1,456 correct and a 638.18 ms median. Their paired outcome included 257 correct only here and 238 correct only for T-Decision-1 9B Q5_K_M. That local run’s hardware and electricity costs are unmetered.
+
+On the same 1,456 inputs, HY4 Flash · no reasoning had 171 unique correct and Qwen 4 Max · no reasoning had 371. Both got 455 correct and 1,444 responses were usable from both.
+
+[Run audit and configuration](dec11_openrouter_model_audits.json) · [Source and catalogue hashes](dec11_openrouter_sources.json) · [Item-level usage and reported charges](dec11_openrouter_usage_evidence.csv.gz) · [Matched comparisons across models and categories](dec11_openrouter_matched_results.json) · [Display names keyed by configuration](display_names.json) · [Frozen previous presentation manifest](parent_local_labels_manifest.json)
+
 ## T-Decision-1 on ASUS Ethernet
+
+Ranks in this section refer to the preceding 37-model comparison.
 
 T-Decision-1 9B Q5_K_M scored 807/1,456 (55.43%), the highest score among recorded local full-bank v5 configurations. It ranks 25/37 among qualifying configurations, with all 1,456 replies usable. The median was 638.18 ms and the p95 was 9.28 s. 209 requests took over five seconds.
 
@@ -209,7 +240,7 @@ Four full-bank native hosted sessions add 5,824 first attempts, all usable, with
 
 Perplexity Decider v1.3 scored 984/1,456 (67.58%), versus v1.2’s 949; median response time was 215.68 ms versus 245.84 ms. Flash v1.3 scored 667/1,456 (45.81%) at a 124.87 ms median. HeyGen Decision 1 scored 937/1,456 (64.35%) at 340.16 ms, and Turbo preview 959/1,456 (65.87%) at 270.98 ms. Turbo adds 22 correct answers with lower measured median and API-reported cost. The paired HeyGen outcomes were 863 both correct, 74 standard-only, 96 Turbo-only and 423 neither. Both remain distinct native decision models; Turbo is preview, not an ordinary generative LLM reference.
 
-Current active ranks: Perplexity Decider v1.3 · native 8/37, HeyGen Decision 1 Turbo · preview 11/37, HeyGen Decision 1 · Nov 12 15/37, Perplexity Decider Flash v1.3 · native 37/37.
+Current ranks are 8/38 for Perplexity Decider v1.3 · native, 11/38 for HeyGen Decision 1 Turbo · preview, 15/38 for HeyGen Decision 1 · Nov 12, and 38/38 for Perplexity Decider Flash v1.3 · native.
 
 Perplexity’s native input tariffs of USD 0.02/M (Decider) and 0.01/M (Flash) yield captured estimates of USD 0.01534610 and 0.00767305. All 1,456 primaries per model have estimates, but actual API monetary charges are unreported for all 1,456; they are not reported zero charges. Separate readiness estimates of USD 0.00000194 and 0.00000097 are excluded. HeyGen API-reported charges total USD 0.16275784 standard and 0.13255038 Turbo, with no missing charges; their separate USD 0.00001666 and 0.00001071 readiness charges are excluded. These are session subtotals and captured tariffs, not future price guarantees.
 
@@ -217,6 +248,8 @@ Both Perplexity native /v1/decisions requests named explicit v1.3 versions; retu
 
 
 ## Gemini Decision 1: native hosted decisions
+
+Ranks in this section refer to the preceding 37-model comparison.
 
 Gemini Decision 1 scored 798/1,456 (54.81%), with all 1,456 responses usable, ranking 27th among 37 active configurations. Median/p95 complete-response latency was 372.08/495.57 ms. API-reported charges total USD 0.0797482, with no missing charges; the separate USD 0.0000116 readiness charge is excluded.
 
@@ -227,6 +260,8 @@ This is OpenRouter’s native Decisions route pinned to Google AI Studio, reques
 
 ## D3 Flash 9B: a local comparison
 
+Ranks in this section refer to the preceding 37-model comparison.
+
 D3 Flash 9B Q4_K_M scored 704/1,456 (48.35%), ranking 32nd among 37 qualifying configurations. Median/p95 response latency was 577/6,616 ms, with 1,455 usable responses. Rose names and bars identify this two-computer local setup alongside SingVL.
 
 It adds six correct answers over SingVL (0.41 percentage points), at 1.68 times its median latency, and 26 over StartLux Instant 4B Q8. Request routing is 19/31 versus SingVL’s 8/31, and temporal intervals 17/25 versus 9/25. SingVL leads conversational intention (24/33 versus 14/33), quantitative reasoning (93/200 versus 84/200) and reference binding (22/35 versus 15/35). The small overall difference masks distinct task profiles.
@@ -235,6 +270,8 @@ The user reports the same ASUS TUF Ryzen 7 and Lenovo Legion Intel Core i7 deplo
 
 
 ## SingVL: two-computer local inference
+
+Ranks in this section refer to the preceding 37-model comparison.
 
 SingVL S1 4B Q4_K_M scored 698/1,456 (47.94%), with all 1,456 responses usable. Median/p95 complete-response latency was 344/1,164 ms. Rose model names and bars identify this two-computer local setup. The user reports an ASUS TUF with AMD Ryzen 7 and a Lenovo Legion with Intel Core i7, each with an RTX 2060 and 6 GB VRAM. The ASUS coordinates llama.cpp CUDA/RPC inference with the Lenovo worker over the LAN. Each GPU retains its own memory; the nominal total is 12 GB across the two computers. This is a different deployment from the purple local baselines. Hardware and electricity are unmetered, not zero; latency includes LAN and adapter overhead.
 
@@ -265,7 +302,7 @@ Speed and cost use 🟩 green / 🟨 yellow / 🟧 orange / 🟥 red bands: ≤2
 
 ## Response time and cost
 
-Timings and costs use individual selected primary records. All 53 preceding configurations retain the same selected records. The T-Decision-1 configurations have separate evidence. Morph Reflex and REAX 1.3 retain their preceding full-bank sessions. Median and p95 include selected unsuccessful requests; they are never averages of category medians. Monetary amounts are selected-record charges or estimates, not guaranteed future prices.
+Timings and costs use individual selected primary records. All 54 preceding configurations retain the same selected records. The T-Decision-1 configurations have separate evidence. Morph Reflex and REAX 1.3 retain their preceding full-bank sessions. Median and p95 include selected unsuccessful requests; they are never averages of category medians. Monetary amounts are selected-record charges or estimates, not guaranteed future prices.
 
 Morph Reflex’s selected 1,456 primaries have API-reported USD charges of $0.032662362. REAX 1.3 reports EUR 1.0204992 across 1456 selected primaries. Its USD $1.14224475456 comparison is an FX estimate, using EUR 1 = USD 1.1193 from the ECB reference rate dated 2026-11-09. The converted USD amount was not reported by the provider. Exact native EUR nanos, conversion records and the captured rate receipt are downloadable. Readiness calls and other unscored requests remain outside these totals.
 
@@ -369,6 +406,7 @@ V5 uses the retained 1,456-question bank and 45% cutoff. Historical v4 scores be
 
 - **Drex v2.0: v5 653/1,456 (44.85%)**; coverage 95.26%. Historical v4: 1296/2,157 (60.08%).
 - **D3 Artemis 9B IQ3_M: v5 631/1,456 (43.34%)**; coverage 88.74%. Historical v4: 1322/2,157 (61.29%).
+- **HY4 Flash · no reasoning: v5 626/1,456 (42.99%)**. Coverage 99.93%.
 - **Cloudflare Clef: v5 615/1,456 (42.24%)**; coverage 100.00%. Historical v4: 1299/2,157 (60.22%).
 - **Cerno 4B v1.2 NF4: v5 598/1,456 (41.07%)**; coverage 89.90%. Historical v4: 1276/2,157 (59.16%).
 - **DeepSeek V4.1 Flash 1017 · reasoning off: v5 528/1,456 (36.26%)**; coverage 85.10%.
@@ -535,6 +573,6 @@ Ranks in archived collection notes and release-time analysis files describe thei
 The [scripts/](https://github.com/etsabary/system-1-decision-benchmark/blob/main/scripts/README.md) support offline validation without credentials. The [preceding hosted v5 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v5_hosted_2026-11-09/report.html), [initial v5 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v5_provisional_2026-11-09/report.html), [full v4 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v4_openai_2026-11-06/report.html), [v3](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v3_presentation_2026-11-01/report.html) and [v2](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v2_presentation_2026-11-01/report.html) remain unchanged. Model-selected choices and the gold scoring key remain private.
 
 ```sh
-python3 scripts/validate_system1_v5_t_decision_2026_12_11.py results/releases/system1_v5_t_decision_2026-12-11 results/releases/system1_v5_snap13_drex12_2026-12-11 --mirror docs/v5
+python3 scripts/validate_system1_v5_hy4_qwen4_2026_12_11.py results/releases/system1_v5_hy4_qwen4_2026-12-11 results/releases/system1_v5_local_labels_2026-12-11
 python3 scripts/validate_october21_release.py
 ```

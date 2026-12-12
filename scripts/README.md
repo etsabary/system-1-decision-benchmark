@@ -390,5 +390,13 @@ python3 scripts/validate_system1_v5_t_decision_2026_12_11.py results/releases/sy
 The active v5 figures show the deployment color key above the data. The dated release maps the two shortened model names by configuration ID in `display_names.json` while retaining the frozen measurement files. The publisher uses librsvg and Pillow. The offline validator uses Python’s standard library.
 
 ```sh
-python3 scripts/validate_system1_v5_local_labels_2026_12_11.py results/releases/system1_v5_local_labels_2026-12-11 results/releases/system1_v5_t_decision_2026-12-11 --mirror docs/v5
+python3 scripts/validate_system1_v5_local_labels_2026_12_11.py results/releases/system1_v5_local_labels_2026-12-11 results/releases/system1_v5_t_decision_2026-12-11
+```
+
+## December 11 OpenRouter LLM references
+
+The hosted successor adds HY4 Flash and Qwen 4 Max with reasoning disabled. Offline validation checks both complete first-attempt runs, unchanged ledger prefixes, strict reasoning telemetry, pooled timings, reported USD, unknown charges and matched category outcomes.
+
+```sh
+python3 scripts/validate_system1_v5_hy4_qwen4_2026_12_11.py results/releases/system1_v5_hy4_qwen4_2026-12-11 results/releases/system1_v5_local_labels_2026-12-11 --mirror docs/v5
 ```

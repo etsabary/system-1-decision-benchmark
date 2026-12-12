@@ -1,0 +1,168 @@
+{
+  "hy4_flash_or": {
+    "model_id": "hy4_flash_or",
+    "label": "HY4 Flash · no reasoning",
+    "route": "https://openrouter.ai/api/v1/chat/completions",
+    "request_reasoning": {
+      "enabled": false,
+      "effort": "none"
+    },
+    "first_primaries_only": true,
+    "readiness_excluded": true,
+    "score_policy": "Exact allowed option, stop finish, no refusal.",
+    "input_tokens": 720108,
+    "output_tokens": 2912,
+    "raw_usage_unknown_count": 0,
+    "explicit_zero_reasoning": 1456,
+    "reasoning_counter_rows": 1456,
+    "generated_reasoning_present": 0,
+    "nonzero_output_counter_responses": 1456,
+    "n": 1456,
+    "correct": 626,
+    "usable": 1455,
+    "collection_dates_toronto": {
+      "2026-12-11": 1456
+    },
+    "returned_model_counts": {
+      "tencent/hy4-flash": 1456
+    },
+    "statuses": {
+      "ok": 1455,
+      "invalid_output": 1
+    },
+    "invalid_finish_reasons": {
+      "stop": 1
+    },
+    "unknown_cost_count": 0,
+    "mean_ms": 1377.3850579933662,
+    "median_ms": 1315.182062498934,
+    "p95_ms": 1909.39383325167,
+    "requested_model": "tencent/hy4-flash",
+    "declared_endpoint": "tencent/hy4-flash-20261116",
+    "provider": "Tencent",
+    "provider_tag": "tencent/fp8",
+    "endpoint": {
+      "name": "Tencent | tencent/hy4-flash-20261116",
+      "provider_name": "Tencent",
+      "tag": "tencent/fp8",
+      "context_length": 1048576,
+      "pricing": {
+        "completion": "0.000000281",
+        "discount": 0,
+        "input_cache_read": "0.000000003",
+        "prompt": "0.00000007"
+      },
+      "quantization": "fp8",
+      "service_tier": null,
+      "max_prompt_tokens": null,
+      "max_completion_tokens": 65536,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "response_format",
+        "structured_outputs",
+        "tools",
+        "tool_choice",
+        "temperature",
+        "stop",
+        "max_completion_tokens",
+        "max_tokens"
+      ]
+    },
+    "workers": 3,
+    "scored_retries": 0,
+    "plan_sha256": "812157b80319d1acff0c2e394fb9060909fcdf0efbcbfed22d2201442e7e7a49",
+    "run_manifest_sha256": "2df8f474ab68a6d9760349399da923f27422fd81cc690302b9eec75a74d32fcf",
+    "readiness_sha256": "f5aa5258bca2af65dbf569dc8cff9b68033001beb110e610b00834a4b295a722",
+    "terminal_sha256": "6c48d2cd1bfdccdef298a24d07c38a2778836db069044deba9212c54dffe6d55",
+    "catalogue_before_sha256": "a71d600eeab4fd68db30f37cfd0feef095681e7d7d47dfc700209f7cbc8cec3e",
+    "catalogue_after_sha256": "1b47512d926f6f5a9522f1709a4a38047f2ac759f11a26e8bd5ff8e709547449"
+  },
+  "qwen4_max_or": {
+    "model_id": "qwen4_max_or",
+    "label": "Qwen 4 Max · no reasoning",
+    "route": "https://openrouter.ai/api/v1/chat/completions",
+    "request_reasoning": {
+      "enabled": false,
+      "effort": "none"
+    },
+    "first_primaries_only": true,
+    "readiness_excluded": true,
+    "score_policy": "Exact allowed option, stop finish, no refusal.",
+    "input_tokens": 742613,
+    "output_tokens": 3066,
+    "raw_usage_unknown_count": 0,
+    "explicit_zero_reasoning": 1456,
+    "reasoning_counter_rows": 1456,
+    "generated_reasoning_present": 0,
+    "nonzero_output_counter_responses": 1456,
+    "n": 1456,
+    "correct": 826,
+    "usable": 1445,
+    "collection_dates_toronto": {
+      "2026-12-11": 1456
+    },
+    "returned_model_counts": {
+      "qwen/qwen4-max": 1456
+    },
+    "statuses": {
+      "ok": 1445,
+      "invalid_output": 11
+    },
+    "invalid_finish_reasons": {
+      "length": 11
+    },
+    "unknown_cost_count": 0,
+    "mean_ms": 1006.2616876881633,
+    "median_ms": 837.601249506406,
+    "p95_ms": 1911.3658127425879,
+    "requested_model": "qwen/qwen4-max",
+    "declared_endpoint": "qwen/qwen4-max-20261115",
+    "provider": "Alibaba",
+    "provider_tag": "alibaba/us-east-1",
+    "endpoint": {
+      "name": "Alibaba | qwen/qwen4-max-20261115",
+      "provider_name": "Alibaba",
+      "tag": "alibaba/us-east-1",
+      "context_length": 1000000,
+      "pricing": {
+        "completion": "0.000004275",
+        "discount": 0.05,
+        "input_cache_read": "0.00000007125",
+        "input_cache_write": "0.00000178125",
+        "prompt": "0.000001425"
+      },
+      "quantization": "unknown",
+      "service_tier": null,
+      "max_prompt_tokens": null,
+      "max_completion_tokens": 131072,
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "seed",
+        "presence_penalty",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "logprobs",
+        "top_logprobs",
+        "top_k",
+        "frequency_penalty",
+        "stop",
+        "reasoning_effort"
+      ]
+    },
+    "workers": 3,
+    "scored_retries": 0,
+    "plan_sha256": "cd4fa97342a4d459571d7f8aca6fd48d30d40efb303658e305bacb0cd4d8f86a",
+    "run_manifest_sha256": "b78a6fa3e41a069e6d98087fcfa8b52f569439bc2b513caa9746a34c75dcfcfc",
+    "readiness_sha256": "f5aa5258bca2af65dbf569dc8cff9b68033001beb110e610b00834a4b295a722",
+    "terminal_sha256": "fd182584cb3c453ffd4abfb77c1492826a9e606f182d3795d9b1f966e3da2a78",
+    "catalogue_before_sha256": "a65681d81050b77657a33933bd3c5e5945ffe93a9da5e21090ef606a12a1191b",
+    "catalogue_after_sha256": "1ac34ca916f1f0d7c4e45bd29fc9e0894d9040f9c13ab6986e4e7970b009759d"
+  }
+}
