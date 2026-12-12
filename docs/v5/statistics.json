@@ -1,5 +1,5 @@
 {
-  "version": "v5-provisional-snap13-drex12",
+  "version": "v5-provisional-t-decision",
   "questions": 1456,
   "categories": 43,
   "minimum_overall_accuracy": 0.45,
@@ -1852,6 +1852,36 @@
       },
       "new_request_failures": 0,
       "cost_qualification": "0 reported request charges, 1,456 tariff estimates, 0 with no priced evidence. Readiness excluded."
+    },
+    "t_decision_1_9b_q5km_llamacpp_ctx4096_lan": {
+      "model_id": "t_decision_1_9b_q5km_llamacpp_ctx4096_lan",
+      "label": "T-Decision-1 9B Q5_K_M",
+      "role": "Local distributed",
+      "configuration": "T-Decision-1 9B GGUF Q5_K_M · llama.cpp native SystemOne · 4,096 context · Ethernet CUDA/RPC",
+      "n": 1456,
+      "correct": 807,
+      "accuracy": 0.5542582417582418,
+      "valid": 1456,
+      "coverage": 1.0,
+      "accuracy_upper_if_all_unusable_correct": 0.5542582417582418,
+      "answer_accuracy_among_usable": 0.5542582417582418,
+      "macro_category_accuracy": 0.5776655776905781,
+      "mean_ms": 2045.5013288379373,
+      "median_ms": 638.1753965033568,
+      "p95_ms": 9276.242708499922,
+      "collection_dates_toronto": {
+        "2026-12-11": 1456
+      },
+      "new_request_failures": 0,
+      "input_tokens": 747341,
+      "raw_output_tokens": 0,
+      "nonzero_output_counter_responses": 0,
+      "raw_usage_unknown_count": 0,
+      "zero_generation_attested": false,
+      "no_generated_reasoning_text_observed": true,
+      "identity_limit": "Router-declared preset t-decision-1-9b-q5-k-m with two intended devices. Exact weights, GPU layer placement and internal generation remain independently unverified.",
+      "new_collection_limit": "One serial first attempt per frozen text question. Complete-response timings include the long tail. Cold loading, readiness and client idle are outside scored latency.",
+      "cost_qualification": "Local hardware and electricity unmetered."
     }
   },
   "ranked_model_ids": [
@@ -1879,6 +1909,7 @@
     "levanto_sage_2",
     "microsoft_decision11",
     "groundhog1",
+    "t_decision_1_9b_q5km_llamacpp_ctx4096_lan",
     "liquid12",
     "gemini_decision1_openrouter_20261111",
     "jev114",

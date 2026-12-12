@@ -1,6 +1,6 @@
 {
   "currency": "USD",
-  "scope": "51 prior configurations plus the two December 11 full-bank measurements. Reported charges, tariff estimates, free access and unknown charges remain distinct.",
+  "scope": "54 complete configurations on the frozen 1,456-question bank. T-Decision hardware and electricity are unmetered.",
   "models": {
     "fastino_glide_v23_bf16": {
       "model_id": "fastino_glide_v23_bf16",
@@ -738,6 +738,19 @@
       "known_usd_per_1000": "0.02159980769230769230769230769",
       "actual_charge_unknown_count": 1456,
       "actual_charge_telemetry": "unreported"
+    },
+    "t_decision_1_9b_q5km_llamacpp_ctx4096_lan": {
+      "model_id": "t_decision_1_9b_q5km_llamacpp_ctx4096_lan",
+      "n": 1456,
+      "reported_count": 0,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 1456,
+      "reported_subtotal_usd": null,
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": null,
+      "known_usd_per_1000": null
     }
   }
 }
