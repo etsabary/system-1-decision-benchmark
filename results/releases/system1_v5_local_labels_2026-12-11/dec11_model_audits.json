@@ -1,0 +1,104 @@
+{
+  "subq_snap13": {
+    "n": 1456,
+    "correct": 947,
+    "usable": 1456,
+    "mean_ms": 362.3649174442857,
+    "median_ms": 306.9226455008902,
+    "p95_ms": 749.4199170032516,
+    "first_primaries_only": true,
+    "scored_retries": 0,
+    "requested_model": "subq-snap-1.3",
+    "declared_model": "subq-snap-1.3",
+    "provider": "Subquadratic",
+    "route": "https://api.subq.ai/v1/systemone",
+    "precision": "unspecified",
+    "statuses": {
+      "ok": 1456
+    },
+    "returned_model_counts": {
+      "subq-snap-1.3": 1456
+    },
+    "readiness_sha256": "9782f5ae7e2f24c3a2fa6ac95277962ba3feda9fee344c11a2fcf3ee65e294a6",
+    "run_manifest_sha256": "98fdd2be8ea348d959cfb9260d6f33b3d7d1b336ab9eb2378cef19fad0b00888",
+    "collection_dates_toronto": {
+      "2026-12-11": 1456
+    },
+    "source_item_evidence_sha256": "cf2d5f2d89009d93286a32445f45a1fe0090ec7eaf538efb2fc1e33ec770bc3c",
+    "readiness_excluded": true,
+    "cost_summary": {
+      "model_id": "subq_snap13",
+      "n": 1456,
+      "reported_count": 0,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 1456,
+      "local_unmeasured_count": 0,
+      "reported_subtotal_usd": null,
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": null,
+      "known_usd_per_1000": null,
+      "actual_charge_unknown_count": 1456,
+      "actual_charge_telemetry": "unreported"
+    },
+    "known_input_counter_count": 1456,
+    "raw_input_tokens": 786233,
+    "known_output_counter_count": 1456,
+    "raw_output_tokens": 0,
+    "nonzero_output_counter_count": 0,
+    "generated_text_count": 0,
+    "http_429_count": 0,
+    "billing_note": "SubQ returned no monetary usage. Its model pricing page lists text input as free, while its December 7 release notes list USD 0.04 per million text input tokens. Applying that stated rate to the observed inputs gives a USD 0.03144932 scenario, equal to the prior captured estimate. The actual charge is unknown."
+  },
+  "drex_max_v12": {
+    "n": 1456,
+    "correct": 1000,
+    "usable": 1456,
+    "mean_ms": 350.07340401234916,
+    "median_ms": 335.4490835008619,
+    "p95_ms": 465.0670932514913,
+    "first_primaries_only": true,
+    "scored_retries": 0,
+    "requested_model": "drex-max-v1.2",
+    "declared_model": "drex-max-v1.2",
+    "provider": "Nace",
+    "route": "https://console.nace.ai/v1/systemone",
+    "precision": "unspecified",
+    "statuses": {
+      "ok": 1456
+    },
+    "returned_model_counts": {
+      "drex-max-v1.2": 1456
+    },
+    "readiness_sha256": "c2d946f1b20966d8caef6b6e62e2a9347066c414ee5dbdd061eefc3734a6edb0",
+    "run_manifest_sha256": "c1082899036ec36d8eef58bb19fa6905b9ba7ab3ca5c1bf761c25e7077670527",
+    "collection_dates_toronto": {
+      "2026-12-11": 1456
+    },
+    "source_item_evidence_sha256": "1adc705a5d4bd6aa260d1575b1f92ed53704bfb2c3625df0bd17662da0bc9945",
+    "readiness_excluded": true,
+    "cost_summary": {
+      "model_id": "drex_max_v12",
+      "n": 1456,
+      "reported_count": 0,
+      "tariff_estimate_count": 1456,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 0,
+      "reported_subtotal_usd": null,
+      "estimate_only_subtotal_usd": "0.03144932",
+      "known_subtotal_usd": "0.03144932",
+      "known_usd_per_1000": "0.02159980769230769230769230769",
+      "actual_charge_unknown_count": 1456,
+      "actual_charge_telemetry": "unreported"
+    },
+    "known_input_counter_count": 1456,
+    "raw_input_tokens": 786233,
+    "known_output_counter_count": 1456,
+    "raw_output_tokens": 238910,
+    "nonzero_output_counter_count": 1456,
+    "generated_text_count": 0,
+    "http_429_count": 0,
+    "billing_note": "The USD 0.03144932 bank tariff estimate and USD 0.00000356 excluded readiness estimate sum to the exact observed aggregate debit of USD 0.03145288 from existing credit. Per-request monetary counters were unreported. The published input tariff rose from USD 0.03 to USD 0.04 per million versus v1.1."
+  }
+}
