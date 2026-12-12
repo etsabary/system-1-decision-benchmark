@@ -382,5 +382,13 @@ pooled timings, local unmetered cost, and matched categories and outcomes.
 These scripts run offline.
 
 ```sh
-python3 scripts/validate_system1_v5_t_decision_2026_12_11.py results/releases/system1_v5_t_decision_2026-12-11 results/releases/system1_v5_snap13_drex12_2026-12-11 --mirror docs/v5
+python3 scripts/validate_system1_v5_t_decision_2026_12_11.py results/releases/system1_v5_t_decision_2026-12-11 results/releases/system1_v5_snap13_drex12_2026-12-11
+```
+
+## December 11 v5 display update
+
+The active v5 figures show the deployment color key above the data. The dated release maps the two shortened model names by configuration ID in `display_names.json` while retaining the frozen measurement files. The publisher uses librsvg and Pillow. The offline validator uses Python’s standard library.
+
+```sh
+python3 scripts/validate_system1_v5_local_labels_2026_12_11.py results/releases/system1_v5_local_labels_2026-12-11 results/releases/system1_v5_t_decision_2026-12-11 --mirror docs/v5
 ```
