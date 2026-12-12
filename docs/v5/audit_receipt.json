@@ -1,54 +1,60 @@
 {
   "status": "pass",
-  "source_release": "system1_v5_liquid13_lingdt_2026-12-03",
-  "source_manifest_sha256": "12a4d447f1c804336052135cc99fc88922cfb3e44d6b95cf283650d7f5798699",
-  "base_models_retained": 51,
+  "source_release": "system1_v5_snap13_drex12_2026-12-11",
+  "source_manifest_sha256": "2bc55233be67a966e9347653c0c26154f87a41f350950c92770fb4e2702c1b9d",
+  "base_models_retained": 53,
   "models_added": [
-    "subq_snap13",
-    "drex_max_v12"
+    "t_decision_1_9b_q5km_llamacpp_ctx4096_lan"
+  ],
+  "screen_model_ids": [
+    "t_decision_1_2b_q8_0_llamacpp_ctx4096_lan",
+    "t_decision_1_4b_q4km_llamacpp_ctx4096_lan"
   ],
   "questions": 1456,
   "categories": 43,
-  "measured_configurations": 53,
-  "main_configurations": 36,
+  "measured_configurations": 54,
+  "main_configurations": 37,
   "below_cutoff_configurations": 6,
   "superseded_configurations": 11,
-  "individual_timing_records": 77168,
-  "individual_cost_records": 77168,
-  "individual_correctness_records": 77168,
+  "individual_timing_records": 78624,
+  "individual_cost_records": 78624,
+  "individual_correctness_records": 78624,
+  "screen_rows_per_table": 100,
   "prior_primary_rows_and_objects_unchanged": true,
   "csv_append_proofs": {
     "timing_evidence.csv.gz": {
-      "original_rows": 74256,
-      "appended_rows": 2912,
+      "original_rows": 77168,
+      "appended_rows": 1456,
       "old_csv_bytes_exact_prefix": true,
-      "original_uncompressed_sha256": "98de42b76c491c9a287c3de61291becda721b7f5bacfc04b19f3ee22f2a9e9d5"
+      "original_uncompressed_sha256": "a0d79ecd5050a9d6b3fa2c993d907037070b6b00d97a98f9b77ff5bdcba15cb7"
     },
     "cost_evidence.csv.gz": {
-      "original_rows": 74256,
-      "appended_rows": 2912,
+      "original_rows": 77168,
+      "appended_rows": 1456,
       "old_csv_bytes_exact_prefix": true,
-      "original_uncompressed_sha256": "99069b59bd0490a491f190719c54bb0fd0a03cc7ae81f1e90e8251fc5bd2902f"
+      "original_uncompressed_sha256": "2abac31618936db3054c2026100e098578602f35df52339998666cf8eb4dc32c"
     },
     "correctness_evidence.csv.gz": {
-      "original_rows": 74256,
-      "appended_rows": 2912,
+      "original_rows": 77168,
+      "appended_rows": 1456,
       "old_csv_bytes_exact_prefix": true,
-      "original_uncompressed_sha256": "4e0b49f6cb3b93b016726185a45d407aab64833dd71fba49663a3b08d038bb58"
+      "original_uncompressed_sha256": "dcd3e6691e3474bbe57fcb66d248ca5c8d7166165345fd1a0b555c0d7c1ba7c2"
     },
     "all_category_scores.csv": {
-      "original_rows": 2193,
-      "appended_rows": 86,
+      "original_rows": 2279,
+      "appended_rows": 43,
       "old_csv_bytes_exact_prefix": true,
-      "original_uncompressed_sha256": "80731733e4f4aaa9237a89c863c24d8d4488b5f2cb81468a8131ea74b0a4700d"
+      "original_uncompressed_sha256": "ca93b9fd89521f7257b19cbe76bd016819f4c051cd3bc5d01a41bf22b92c4f1d"
     }
   },
   "unchanged_files_sha256": {
+    "dec11_model_audits.json": "c3a9d85c5b23670deb8b900b4fab0dfe6d74fedc06ebcdaf9eb61f610456c3cf",
     "gemini_decision1_usage_evidence.csv.gz": "ddcc99907d9bfe2314175394642e635f992cb3df6768fff13de5f85ef2380393",
     "removed_correctness_evidence.csv.gz": "44edb124325ead4132f404950c570d11818fc2fe96af08adbbf6dc7a5ac259f9",
     "asus_native_screen_statistics.json": "a23f722d09ef126ea684336be252da07bca7e82951dd52e89cbd4e95badd116c",
     "GEMINI_DECISION1_NOTES.md": "4cf88ef88ef56aeae7beccab97fd6b36e5512ca51f49d2df7a084cfe91f73f96",
     "dec3_paired_comparisons.json": "4e8b855c2a2876ceaedce4495bb7d7a4e32e86819f08a575c42549c1d5dd6c3e",
+    "dec11_calibration_diagnostics.json": "0d6c89abc95f1adfce306a987a85ab0c57c33dd9cf1929d6364eb9d726c73c8d",
     "subq_snap12_paired_comparison_all42.json": "716e176daf7039780590c436cd60f551aa378a4cf25c1fb13f177b051627ae5c",
     "parent_nov22_manifest.json": "7c9fea618219162c329b32bf304fd2dc93dafc62a23772598679c931d5432d69",
     "model_context_diagnostics.json": "4444d40afb7a64b4b79c67c345aa472c6ddc803a0b286ddba9f23a71ba2b882f",
@@ -59,6 +65,7 @@
     "source_metadata_1456.jsonl": "0ad8cc4d43fca04b85cf5e25b2d60cff5798588a5b56a5d9b3e20a4b823e687a",
     "D3_FLASH_NOTES.md": "774c7c029be59b43cdd32cecbdf1fa281d1e54c2a39c1a3c59571e5da16e7e45",
     "parent_gemini_audit_receipt.json": "35491f115e6a36fdd3a44b58bb98b655a3c70d5d45f4ee5a2fca95e9accb3493",
+    "dec11_usage_evidence.csv.gz": "ae677595a42adb8d161e9c3beed919785d14072eabebdd7a7aa53467da09f31f",
     "parent_nimble_subq_manifest.json": "053cd139645db8526570910f3f37520009270dd89ec618e0a536038c2ac65baa",
     "transport_recoveries.json": "3e30d5351332c3349ab35fcc9ef9517055b80ae29ecb2c53f74df6c1bd7694fd",
     "parent_singvl_audit_receipt.json": "df60ca2b3a5bdce291da33ad8cb18117b12deec45299f8a3f830b31d09576e9e",
@@ -92,6 +99,7 @@
     "NIMBLE_SUBQ_NOTES.md": "b1c376984687350aeb1f66855df20d2c7310d82ff07a776d64b195ea1d49ec3d",
     "DREX_VERSION_NOTES.md": "da4d4ff9c966f17eac8199faae59d2f64fbb620cbb289531423f8f545c5b6a8b",
     "ecb_eurofxref_2026-11-09.xml": "7fe20a703b0d8f467798d9103fc04bf269a49cd34ce1919cd6d8807e4e4fc81c",
+    "dec11_paired_comparisons.json": "c56700b034b426017d2358ac37549c48e3c22954cfe1a7a368a452e4c58f6030",
     "drex_transport_phases.json": "3e14e5d3517447ca8619a6d127c10989e2c1e4b1d83db2117c89c4d932ce8aed",
     "nimble_version_comparison.json": "5e80e13868cc7c9b9c1e9c4e572179c6789f328811b8898ba468365cbf3f2042",
     "dec3_model_audits.json": "ea8eac86abf58615f5943a2877e96eb57e500d866b370fb1344610554ef190f7",
@@ -127,6 +135,7 @@
     "nimble_subq_analysis.json": "95d1b9637185910514e7e30a626fa8933ec06ffdbac97698711f82453301f84f",
     "hosted_refresh_category_comparison.csv": "5aa9d4e5d3f02252c21c04aaf5519d9e6f0d06d68d72ab901cbd3a190f718844",
     "liquid12_category_comparison_all44.csv": "4b5d221afe105e2c94797f399847b62d65d0528f72a0b208dd7a04037b785e12",
+    "parent_dec3_manifest.json": "12a4d447f1c804336052135cc99fc88922cfb3e44d6b95cf283650d7f5798699",
     "retained_items.csv": "f8f212b822c4ac3212dd6f24f475236ff5a384635780bd44fb147b9901079c2c",
     "drex_usage_evidence.csv.gz": "cdede88c096a4cec671ff2da56f87a30ed8a17b853673ea058d52634528d7279",
     "drex_counter_policy.json": "7dbd510318c767dfabe719c359e53fc0f32220797e35767b4f92e3c711fdb82f",
@@ -143,6 +152,7 @@
     "HOSTED_MODEL_NOTES.md": "516eaba3df57630dc07a65adcb5da0d6154b1d2638e29749493a73c2c8f01b1f",
     "KAI_CASE_NOTE.md": "7f7337696b06e3379c50646ac5727d6c320a39aa04853a8b1d9d9d9802ac0519",
     "subq_version_comparison.json": "bc863cd4f524e6766cef743fd2b476fb294f741bd1f3d7137a93618eee1e3bcb",
+    "parent_dec3_audit_receipt.json": "fc5f9cb52aa485c927a8cdc976ea2e7bdaa4700246d76a787c8e2d6a2bfb0a4e",
     "dec3_screen_summary.json": "d733002e5707afef7c2df395ea19cbf7ae8c85732fbb4519f8852d3608d6c4e6",
     "OPENAI_DECISIONS_NOTES.md": "d5eee3a8d87c2743f66cae24cb2df2261934dfe71af4663734e1dee1de9bc527",
     "category_guide.json": "1714995b59caf73e40a6e988c4ed36cca9920a619fd1f3daf779c2624e3d35bd",
@@ -164,37 +174,25 @@
   },
   "readiness_excluded": true,
   "no_scored_retries": true,
-  "source_measurement_summary_sha256": "bfde7bcecf7ff53c17ebefd79a5e20a385ae346cc0de7b2917c663feb45cc50f",
-  "collection_source_sha256": {
-    "model_results.json": "bfde7bcecf7ff53c17ebefd79a5e20a385ae346cc0de7b2917c663feb45cc50f",
-    "matched_results.json": "fed43ce349bd536dff66a1efc08642173ed3f3e4d6e896de8543d1936d0b8a7c",
-    "calibration_diagnostics.json": "0d6c89abc95f1adfce306a987a85ab0c57c33dd9cf1929d6364eb9d726c73c8d",
-    "pricing_context.json": "a16df3df7cde5d48ece3c3bb2a66dc7305cfba4e67b6175dd28bffc7a98355bd",
-    "drex12_billing_reconciliation.json": "3a014469ac0c163e69e14bd29826f31dca177886856a97637787d6c5413d816c",
-    "independent_review/full_evidence_join.json": "b7af0f61c4a0db1a63606663219a0414971678d871a334f84500a027193a2e13",
-    "independent_review/snap13_full.json": "dd80a4bbc6287dc054e8c44be6207492eab39e631dfe0f5d654ed057ad432f6e",
-    "independent_review/drex12_full.json": "34e17bfd932ffc78da01a639e835c31419d2b1f85b8be6689760a2eec30742b6",
-    "independent_review/snap13_full.files.json": "c388d271b2e49f56b3a5a2a5c253ea06406f2ce32586abe4de460a2717ccf2ca",
-    "independent_review/drex12_full.files.json": "5483f9de12490707d645db9e6ca0d772f9c1ed7409f1930d6a704d7d4cf65a64",
-    "collect.py": "b97598937be2e1b63474edebc4ab9a100a2d2fc7603b0666cc2227ea4a04c063",
-    "analyze.py": "48a4db8acbe3be09c0f0123d2a40ea8bd07dfb00c350afad457b0db223729cee",
-    "calibration.py": "13c4846df08aa6a889e42fc30375d92326751bfb7a6972b7d9a3566060f30819",
-    "billing_check.py": "6ac2c07f090660b4b3d9b41c55d2b492a8ce0ba45f58ffee51796ec5cc4f398c",
-    "snap13/item_evidence.jsonl": "cf2d5f2d89009d93286a32445f45a1fe0090ec7eaf538efb2fc1e33ec770bc3c",
-    "snap13/manifest.json": "98fdd2be8ea348d959cfb9260d6f33b3d7d1b336ab9eb2378cef19fad0b00888",
-    "snap13/COMPLETE.json": "2276005d529ff008ad208b757b95e0ab6c0c1d1425faaa4cbe630c6cb1384d09",
-    "snap13/catalogue_after.json": "334d53c2bb0e4c17f7a968364ad4e3880995bb1b4571be78be31adede3831a5c",
-    "snap13_catalog.json": "ea75bb1fdf8539b9d81b1247fe55fa41356ded69705f65e7ec096099b1bcfa21",
-    "snap13_readiness_dispatch.json": "b60571cf81a95fedf595993e7260c57c67f216a31c6c8785e3f1e7f8872d808f",
-    "snap13_readiness.json": "9782f5ae7e2f24c3a2fa6ac95277962ba3feda9fee344c11a2fcf3ee65e294a6",
-    "drex12/item_evidence.jsonl": "1adc705a5d4bd6aa260d1575b1f92ed53704bfb2c3625df0bd17662da0bc9945",
-    "drex12/manifest.json": "c1082899036ec36d8eef58bb19fa6905b9ba7ab3ca5c1bf761c25e7077670527",
-    "drex12/COMPLETE.json": "a90a948af30959c4a34268caa1d8c8884e41abf76fab798676c59e20921ee5e2",
-    "drex12/catalogue_after.json": "37115311519936c190cc8cc0725102eccb1ce356f0457b5ce42e02c0d7eb93fa",
-    "drex12_catalog.json": "9eaf7958e6421a5f33aafbfd7bb042de973324af3ace75c5969663c370e8cb2b",
-    "drex12_readiness_dispatch.json": "9df700664a93c8101ece417edd8f171c01c46305b283b396863eb0586acfc566",
-    "drex12_readiness.json": "c2d946f1b20966d8caef6b6e62e2a9347066c414ee5dbdd061eefc3734a6edb0"
-  },
-  "approval_sha256": "f98630d34394b6bdff585a1cedb6620a86426a6c92ec089dab66817d5a7299b1",
-  "build_code_sha256": "ca48ca24ccd89196861c7f40317a8fc63e72b2b7a4e1541d4d0643072279deb6"
+  "source_measurement_summary_sha256": "57de94313ebc8c8b1889b0ba179caefa48665d9f29f1655a075f385030a5eea5",
+  "source_item_evidence_sha256": "1b2bbaf5fdadb047248717ca5e1e57d5ca96a1a2f2120f4d0c688aab72170cd8",
+  "approval_sha256": "05e1895e764a59da9435405dd0e5ac91f483f58db4f5ceac5de2f8bed786af75",
+  "build_code_sha256": "d83ce491e4882324754c6293b6fd3aa25b9999b1ec5bbcfb1bdd173cdc859c58",
+  "independent_raw_audit_sha256": "c3dcf351733129015673d55aaa2cdb5242e36db6486fff63fe9fd6567e81e9df",
+  "independent_staged_audit_sha256": "615b87fe970969daef61768fc0e428d0385248e21521bda790f14da884d740e9",
+  "independently_verified_artifacts_sha256": {
+    "all_category_scores.csv": "d417d771e9b3f4f76d04d27cb44ff29557311c6a1f292289c05d185b8778fb68",
+    "correctness_evidence.csv.gz": "4be8b4e47daf887c12c801824aed401640f65cd4860e25f2d232b5ac0cb759c3",
+    "cost_evidence.csv.gz": "30d6534e9d0dde90ace1cc02cfb11652a99581084819beb2993e07e7f584b5d5",
+    "cost_statistics.json": "f79707074b9bffcf4760e12263b4f61f016fd45367761724cceaccf9f58998ea",
+    "statistics.json": "168133d4667d833b6311893982b61b813fba822bb647e4df76f28ccf0550f951",
+    "t_decision_model_audits.json": "eb57fca2a825fcc4cc2bfe2b80a371d4fab04a719f282468efa6358c2860013a",
+    "t_decision_paired_comparisons.json": "64240c7cb393587737449d07d8e23c3013fb2d0b0ea037060f19eb2739f6f9ed",
+    "t_decision_screen_correctness.csv.gz": "2a2a3c67a84655f2c55175ebf896d96dc35693e692a97306d1e7c8b0e11e417d",
+    "t_decision_screen_cost.csv.gz": "7e0198ad49ba66c4a7187f6ee62e9bf5b185ff4b9d22dfcdbed61214e1fddbd5",
+    "t_decision_screen_timing.csv.gz": "335b194a9f148070a68bcdccb71fa7656f1d280cc715c8f54d6152dbda4138be",
+    "t_decision_screen_usage.csv.gz": "5879579804f1451ace37ba3712546088c1e566083ea8e10f7ccd18b9b65059e7",
+    "t_decision_usage_evidence.csv.gz": "0438f2f07f52cc86c3fc2482b4f42dc483dd31e6a21bd9a7fdc92d646100504e",
+    "timing_evidence.csv.gz": "4922a5df994a845bc4f644360b84dabdec31e87a9ad5d2722a2949da4660adc5"
+  }
 }

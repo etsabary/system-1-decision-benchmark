@@ -370,5 +370,17 @@ ledgers and historical screens, pooled timings, item-level cost qualifications,
 and matched version and category outcomes. These scripts run offline.
 
 ```sh
-python3 scripts/validate_system1_v5_snap13_drex12_2026_12_11.py results/releases/system1_v5_snap13_drex12_2026-12-11 results/releases/system1_v5_liquid13_lingdt_2026-12-03 --mirror docs/v5
+python3 scripts/validate_system1_v5_snap13_drex12_2026_12_11.py results/releases/system1_v5_snap13_drex12_2026-12-11 results/releases/system1_v5_liquid13_lingdt_2026-12-03
+```
+
+
+## December 11 T-Decision-1 local measurements
+
+`publish_system1_v5_t_decision_2026_12_11.py` renders the full T-Decision-1 9B result and the separate 2B and 4B speed screens.
+The validator checks the frozen bank, exact 45% threshold, prior ledger prefixes,
+pooled timings, local unmetered cost, and matched categories and outcomes.
+These scripts run offline.
+
+```sh
+python3 scripts/validate_system1_v5_t_decision_2026_12_11.py results/releases/system1_v5_t_decision_2026-12-11 results/releases/system1_v5_snap13_drex12_2026-12-11 --mirror docs/v5
 ```

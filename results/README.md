@@ -2,11 +2,12 @@
 
 ## Current: provisional System 1 Decision Benchmark v5
 
-[1,456 questions across 43 categories](releases/system1_v5_snap13_drex12_2026-12-11/report.html), with **36 qualifying configurations at exactly 45%** and **53 complete configurations**. SubQ Snap 1.3 scored 947/1,456 (65.04%). Drex Max v1.2 scored 1,000/1,456 (68.68%).
+[1,456 questions across 43 categories](releases/system1_v5_t_decision_2026-12-11/report.html), with **37 qualifying configurations at exactly 45%** and **54 complete configurations**. T-Decision-1 9B Q5_K_M scored **807/1,456 (55.43%)**, the highest recorded local result on this bank.
 
-The first 74,256 records of each main timing, cost and correctness ledger and all 51 preceding model and cost summaries are preserved.
+All 53 prior model and cost summaries and each 77,168-record main ledger prefix are preserved. Two separate 50-question speed screens cover the 2B and 4B variants.
 
-- [December 11 results](releases/system1_v5_snap13_drex12_2026-12-11/report.html#dec11-update), [scores](releases/system1_v5_snap13_drex12_2026-12-11/statistics.json), [category results](releases/system1_v5_snap13_drex12_2026-12-11/all_category_scores.csv), [cost evidence](releases/system1_v5_snap13_drex12_2026-12-11/cost_statistics.json) and [paired comparisons](releases/system1_v5_snap13_drex12_2026-12-11/dec11_paired_comparisons.json).
+- [T-Decision-1 report](releases/system1_v5_t_decision_2026-12-11/report.html#t-decision-update), [scores](releases/system1_v5_t_decision_2026-12-11/statistics.json), [categories](releases/system1_v5_t_decision_2026-12-11/all_category_scores.csv), [local audits](releases/system1_v5_t_decision_2026-12-11/t_decision_model_audits.json) and [paired results](releases/system1_v5_t_decision_2026-12-11/t_decision_paired_comparisons.json).
+- [Preserved December 11 hosted results](releases/system1_v5_snap13_drex12_2026-12-11/README_V5.md).
 - [Preserved December 3 hosted release and LingDT screen](releases/system1_v5_liquid13_lingdt_2026-12-03/README_V5.md).
 - [Preserved November 22 hosted release](releases/system1_v5_baseten_ms_deepseek_2026-11-22/README_V5.md).
 - [Preserved November 17 Liquid release](releases/system1_v5_liquid12_2026-11-17/README_V5.md).
