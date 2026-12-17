@@ -398,5 +398,13 @@ python3 scripts/validate_system1_v5_local_labels_2026_12_11.py results/releases/
 The hosted successor adds HY4 Flash and Qwen 4 Max with reasoning disabled. Offline validation checks both complete first-attempt runs, unchanged ledger prefixes, strict reasoning telemetry, pooled timings, reported USD, unknown charges and matched category outcomes.
 
 ```sh
-python3 scripts/validate_system1_v5_hy4_qwen4_2026_12_11.py results/releases/system1_v5_hy4_qwen4_2026-12-11 results/releases/system1_v5_local_labels_2026-12-11 --mirror docs/v5
+python3 scripts/validate_system1_v5_hy4_qwen4_2026_12_11.py results/releases/system1_v5_hy4_qwen4_2026-12-11 results/releases/system1_v5_local_labels_2026-12-11
+```
+
+## December 17 hosted decision models
+
+The validator recomputes full-bank scores, pooled timings, measured and estimated costs, the active version choices, and same-input category comparisons.
+
+```sh
+python3 scripts/validate_system1_v5_native_2026_12_17.py results/releases/system1_v5_native_2026-12-17 results/releases/system1_v5_hy4_qwen4_2026-12-11 --mirror docs/v5
 ```

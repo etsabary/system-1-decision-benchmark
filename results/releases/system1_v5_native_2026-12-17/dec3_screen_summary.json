@@ -1,0 +1,92 @@
+{
+  "lingdt_fast10": {
+    "label": "LingDT Decision Fast 1.0 · free",
+    "n": 100,
+    "role": "Hosted native",
+    "strict_usable": 61,
+    "strict_correct": 18,
+    "choice_only_usable": 100,
+    "choice_only_correct": 29,
+    "probability_rounding_only": 39,
+    "strict_probability_mass_tolerance": "0.000001",
+    "mean_ms": 1009.000049981405,
+    "median_ms": 1044.1801454871893,
+    "p95_ms": 1521.3339625450312,
+    "status_counts": {
+      "ok": 61,
+      "invalid_output": 39
+    },
+    "requested_model": "antdigital/lingdt-decision-fast-1.0:free",
+    "declared_snapshot": "antdigital/lingdt-decision-fast-1.0-20261126:free",
+    "returned_model": "antdigital/lingdt-decision-fast-1.0-20261126",
+    "provider": "Ant Digital",
+    "provider_tag": "antdigital/fp8",
+    "precision": "fp8",
+    "route": "https://openrouter.ai/api/alpha/decisions",
+    "category_count": 37,
+    "collection_dates_toronto": {
+      "2026-12-03": 100
+    },
+    "source_item_evidence_sha256": "ef26c1f362de569fbfc558a932ab1aaba2fec53eb3efd2f9dd8f46fbbcc70730",
+    "first_primaries_only": true,
+    "scored_retries": 0,
+    "readiness_excluded": true,
+    "cost_summary": {
+      "model_id": "lingdt_fast10",
+      "n": 100,
+      "reported_count": 100,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 0,
+      "reported_subtotal_usd": "0",
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": "0",
+      "known_usd_per_1000": "0",
+      "actual_charge_unknown_count": 0,
+      "actual_charge_telemetry": "reported"
+    },
+    "matched_comparisons": {
+      "liquid12_ultra": {
+        "n": 100,
+        "both_correct": 13,
+        "new_only_correct": 5,
+        "reference_only_correct": 49,
+        "neither_correct": 33,
+        "commonly_usable": 61,
+        "new_correct_on_common": 18,
+        "reference_correct_on_common": 37
+      },
+      "bison1": {
+        "n": 100,
+        "both_correct": 15,
+        "new_only_correct": 3,
+        "reference_only_correct": 54,
+        "neither_correct": 28,
+        "commonly_usable": 61,
+        "new_correct_on_common": 18,
+        "reference_correct_on_common": 48
+      },
+      "local_startlux_instant4b": {
+        "n": 100,
+        "both_correct": 12,
+        "new_only_correct": 6,
+        "reference_only_correct": 34,
+        "neither_correct": 48,
+        "commonly_usable": 61,
+        "new_correct_on_common": 18,
+        "reference_correct_on_common": 26
+      },
+      "liquid13_ultra": {
+        "n": 100,
+        "both_correct": 14,
+        "new_only_correct": 4,
+        "reference_only_correct": 54,
+        "neither_correct": 28,
+        "commonly_usable": 61,
+        "new_correct_on_common": 18,
+        "reference_correct_on_common": 45
+      }
+    }
+  }
+}

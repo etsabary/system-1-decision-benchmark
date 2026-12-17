@@ -1,49 +1,52 @@
 # System 1 Decision Benchmark · provisional v5
 
-This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 54 preceding configurations retain their recorded answers. Both OpenRouter references use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
+This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 56 preceding configurations retain their recorded answers. The December 17 native runs use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
 
-**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. All 56 complete configurations are retained and 38 configurations appear in the active graph after the threshold and explicit version-selection decision, with 11 superseded reference(s).
+**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 64 complete configurations. The active graph includes 41 after applying the threshold and version choices. The archive has 17 superseded configurations.
 
-[HY4 Flash and Qwen 4 Max](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#openrouter-references) · [T-Decision-1 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#t-decision-update) · [December 11 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec11-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
+[December 17 hosted decision models](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec17-native) · [HY4 Flash and Qwen 4 Max](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#openrouter-references) · [T-Decision-1 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#t-decision-update) · [December 11 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec11-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
 
 ## Main comparison
 
 **Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, and gold for reasoning-off LLM references.
 
-![Accuracy on the 1,456 retained questions](results/releases/system1_v5_hy4_qwen4_2026-12-11/comparison_accuracy.png)
+![Accuracy on the 1,456 retained questions](results/releases/system1_v5_native_2026-12-17/comparison_accuracy.png)
 
 | Configuration | Correct / 1,456 | Accuracy | Median | p95 | Selected-record known cost | Cost / 1,000 | Usable | Cost evidence |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | GPT-6.1 Terra · no reasoning | 1188/1,456 | 81.59% | 🟥 1,160 ms | 🟥 1,729 ms | 🟥 $0.75733 + ? | 🟥 $0.52014 + ? | 1454/1,456 | 1454 reported; 0 estimates; 0 free-access; 2 no-price/usage |
 | REAX 1.3 · ensemble | 1077/1,456 | 73.97% | 🟧 946 ms | 🟥 1,541 ms | 🟥 $1.14224 FX est. | 🟥 $0.78451 FX est. | 1456/1,456 | EUR 1.0204992 reported (1456 records); 1456 USD FX estimates; 0 unknown |
+| Fastino GLiDE 27B read-once BF16 | 1070/1,456 | 73.49% | 🟩 210 ms | 🟨 358 ms | 🟨 $0.02993 | 🟨 $0.02056 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | GPT-6 Sol · no reasoning | 1059/1,456 | 72.73% | 🟧 986 ms | 🟥 1,520 ms | 🟥 $1.51532 | 🟥 $1.04074 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
+| Gemini Decision 2 | 1055/1,456 | 72.46% | 🟩 195 ms | 🟨 301 ms | 🟥 $0.07751 | 🟥 $0.05323 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Liquid d1.3-ultra | 1030/1,456 | 70.74% | 🟩 227 ms | 🟥 1,210 ms | 🟨 $0.02881 + ? | 🟨 $0.01979 + ? | 1450/1,456 | 1450 reported; 0 estimates; 0 free-access; 6 no-price/usage |
 | D3 Ultra | 1024/1,456 | 70.33% | 🟩 172 ms | 🟨 338 ms | ⬜ Free access + ? | ⬜ Free access + ? | 1456/1,456 | 0 reported; 0 estimates; 1236 free-access; 220 no-price/usage |
-| Fastino GLiDE v2.3 BF16 | 1008/1,456 | 69.23% | 🟩 216 ms | 🟧 530 ms | 🟨 $0.02993 | 🟨 $0.02056 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
-| Drex Max v1.2 | 1000/1,456 | 68.68% | 🟨 335 ms | 🟨 465 ms | 🟨 $0.03145 | 🟨 $0.02160 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
+| Drex Max v2 | 996/1,456 | 68.41% | 🟨 277 ms | 🟨 395 ms | 🟨 $0.03145 | 🟨 $0.02160 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | Perplexity Decider v1.3 · native | 984/1,456 | 67.58% | 🟩 216 ms | 🟨 335 ms | 🟨 $0.01535 | 🟨 $0.01054 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
+| Jev 1.16 | 983/1,456 | 67.51% | 🟩 150 ms | 🟨 268 ms | 🟨 $0.02368 | 🟨 $0.01626 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Baseten Bison 1 | 980/1,456 | 67.31% | 🟨 280 ms | 🟧 955 ms | 🟥 $0.08062 | 🟥 $0.05537 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Mammoth-1 (latest named alias) | 970/1,456 | 66.62% | 🟩 188 ms | 🟧 727 ms | 🟧 $0.04833 + ? | 🟧 $0.03320 + ? | 1455/1,456 | 0 reported; 511 estimates; 724 free-access; 221 no-price/usage |
+| Liquid d1.3 | 961/1,456 | 66.00% | 🟩 207 ms | 🟨 318 ms | 🟩 $0.01378 | 🟩 $0.00946 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | HeyGen Decision 1 Turbo · preview | 959/1,456 | 65.87% | 🟨 271 ms | 🟧 899 ms | 🟥 $0.13255 | 🟥 $0.09104 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Turion Jev 31B | 954/1,456 | 65.52% | 🟧 510 ms | 🟥 1,029 ms | 🟩 $0.00110 + ? | 🟩 $0.00076 + ? | 1455/1,456 | 140 reported; 0 estimates; 0 free-access; 1316 no-price/usage |
 | Nimble v4.1 Max | 950/1,456 | 65.25% | 🟩 193 ms | 🟩 248 ms | 🟨 $0.03104 | 🟨 $0.02132 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | SubQ Snap 1.3 | 947/1,456 | 65.04% | 🟨 307 ms | 🟧 749 ms | ⬜ Unknown | ⬜ Unknown | 1456/1,456 | 1456 charges unknown |
 | HeyGen Decision 1 · Nov 12 | 937/1,456 | 64.35% | 🟨 340 ms | 🟧 947 ms | 🟥 $0.16276 | 🟥 $0.11178 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
+| Perplexity Guardian 1 Decider | 924/1,456 | 63.46% | 🟩 206 ms | 🟨 287 ms | 🟨 $0.01535 | 🟨 $0.01054 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Amos 1 Large | 888/1,456 | 60.99% | 🟨 363 ms | 🟧 972 ms | ⬜ Free access + ? | ⬜ Free access + ? | 1456/1,456 | 0 reported; 0 estimates; 1236 free-access; 220 no-price/usage |
 | Sonnet 5.5 · no thinking | 882/1,456 | 60.58% | 🟥 1,412 ms | 🟥 2,271 ms | 🟥 $2.90409 | 🟥 $1.99456 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | kettei-fat | 868/1,456 | 59.62% | 🟩 188 ms | 🟨 447 ms | 🟧 $0.03953 | 🟧 $0.02715 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Opus 5 · no thinking | 868/1,456 | 59.62% | 🟥 1,566 ms | 🟥 2,211 ms | 🟥 $5.94921 + ? | 🟥 $4.08600 + ? | 1271/1,456 | 1273 reported; 0 estimates; 0 free-access; 183 no-price/usage |
 | Respan Span-02 (20261015) | 858/1,456 | 58.93% | 🟨 484 ms | 🟥 2,176 ms | 🟩 $0.00820 | 🟩 $0.00563 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
+| Nemotron 3.5 Decision 8B BF16 | 850/1,456 | 58.38% | 🟩 189 ms | 🟨 309 ms | 🟧 $0.03915 | 🟧 $0.02689 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Morph Reflex | 841/1,456 | 57.76% | 🟨 354 ms | 🟧 514 ms | 🟨 $0.03266 | 🟨 $0.02243 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Levanto Sage 2 | 829/1,456 | 56.94% | 🟩 232 ms | 🟨 355 ms | 🟨 $0.03570 | 🟨 $0.02452 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Microsoft-Decision-1.1 | 827/1,456 | 56.80% | 🟨 325 ms | 🟧 996 ms | 🟨 $0.02941 | 🟨 $0.02020 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Qwen 4 Max · no reasoning | 826/1,456 | 56.73% | 🟧 838 ms | 🟥 1,911 ms | 🟥 $1.07133 | 🟥 $0.73580 | 1445/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Baseten Groundhog 1 | 824/1,456 | 56.59% | 🟨 271 ms | 🟧 866 ms | 🟨 $0.02822 | 🟨 $0.01938 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | T-Decision-1 9B Q5_K_M | 807/1,456 | 55.43% | 🟧 638 ms | 🟥 9,276 ms | ⬜ Unmetered local | ⬜ Unmetered local | 1456/1,456 | Hardware and electricity unmeasured |
-| Liquid d1.2 | 805/1,456 | 55.29% | 🟩 225 ms | 🟨 391 ms | 🟩 $0.01378 | 🟩 $0.00946 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
-| Gemini Decision 1 · Nov 11 | 798/1,456 | 54.81% | 🟨 372 ms | 🟨 496 ms | 🟥 $0.07975 | 🟥 $0.05477 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
-| Jev 1.14 | 786/1,456 | 53.98% | 🟩 173 ms | 🟨 472 ms | 🟧 $0.04736 | 🟧 $0.03253 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Mercury Decide | 767/1,456 | 52.68% | 🟨 255 ms | 🟥 1,217 ms | 🟨 $0.01575 + ? | 🟨 $0.01082 + ? | 1455/1,456 | 1455 reported; 0 estimates; 0 free-access; 1 no-price/usage |
+| Cloudflare Clef 2 | 745/1,456 | 51.17% | 🟩 225 ms | 🟨 438 ms | 🟥 $0.21210 | 🟥 $0.14567 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Celeris 1.1 Decision | 736/1,456 | 50.55% | 🟩 142 ms | 🟨 287 ms | 🟨 $0.03064 + ? | 🟨 $0.02105 + ? | 1456/1,456 | 0 reported; 1236 estimates; 0 free-access; 220 no-price/usage |
 | Elephant-1 | 720/1,456 | 49.45% | 🟩 124 ms | 🟨 268 ms | 🟨 $0.01697 + ? | 🟨 $0.01165 + ? | 1456/1,456 | 0 reported; 512 estimates; 724 free-access; 220 no-price/usage |
 | D3 Flash 9B Q4 | 704/1,456 | 48.35% | 🟧 577 ms | 🟥 6,616 ms | ⬜ Unmetered local | ⬜ Unmetered local | 1455/1,456 | Hardware and electricity unmeasured |
@@ -53,7 +56,83 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | Super Decider | 669/1,456 | 45.95% | 🟩 215 ms | 🟨 263 ms | 🟨 $0.02412 | 🟨 $0.01657 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Perplexity Decider Flash v1.3 · native | 667/1,456 | 45.81% | 🟩 125 ms | 🟩 147 ms | 🟩 $0.00767 | 🟩 $0.00527 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 
+## December 17 hosted decision models
+
+8 native configurations completed all 1,456 frozen text inputs. Operational accuracy scores the typed choice from the first attempt, when valid. Probability normalization and argmax agreement are reported separately. Raw output accounting and observed generated text are distinct measures. The free Raven trajectory run was still collecting at publication.
+
+### Fastino GLiDE 27B read-once BF16
+
+1,070/1,456 correct (73.49%), 1,456 usable. Median 209.73 ms and p95 357.56 ms. Rank 3 of 41 qualifying configurations. Captured tariffs estimate USD 0.02993292 across 1,456 rows.
+
+Fastino GLiDE v2.3 BF16 scored 1,008/1,456 at 216.11 ms median and 529.96 ms p95. On the same inputs, 123 were correct only for Fastino GLiDE 27B read-once BF16 and 61 only for Fastino GLiDE v2.3 BF16. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Applying a contextual content policy (27/27 versus 17/27). The largest relative deficit was Sequential procedures (17/47 versus 23/47).
+
+Requested fastino/GLiDE via https://api.fastino.ai/v1/systemone, pinned to Fastino. The declared response identity was glide_ro27. Precision was bf16. Provider output accounting was zero on 1,456, nonzero on 0, and unavailable on 0 first attempts. Response bodies showed generated text on 0 attempts. The responses omitted a separate reasoning-token counter. Fastino’s catalogue declares a 27B looped, read-once BF16 B200 configuration. Its mapping to the marketed GLiDE v1.3 name remains unverified.
+
+### Gemini Decision 2
+
+1,055/1,456 correct (72.46%), 1,456 usable. Median 195.01 ms and p95 300.56 ms. Rank 5 of 41 qualifying configurations. API reported USD 0.0775091 across 1,456 rows.
+
+Gemini Decision 1 · Nov 11 scored 798/1,456 at 372.08 ms median and 495.57 ms p95. On the same inputs, 344 were correct only for Gemini Decision 2 and 87 only for Gemini Decision 1 · Nov 11. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Tracking current conversational intention (32/33 versus 18/33). The largest relative deficit was Exceptions and priorities (21/24 versus 23/24).
+
+Requested google/gemini-decision-2 via https://openrouter.ai/api/v1/decisions, pinned to Google AI Studio (google-ai-studio). The declared response identity was google/gemini-decision-2-20261215. Precision was unknown. Provider output accounting was zero on 1,456, nonzero on 0, and unavailable on 0 first attempts. Response bodies showed generated text on 0 attempts. The responses omitted a separate reasoning-token counter.
+
+### Drex Max v2
+
+996/1,456 correct (68.41%), 1,456 usable. Median 277.48 ms and p95 394.91 ms. Rank 8 of 41 qualifying configurations. Captured tariffs estimate USD 0.03144932 across 1,456 rows. The aggregate Nace debit of USD 0.03155612 reconciled to the scored tariff estimate plus USD 0.00010680 estimated for the unscored readiness calls. The API omitted per-request dollar charges.
+
+Drex Max v1.2 scored 1,000/1,456 at 335.45 ms median and 465.07 ms p95. On the same inputs, 45 were correct only for Drex Max v2 and 49 only for Drex Max v1.2. Both returned usable answers on 1,456 inputs. Drex Max v2 answered 4 fewer questions correctly. It reduced median and p95 latency by 57.97 ms and 70.15 ms. The two captured tariff estimates were equal on this bank. Among categories with at least 20 inputs, the largest relative gain was Spatial tracking (31/35 versus 27/35). The largest relative deficit was Concurrent-history consistency (23/38 versus 27/38).
+
+Requested drex-max-v2 via https://console.nace.ai/v1/systemone, pinned to Nace. The declared response identity was drex-max-v2. Precision was unknown. Provider output accounting was zero on 0, nonzero on 1,456, and unavailable on 0 first attempts. Response bodies showed generated text on 0 attempts. The responses omitted a separate reasoning-token counter.
+
+### Jev 1.16
+
+983/1,456 correct (67.51%), 1,456 usable. Median 149.99 ms and p95 267.78 ms. Rank 10 of 41 qualifying configurations. API reported USD 0.023678466 across 1,456 rows.
+
+Jev 1.14 scored 786/1,456 at 172.76 ms median and 472.05 ms p95. On the same inputs, 320 were correct only for Jev 1.16 and 123 only for Jev 1.14. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Recognizing multiple requested actions (33/34 versus 17/34). The largest relative deficit was Forward conditionals (20/22 versus 22/22).
+
+Requested typesafe/jev-1.16 via https://openrouter.ai/api/v1/decisions, pinned to TypeSafe (typesafe). The declared response identity was typesafe/jev-1.16-20261216. Precision was unknown. Provider output accounting was zero on 0, nonzero on 1,456, and unavailable on 0 first attempts. Response bodies showed generated text on 0 attempts. The responses omitted a separate reasoning-token counter.
+
+### Liquid d1.3
+
+961/1,456 correct (66.00%), 1,456 usable. Median 207.39 ms and p95 318.34 ms. Rank 13 of 41 qualifying configurations. API reported USD 0.01377560 across 1,456 rows.
+
+Liquid d1.2 scored 805/1,456 at 224.86 ms median and 391.23 ms p95. On the same inputs, 283 were correct only for Liquid d1.3 and 127 only for Liquid d1.2. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Recognizing multiple requested actions (32/34 versus 22/34). The largest relative deficit was Temporal intervals (14/25 versus 20/25).
+
+Requested liquid/d1.3 via https://openrouter.ai/api/v1/decisions, pinned to Liquid (liquid). The declared response identity was liquid/d1.3-20261210. Precision was unknown. Provider output accounting was zero on 1,456, nonzero on 0, and unavailable on 0 first attempts. Response bodies showed generated text on 0 attempts. The responses omitted a separate reasoning-token counter.
+
+### Perplexity Guardian 1 Decider
+
+924/1,456 correct (63.46%), 1,456 usable. Median 206.50 ms and p95 286.68 ms. Rank 19 of 41 qualifying configurations. API reported USD 0.01534610 across 1,456 rows.
+
+Perplexity Decider v1.3 · native scored 984/1,456 at 215.68 ms median and 334.64 ms p95. On the same inputs, 138 were correct only for Perplexity Guardian 1 Decider and 198 only for Perplexity Decider v1.3 · native. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Value of information (26/40 versus 18/40). The largest relative deficit was Understanding requests and routing (20/31 versus 27/31).
+
+Requested perplexity/guardian-1-decider via https://openrouter.ai/api/v1/decisions, pinned to Perplexity (perplexity). The declared response identity was perplexity/guardian-1-decider-20261216. Precision was unknown. Provider output accounting was zero on 0, nonzero on 1,456, and unavailable on 0 first attempts. Response bodies showed generated text on 0 attempts. The responses omitted a separate reasoning-token counter.
+
+### Nemotron 3.5 Decision 8B BF16
+
+850/1,456 correct (58.38%), 1,456 usable. Median 189.05 ms and p95 308.84 ms. Rank 25 of 41 qualifying configurations. API reported USD 0.039154878 across 1,456 rows.
+
+Baseten Bison 1 scored 980/1,456 at 279.98 ms median and 954.95 ms p95. On the same inputs, 138 were correct only for Nemotron 3.5 Decision 8B BF16 and 268 only for Baseten Bison 1. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Reference binding (24/35 versus 19/35). The largest relative deficit was Tracking current conversational intention (22/33 versus 33/33).
+
+Requested nvidia/nemotron-3.5-decision-8b via https://openrouter.ai/api/v1/decisions, pinned to DeepInfra (deepinfra/bf16). The declared response identity was nvidia/nemotron-3.5-decision-8b-20261208. Precision was bf16. Provider output accounting was zero on 0, nonzero on 1,456, and unavailable on 0 first attempts. Response bodies showed generated text on 0 attempts. The responses omitted a separate reasoning-token counter.
+
+### Cloudflare Clef 2
+
+745/1,456 correct (51.17%), 1,456 usable. Median 225.33 ms and p95 438.10 ms. Rank 33 of 41 qualifying configurations. API reported USD 0.21209808 across 1,456 rows.
+
+Cloudflare Clef scored 615/1,456 at 341.92 ms median and 685.21 ms p95. On the same inputs, 298 were correct only for Cloudflare Clef 2 and 168 only for Cloudflare Clef. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Value of information (27/40 versus 9/40). The largest relative deficit was Reference binding (12/35 versus 16/35).
+
+Requested cloudflare/clef-2 via https://openrouter.ai/api/v1/decisions, pinned to Cloudflare (cloudflare). The declared response identity was cloudflare/clef-2-20261211. Precision was unknown. Provider output accounting was zero on 1,456, nonzero on 0, and unavailable on 0 first attempts. Response bodies showed generated text on 0 attempts. The responses omitted a separate reasoning-token counter.
+
+### Readiness checks
+
+Telnyx Decision Flash and Pro each returned HTTP 403 during readiness. Both have zero scored attempts. Jina Decision v1 and Solon 1.0 require provider API access for hosted testing. Both have zero scored attempts. [Jina Decision v1](https://jina.ai/models/jina-decision-v1) · [Sciforium Solon 1.0](https://www.sciforium.ai/models/solon-1-0) · [Telnyx decision access](https://developers.telnyx.com/docs/inference/decision-models)
+
+[Native configuration and usage audits](results/releases/system1_v5_native_2026-12-17/dec17_native_model_audits.json) · [Item-level usage, status and source hashes](results/releases/system1_v5_native_2026-12-17/dec17_native_usage.csv.gz) · [Catalogue and independent audit provenance](results/releases/system1_v5_native_2026-12-17/dec17_native_sources.json) · [Matched model and category outcomes](results/releases/system1_v5_native_2026-12-17/dec17_native_matched_results.json) · [Frozen preceding release manifest](results/releases/system1_v5_native_2026-12-17/parent_dec11_openrouter_manifest.json)
+
 ## HY4 Flash and Qwen 4 Max with reasoning disabled
+
+Ranks in this section describe the December 11 release.
 
 Two ordinary chat LLM references tested with reasoning disabled. Each received the same fixed 1,456 prompts as the earlier Terra test with the 16-token cap, a pinned OpenRouter provider, and no fallback. Catalogue entries declare the dated endpoints. Every response returned its undated model alias. The records verify routing and reported behavior. The served weights lack independent verification. The Qwen 4 Max result covers OpenRouter chat. QwenCloud’s native decision-model is a separate service outside this evaluation.
 
@@ -79,11 +158,11 @@ Against GPT-6.1 Terra on the same inputs, it got 81 right that Terra missed and 
 
 On the same 1,456 inputs, HY4 Flash · no reasoning had 171 unique correct and Qwen 4 Max · no reasoning had 371. Both got 455 correct and 1,444 responses were usable from both.
 
-[Run audit and configuration](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec11_openrouter_model_audits.json) · [Source and catalogue hashes](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec11_openrouter_sources.json) · [Item-level usage and reported charges](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec11_openrouter_usage_evidence.csv.gz) · [Matched comparisons across models and categories](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec11_openrouter_matched_results.json) · [Display names keyed by configuration](results/releases/system1_v5_hy4_qwen4_2026-12-11/display_names.json) · [Frozen previous presentation manifest](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_local_labels_manifest.json)
+[Run audit and configuration](results/releases/system1_v5_native_2026-12-17/dec11_openrouter_model_audits.json) · [Source and catalogue hashes](results/releases/system1_v5_native_2026-12-17/dec11_openrouter_sources.json) · [Item-level usage and reported charges](results/releases/system1_v5_native_2026-12-17/dec11_openrouter_usage_evidence.csv.gz) · [Matched comparisons across models and categories](results/releases/system1_v5_native_2026-12-17/dec11_openrouter_matched_results.json) · [Display names keyed by configuration](results/releases/system1_v5_native_2026-12-17/display_names.json) · [Frozen previous presentation manifest](results/releases/system1_v5_native_2026-12-17/parent_local_labels_manifest.json)
 
 ## T-Decision-1 on ASUS Ethernet
 
-Ranks in this section refer to the preceding 37-model comparison.
+Ranks in this section describe the December 11 T-Decision presentation, with 37 qualifying configurations.
 
 T-Decision-1 9B Q5_K_M scored 807/1,456 (55.43%), the highest score among recorded local full-bank v5 configurations. It ranks 25/37 among qualifying configurations, with all 1,456 replies usable. The median was 638.18 ms and the p95 was 9.28 s. 209 requests took over five seconds.
 
@@ -240,7 +319,7 @@ Four full-bank native hosted sessions add 5,824 first attempts, all usable, with
 
 Perplexity Decider v1.3 scored 984/1,456 (67.58%), versus v1.2’s 949; median response time was 215.68 ms versus 245.84 ms. Flash v1.3 scored 667/1,456 (45.81%) at a 124.87 ms median. HeyGen Decision 1 scored 937/1,456 (64.35%) at 340.16 ms, and Turbo preview 959/1,456 (65.87%) at 270.98 ms. Turbo adds 22 correct answers with lower measured median and API-reported cost. The paired HeyGen outcomes were 863 both correct, 74 standard-only, 96 Turbo-only and 423 neither. Both remain distinct native decision models; Turbo is preview, not an ordinary generative LLM reference.
 
-Current ranks are 8/38 for Perplexity Decider v1.3 · native, 11/38 for HeyGen Decision 1 Turbo · preview, 15/38 for HeyGen Decision 1 · Nov 12, and 38/38 for Perplexity Decider Flash v1.3 · native.
+Current ranks are 9/41 for Perplexity Decider v1.3 · native, 14/41 for HeyGen Decision 1 Turbo · preview, 18/41 for HeyGen Decision 1 · Nov 12, and 41/41 for Perplexity Decider Flash v1.3 · native.
 
 Perplexity’s native input tariffs of USD 0.02/M (Decider) and 0.01/M (Flash) yield captured estimates of USD 0.01534610 and 0.00767305. All 1,456 primaries per model have estimates, but actual API monetary charges are unreported for all 1,456; they are not reported zero charges. Separate readiness estimates of USD 0.00000194 and 0.00000097 are excluded. HeyGen API-reported charges total USD 0.16275784 standard and 0.13255038 Turbo, with no missing charges; their separate USD 0.00001666 and 0.00001071 readiness charges are excluded. These are session subtotals and captured tariffs, not future price guarantees.
 
@@ -249,7 +328,7 @@ Both Perplexity native /v1/decisions requests named explicit v1.3 versions; retu
 
 ## Gemini Decision 1: native hosted decisions
 
-Ranks in this section refer to the preceding 37-model comparison.
+Ranks in this section describe the December 11 T-Decision presentation, with 37 qualifying configurations.
 
 Gemini Decision 1 scored 798/1,456 (54.81%), with all 1,456 responses usable, ranking 27th among 37 active configurations. Median/p95 complete-response latency was 372.08/495.57 ms. API-reported charges total USD 0.0797482, with no missing charges; the separate USD 0.0000116 readiness charge is excluded.
 
@@ -260,7 +339,7 @@ This is OpenRouter’s native Decisions route pinned to Google AI Studio, reques
 
 ## D3 Flash 9B: a local comparison
 
-Ranks in this section refer to the preceding 37-model comparison.
+Ranks in this section describe the December 11 T-Decision presentation, with 37 qualifying configurations.
 
 D3 Flash 9B Q4_K_M scored 704/1,456 (48.35%), ranking 32nd among 37 qualifying configurations. Median/p95 response latency was 577/6,616 ms, with 1,455 usable responses. Rose names and bars identify this two-computer local setup alongside SingVL.
 
@@ -271,11 +350,11 @@ The user reports the same ASUS TUF Ryzen 7 and Lenovo Legion Intel Core i7 deplo
 
 ## SingVL: two-computer local inference
 
-Ranks in this section refer to the preceding 37-model comparison.
+Ranks in this section describe the December 11 T-Decision presentation, with 37 qualifying configurations.
 
 SingVL S1 4B Q4_K_M scored 698/1,456 (47.94%), with all 1,456 responses usable. Median/p95 complete-response latency was 344/1,164 ms. Rose model names and bars identify this two-computer local setup. The user reports an ASUS TUF with AMD Ryzen 7 and a Lenovo Legion with Intel Core i7, each with an RTX 2060 and 6 GB VRAM. The ASUS coordinates llama.cpp CUDA/RPC inference with the Lenovo worker over the LAN. Each GPU retains its own memory; the nominal total is 12 GB across the two computers. This is a different deployment from the purple local baselines. Hardware and electricity are unmetered, not zero; latency includes LAN and adapter overhead.
 
-The result meets the fixed 45% cutoff and now ranks 33rd among the 37 active configurations. It exceeds StartLux Instant 4B Q8 by 20 correct answers (1.37 percentage points). Necessary conditions (26/32) and forward conditionals (17/22) are relative strengths; robust decisions without a prior (3/39) and value of information (10/40) are weaknesses. Quantitative reasoning is 93/200 versus StartLux’s 75/200; scheduling is 27/54 versus 17/54, and conversational intention is 24/33 versus 14/33. StartLux leads request routing (19/31 versus 8/31) and value of information (20/40 versus 10/40). The overall lead masks different task profiles. The category figures are descriptive and do not establish a general advantage from adding a second GPU.
+The result meets the fixed 45% cutoff and ranked 33rd among the 37 active configurations. It exceeds StartLux Instant 4B Q8 by 20 correct answers (1.37 percentage points). Necessary conditions (26/32) and forward conditionals (17/22) are relative strengths; robust decisions without a prior (3/39) and value of information (10/40) are weaknesses. Quantitative reasoning is 93/200 versus StartLux’s 75/200; scheduling is 27/54 versus 17/54, and conversational intention is 24/33 versus 14/33. StartLux leads request routing (19/31 versus 8/31) and value of information (20/40 versus 10/40). The overall lead masks different task profiles. The category figures are descriptive and do not establish a general advantage from adding a second GPU.
 
 The serving API declares Q4_K_M weights, llama.cpp b12301-956591f45 and 4,096-token backend context and input allowance. The original 1,024-context 20-question screen is excluded. The hardware description is user-reported; actual GPU placement, weight-file identity, conversion correctness and zero-generation internals were not independently attested through the API. This score applies to the quantized compatibility runtime, not the original full-precision Transformers implementation. All responses returned valid typed decisions and reported zero output tokens, with no generated reasoning text observed.
 
@@ -302,71 +381,71 @@ Speed and cost use 🟩 green / 🟨 yellow / 🟧 orange / 🟥 red bands: ≤2
 
 ## Response time and cost
 
-Timings and costs use individual selected primary records. All 54 preceding configurations retain the same selected records. The T-Decision-1 configurations have separate evidence. Morph Reflex and REAX 1.3 retain their preceding full-bank sessions. Median and p95 include selected unsuccessful requests; they are never averages of category medians. Monetary amounts are selected-record charges or estimates, not guaranteed future prices.
+Timings and costs use individual selected primary records. All 56 preceding configurations retain the same selected records. The T-Decision-1 configurations have separate evidence. Morph Reflex and REAX 1.3 retain their preceding full-bank sessions. Median and p95 include selected unsuccessful requests; they are never averages of category medians. Monetary amounts are selected-record charges or estimates, not guaranteed future prices.
 
 Morph Reflex’s selected 1,456 primaries have API-reported USD charges of $0.032662362. REAX 1.3 reports EUR 1.0204992 across 1456 selected primaries. Its USD $1.14224475456 comparison is an FX estimate, using EUR 1 = USD 1.1193 from the ECB reference rate dated 2026-11-09. The converted USD amount was not reported by the provider. Exact native EUR nanos, conversion records and the captured rate receipt are downloadable. Readiness calls and other unscored requests remain outside these totals.
 
 ### Response time
 
-![Response time for provisional v5](results/releases/system1_v5_hy4_qwen4_2026-12-11/comparison_latency.png)
+![Response time for provisional v5](results/releases/system1_v5_native_2026-12-17/comparison_latency.png)
 
 ### Cost per 1,000 questions
 
-![Cost per 1,000 questions for provisional v5](results/releases/system1_v5_hy4_qwen4_2026-12-11/comparison_cost.png)
+![Cost per 1,000 questions for provisional v5](results/releases/system1_v5_native_2026-12-17/comparison_cost.png)
 
 ## Category results
 
 The category scale is fixed at 0–100%. Each cell shows correct/retained total and percentage; ★ marks all tied leaders. Category sizes vary after removal.
 
-![Fixed accuracy scale](results/releases/system1_v5_hy4_qwen4_2026-12-11/accuracy_legend.png)
+![Fixed accuracy scale](results/releases/system1_v5_native_2026-12-17/accuracy_legend.png)
 
 ### Rules, evidence and logical scope
 
 F01 Lookup and filtering (n=5); F02 Forward conditionals (n=22); F03 Necessary conditions (n=32); F04 Boolean scope (n=18); F05 Quantifiers and sets (n=9); F11 Sufficiency and inconsistency (n=29).
 
-![Rules, evidence and logical scope accuracy with retained counts and tied leaders](results/releases/system1_v5_hy4_qwen4_2026-12-11/categories_rules.png)
+![Rules, evidence and logical scope accuracy with retained counts and tied leaders](results/releases/system1_v5_native_2026-12-17/categories_rules.png)
 
 ### Ordering, schedules and assignments
 
 F06 Comparisons (n=7); F07 Scheduling (n=54); F08 One-to-one assignments (n=44); F14 Temporal intervals (n=25); F22 Preference ordering (n=9).
 
-![Ordering, schedules and assignments accuracy with retained counts and tied leaders](results/releases/system1_v5_hy4_qwen4_2026-12-11/categories_ordering.png)
+![Ordering, schedules and assignments accuracy with retained counts and tied leaders](results/releases/system1_v5_native_2026-12-17/categories_ordering.png)
 
 ### State tracking and perspectives
 
 F09 Exact truth counting (n=68); F10 Truth-teller consistency (n=69); F12 Object swaps (n=43); F13 Sequential procedures (n=47); F15 Spatial tracking (n=35); F16 Reference binding (n=35); F17 Beliefs and perspectives (n=19).
 
-![State tracking and perspectives accuracy with retained counts and tied leaders](results/releases/system1_v5_hy4_qwen4_2026-12-11/categories_state.png)
+![State tracking and perspectives accuracy with retained counts and tied leaders](results/releases/system1_v5_native_2026-12-17/categories_state.png)
 
 ### Causes, plans and authoritative evidence
 
 F18 Causal intervention (n=37); F19 Exceptions and priorities (n=24); F20 Planning (n=16); F21 Directed reachability (n=5); F23 Rule counterexamples (n=14); F24 Authority and stale records (n=8); F25 Fault diagnosis (n=11).
 
-![Causes, plans and authoritative evidence accuracy with retained counts and tied leaders](results/releases/system1_v5_hy4_qwen4_2026-12-11/categories_causes.png)
+![Causes, plans and authoritative evidence accuracy with retained counts and tied leaders](results/releases/system1_v5_native_2026-12-17/categories_causes.png)
 
 ### Decisions under uncertainty
 
 F26 Probabilistic risk (n=30); F27 Value of information (n=40); F28 Robust decisions without a prior (n=39); F29 Strategic decisions (n=39); F30 Concurrent-history consistency (n=38); F31 Information-flow security (n=36).
 
-![Decisions under uncertainty accuracy with retained counts and tied leaders](results/releases/system1_v5_hy4_qwen4_2026-12-11/categories_uncertainty.png)
+![Decisions under uncertainty accuracy with retained counts and tied leaders](results/releases/system1_v5_native_2026-12-17/categories_uncertainty.png)
 
 ### Practical decisions: scope, policy and actions
 
 P01 Understanding requests and routing (n=31); P02 Recognizing multiple requested actions (n=34); P03 Tracking current conversational intention (n=33); P04 Selecting a tool or requesting clarification (n=35); P05 Checking authorization and scope (n=35).
 
-![Practical decisions: scope, policy and actions accuracy with retained counts and tied leaders](results/releases/system1_v5_hy4_qwen4_2026-12-11/categories_practical_actions.png)
+![Practical decisions: scope, policy and actions accuracy with retained counts and tied leaders](results/releases/system1_v5_native_2026-12-17/categories_practical_actions.png)
 
 ### Practical decisions: evidence, security and quality
 
 P06 Making decisions with untrusted content (n=35); P07 Applying a contextual content policy (n=27); P08 Extracting and normalizing facts (n=36); P09 Checking claims against supplied evidence (n=32); P10 Assigning severity or priority from a rubric (n=31).
 
-![Practical decisions: evidence, security and quality accuracy with retained counts and tied leaders](results/releases/system1_v5_hy4_qwen4_2026-12-11/categories_practical_evidence.png)
+![Practical decisions: evidence, security and quality accuracy with retained counts and tied leaders](results/releases/system1_v5_native_2026-12-17/categories_practical_evidence.png)
 
 ### IQ sequences and admissions-style mathematics
 
 F32 Numerical pattern recognition (n=20); F33 Quantitative reasoning (n=200).
 
-![IQ sequences and admissions-style mathematics accuracy with retained counts and tied leaders](results/releases/system1_v5_hy4_qwen4_2026-12-11/categories_numerical.png)
+![IQ sequences and admissions-style mathematics accuracy with retained counts and tied leaders](results/releases/system1_v5_native_2026-12-17/categories_numerical.png)
 
 ## ASUS native v5 partial screens
 
@@ -384,15 +463,15 @@ The user confirmed one ASUS RTX 2060 running the publisher’s native PyTorch im
 
 Initial model loading, synthetic readiness and oversize checks, earlier 2,048-context per-request preflight, pre-score 4,096-context readiness cycles and the unscored monitor diagnostic are excluded. An unscored control test found that GET /props unloaded native weights; monitoring was changed to catalogue-only before any scored primary. Those earlier records remain separately archived. Source rights, frozen cohort-conditioned question selection, AQuA error-selection dependence and the unresolved original MAIQ item-rights caveat remain unchanged; the 120 companion diagnostics retain separate denominators.
 
-- [Screen method, stops and runtime limitations](results/releases/system1_v5_hy4_qwen4_2026-12-11/ASUS_NATIVE_SCREEN_NOTES.md)
-- [Separate 100-question screen summaries](results/releases/system1_v5_hy4_qwen4_2026-12-11/asus_native_screen_statistics.json)
-- [Server-declared runtime profiles and source hashes](results/releases/system1_v5_hy4_qwen4_2026-12-11/asus_native_screen_profiles.json)
-- [Partial-screen individual timing evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/asus_native_screen_timing.csv.gz)
-- [Partial-screen unmetered cost evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/asus_native_screen_cost.csv.gz)
-- [Partial-screen correctness and usability booleans](results/releases/system1_v5_hy4_qwen4_2026-12-11/asus_native_screen_correctness.csv.gz)
-- [Partial-screen native usage and record hashes](results/releases/system1_v5_hy4_qwen4_2026-12-11/asus_native_screen_usage.csv.gz)
-- [Partial-screen audit and review provenance](results/releases/system1_v5_hy4_qwen4_2026-12-11/asus_native_screen_audit.json)
-- [Frozen full-bank parent manifest](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_hosted_refresh_manifest.json)
+- [Screen method, stops and runtime limitations](results/releases/system1_v5_native_2026-12-17/ASUS_NATIVE_SCREEN_NOTES.md)
+- [Separate 100-question screen summaries](results/releases/system1_v5_native_2026-12-17/asus_native_screen_statistics.json)
+- [Server-declared runtime profiles and source hashes](results/releases/system1_v5_native_2026-12-17/asus_native_screen_profiles.json)
+- [Partial-screen individual timing evidence](results/releases/system1_v5_native_2026-12-17/asus_native_screen_timing.csv.gz)
+- [Partial-screen unmetered cost evidence](results/releases/system1_v5_native_2026-12-17/asus_native_screen_cost.csv.gz)
+- [Partial-screen correctness and usability booleans](results/releases/system1_v5_native_2026-12-17/asus_native_screen_correctness.csv.gz)
+- [Partial-screen native usage and record hashes](results/releases/system1_v5_native_2026-12-17/asus_native_screen_usage.csv.gz)
+- [Partial-screen audit and review provenance](results/releases/system1_v5_native_2026-12-17/asus_native_screen_audit.json)
+- [Frozen full-bank parent manifest](results/releases/system1_v5_native_2026-12-17/parent_hosted_refresh_manifest.json)
 
 
 
@@ -407,7 +486,6 @@ V5 uses the retained 1,456-question bank and 45% cutoff. Historical v4 scores be
 - **Drex v2.0: v5 653/1,456 (44.85%)**; coverage 95.26%. Historical v4: 1296/2,157 (60.08%).
 - **D3 Artemis 9B IQ3_M: v5 631/1,456 (43.34%)**; coverage 88.74%. Historical v4: 1322/2,157 (61.29%).
 - **HY4 Flash · no reasoning: v5 626/1,456 (42.99%)**. Coverage 99.93%.
-- **Cloudflare Clef: v5 615/1,456 (42.24%)**; coverage 100.00%. Historical v4: 1299/2,157 (60.22%).
 - **Cerno 4B v1.2 NF4: v5 598/1,456 (41.07%)**; coverage 89.90%. Historical v4: 1276/2,157 (59.16%).
 - **DeepSeek V4.1 Flash 1017 · reasoning off: v5 528/1,456 (36.26%)**; coverage 85.10%.
 - **meraGPT Decider 1: v5 338/1,456 (23.21%)**; coverage 100.00%. Historical v4: 620/2,157 (28.74%).
@@ -427,16 +505,22 @@ Version replacement is separate from the 45% cutoff. All measurements and record
 - **Liquid d1.2-ultra: 956/1,456 (65.66%)**; median/p95 270/983 ms; known cost $0.02893. Superseded by the separately tested native version, not below cutoff.
 - **SubQ Snap 1.2: 927/1,456 (63.67%)**; median/p95 174/195 ms; known cost $0.03145. Superseded by the separately tested native version, not below cutoff.
 - **Drex Max v1.1 · Nace native: 996/1,456 (68.41%)**; median/p95 345/490 ms; known cost $0.02355 + ?. Superseded by the separately tested native version, not below cutoff.
+- Fastino GLiDE v2.3 BF16 scored 1,008/1,456 (69.23%). The active version choice is Fastino GLiDE 27B read-once BF16.
+- Gemini Decision 1 · Nov 11 scored 798/1,456 (54.81%). The active version choice is Gemini Decision 2.
+- Drex Max v1.2 scored 1,000/1,456 (68.68%). The active version choice is Drex Max v2.
+- Jev 1.14 scored 786/1,456 (53.98%). The active version choice is Jev 1.16.
+- Liquid d1.2 scored 805/1,456 (55.29%). The active version choice is Liquid d1.3.
+- Cloudflare Clef scored 615/1,456 (42.24%). The active version choice is Cloudflare Clef 2.
 
 ## Historical v4 exploratory screens
 
 These are unchanged historical samples with their original denominators, not v5 scores or classifications against its threshold. No stopped test was resumed.
 
-- **Strike 1:** 57/100 correct; free-tier screen stopped after 100 requests. [Historical method and limits](results/releases/system1_v5_hy4_qwen4_2026-12-11/STRIKE_SCREEN_NOTES.md).
-- **Hanzo Kai 1.9:** 46/244 correct; the free daily cap was followed by a separate eight-hour plan window after credits were purchased. The user stopped the test. [Historical method and limits](results/releases/system1_v5_hy4_qwen4_2026-12-11/KAI_CASE_NOTE.md).
-- **THIS/THAT 1.2 and GLiNER2.5-Decide:** THIS/THAT: 32/100 correct. GLiNER: 4/14 usable answers, plus 6 input-length rejections in 20 attempts. [Historical method and limits](results/releases/system1_v5_hy4_qwen4_2026-12-11/LOCAL_SCREEN_NOTES.md).
-- **Hindsight and Lumma:** Hindsight: 29/100 correct. Lumma: 452/799 attempts correct, including an unavailable request. [Historical method and limits](results/releases/system1_v5_hy4_qwen4_2026-12-11/NEW_LOCAL_SCREEN_NOTES.md).
-- **GPT-6 Luna Decisions:** 82/181 correct on the separately attempted additions; historical baseline 758/1,342. The expansion stopped below its recorded 50% rule. [Historical method and limits](results/releases/system1_v5_hy4_qwen4_2026-12-11/OPENAI_DECISIONS_NOTES.md).
+- **Strike 1:** 57/100 correct; free-tier screen stopped after 100 requests. [Historical method and limits](results/releases/system1_v5_native_2026-12-17/STRIKE_SCREEN_NOTES.md).
+- **Hanzo Kai 1.9:** 46/244 correct; the free daily cap was followed by a separate eight-hour plan window after credits were purchased. The user stopped the test. [Historical method and limits](results/releases/system1_v5_native_2026-12-17/KAI_CASE_NOTE.md).
+- **THIS/THAT 1.2 and GLiNER2.5-Decide:** THIS/THAT: 32/100 correct. GLiNER: 4/14 usable answers, plus 6 input-length rejections in 20 attempts. [Historical method and limits](results/releases/system1_v5_native_2026-12-17/LOCAL_SCREEN_NOTES.md).
+- **Hindsight and Lumma:** Hindsight: 29/100 correct. Lumma: 452/799 attempts correct, including an unavailable request. [Historical method and limits](results/releases/system1_v5_native_2026-12-17/NEW_LOCAL_SCREEN_NOTES.md).
+- **GPT-6 Luna Decisions:** 82/181 correct on the separately attempted additions; historical baseline 758/1,342. The expansion stopped below its recorded 50% rule. [Historical method and limits](results/releases/system1_v5_native_2026-12-17/OPENAI_DECISIONS_NOTES.md).
 
 ## Selection, scope and limitations
 
@@ -448,131 +532,131 @@ The smaller bank reduces future requests by **701/2,157 (32.5%)**. Token charges
 
 ## Question origins and licenses
 
-The retained bank has **1,236 questions from the project development bank, 20 MAIQ number sequences and 200 AQuA quantitative questions**. AQuA-RAT declares Apache-2.0 and contains crowdsourced admissions-style mathematics, not authenticated official GRE or SAT questions. MAIQ’s repository declares MIT, but original human-test item rights remain unestablished; inclusion retains that caveat. The development lineage does not fully establish individual authorship or possible external influences for every project-bank item. The project MIT license does not supersede third-party rights. The two noncommercial LogiQA items remain outside the bank. [Full source and license notices](results/releases/system1_v5_hy4_qwen4_2026-12-11/SOURCE_AND_LICENSES.md).
+The retained bank has **1,236 questions from the project development bank, 20 MAIQ number sequences and 200 AQuA quantitative questions**. AQuA-RAT declares Apache-2.0 and contains crowdsourced admissions-style mathematics, not authenticated official GRE or SAT questions. MAIQ’s repository declares MIT, but original human-test item rights remain unestablished; inclusion retains that caveat. The development lineage does not fully establish individual authorship or possible external influences for every project-bank item. The project MIT license does not supersede third-party rights. The two noncommercial LogiQA items remain outside the bank. [Full source and license notices](results/releases/system1_v5_native_2026-12-17/SOURCE_AND_LICENSES.md).
 
 ## Download and reproducibility
 
 Ranks in archived collection notes and release-time analysis files describe their original dated cohort. The main comparison uses the current cohort. Liquid’s dated analysis retains its November 17 cohort of 33 active models, and Nimble/SubQ retains its November 15 cohort of 34.
 
-- [Answer-free provisional v5 questions](results/releases/system1_v5_hy4_qwen4_2026-12-11/questions_1456.jsonl)
-- [Question-level origin and license metadata](results/releases/system1_v5_hy4_qwen4_2026-12-11/source_metadata_1456.jsonl)
-- [Source and license notes](results/releases/system1_v5_hy4_qwen4_2026-12-11/SOURCE_AND_LICENSES.md)
-- [All model summaries](results/releases/system1_v5_hy4_qwen4_2026-12-11/statistics.json)
-- [All models by 43 categories](results/releases/system1_v5_hy4_qwen4_2026-12-11/all_category_scores.csv)
-- [Retained timing and status evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/timing_evidence.csv.gz)
-- [Retained cost evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/cost_evidence.csv.gz)
-- [Retained cost summaries](results/releases/system1_v5_hy4_qwen4_2026-12-11/cost_statistics.json)
-- [Category guide](results/releases/system1_v5_hy4_qwen4_2026-12-11/category_guide.json)
-- [701 removed question IDs and categories](results/releases/system1_v5_hy4_qwen4_2026-12-11/removed_items.csv)
-- [1,456 retained question IDs and categories](results/releases/system1_v5_hy4_qwen4_2026-12-11/retained_items.csv)
-- [Fixed selection cohort and subset provenance](results/releases/system1_v5_hy4_qwen4_2026-12-11/selection_provenance.json)
-- [Retained correctness and usability booleans](results/releases/system1_v5_hy4_qwen4_2026-12-11/correctness_evidence.csv.gz)
-- [Removed-item correctness and usability booleans](results/releases/system1_v5_hy4_qwen4_2026-12-11/removed_correctness_evidence.csv.gz)
-- [Historical no-answer recovery evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/transport_recoveries.json)
-- [Historical collection recovery evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/model_collection_recoveries.json)
-- [Historical context diagnostics](results/releases/system1_v5_hy4_qwen4_2026-12-11/model_context_diagnostics.json)
-- [Subset audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/audit_receipt.json)
-- [Release checksums](results/releases/system1_v5_hy4_qwen4_2026-12-11/manifest.json)
-- [Morph and REAX configuration, collection and billing notes](results/releases/system1_v5_hy4_qwen4_2026-12-11/HOSTED_MODEL_NOTES.md)
-- [Independent new-model audit summaries](results/releases/system1_v5_hy4_qwen4_2026-12-11/hosted_model_audits.json)
-- [New-model cost summaries](results/releases/system1_v5_hy4_qwen4_2026-12-11/hosted_cost_summaries.json)
-- [Full-bank REAX, Terra, Fastino and Morph comparisons](results/releases/system1_v5_hy4_qwen4_2026-12-11/new_model_comparison.json)
-- [REAX ensemble accuracy, speed and cost trade-off](results/releases/system1_v5_hy4_qwen4_2026-12-11/REAX_TERRA_COMPARISON.md)
-- [Native EUR charges and separately estimated USD conversion](results/releases/system1_v5_hy4_qwen4_2026-12-11/native_currency_cost_evidence.csv.gz)
-- [Captured ECB rate receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/fx_receipt.json)
-- [Captured ECB exchange-rate XML](results/releases/system1_v5_hy4_qwen4_2026-12-11/ecb_eurofxref_2026-11-09.xml)
-- [Frozen initial v5 audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/baseline_v5_audit_receipt.json)
-- [Drex native version, replacement and collection notes](results/releases/system1_v5_hy4_qwen4_2026-12-11/DREX_VERSION_NOTES.md)
-- [Drex old/new paired comparison and replacement decision](results/releases/system1_v5_hy4_qwen4_2026-12-11/drex_comparison.json)
-- [Drex first-primary audit](results/releases/system1_v5_hy4_qwen4_2026-12-11/drex_model_audit.json)
-- [Drex per-primary input usage and retained raw output counters](results/releases/system1_v5_hy4_qwen4_2026-12-11/drex_usage_evidence.csv.gz)
-- [Drex raw output-counter interpretation](results/releases/system1_v5_hy4_qwen4_2026-12-11/drex_counter_policy.json)
-- [Drex version and provider provenance](results/releases/system1_v5_hy4_qwen4_2026-12-11/drex_version_provenance.json)
-- [Drex concurrency and rate-limit collection phases](results/releases/system1_v5_hy4_qwen4_2026-12-11/drex_transport_phases.json)
-- [Frozen preceding hosted-release audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_hosted_audit_receipt.json)
-- [SingVL distributed deployment and collection notes](results/releases/system1_v5_hy4_qwen4_2026-12-11/SINGVL_DISTRIBUTED_NOTES.md)
-- [User-reported hardware and captured serving configuration](results/releases/system1_v5_hy4_qwen4_2026-12-11/singvl_hardware.json)
-- [Independent SingVL first-primary audit](results/releases/system1_v5_hy4_qwen4_2026-12-11/singvl_model_audit.json)
-- [Per-primary native usage and source hashes](results/releases/system1_v5_hy4_qwen4_2026-12-11/singvl_usage_evidence.csv.gz)
-- [Historical SingVL release-time category analysis](results/releases/system1_v5_hy4_qwen4_2026-12-11/singvl_analysis.json)
-- [Previous Drex-release audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_drex_audit_receipt.json)
-- [D3 Flash configuration and neutral collection record](results/releases/system1_v5_hy4_qwen4_2026-12-11/D3_FLASH_NOTES.md)
-- [D3 user-reported deployment and serving configuration](results/releases/system1_v5_hy4_qwen4_2026-12-11/d3_flash_hardware.json)
-- [Independent D3 first-primary audit](results/releases/system1_v5_hy4_qwen4_2026-12-11/d3_flash_model_audit.json)
-- [D3 native usage and retained missing telemetry](results/releases/system1_v5_hy4_qwen4_2026-12-11/d3_flash_usage_evidence.csv.gz)
-- [D3 request pacing and retained timeout evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/d3_flash_transport_phases.json)
-- [Historical D3 release-time category and paired analysis](results/releases/system1_v5_hy4_qwen4_2026-12-11/d3_flash_analysis.json)
-- [D3 against every preceding model by category](results/releases/system1_v5_hy4_qwen4_2026-12-11/d3_flash_category_comparison.csv)
-- [Frozen preceding SingVL audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_singvl_audit_receipt.json)
-- [Gemini native configuration and collection notes](results/releases/system1_v5_hy4_qwen4_2026-12-11/GEMINI_DECISION1_NOTES.md)
-- [Independent Gemini first-primary audit](results/releases/system1_v5_hy4_qwen4_2026-12-11/gemini_decision1_model_audit.json)
-- [Gemini per-primary usage, declared snapshot and API-reported USD](results/releases/system1_v5_hy4_qwen4_2026-12-11/gemini_decision1_usage_evidence.csv.gz)
-- [Gemini release-time categories and paired comparisons](results/releases/system1_v5_hy4_qwen4_2026-12-11/gemini_decision1_analysis.json)
-- [Gemini against all 37 preceding models by category](results/releases/system1_v5_hy4_qwen4_2026-12-11/gemini_decision1_category_comparison.csv)
-- [Frozen preceding D3 audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_d3_flash_audit_receipt.json)
-- [Nimble/SubQ versions, measured tradeoffs and billing limits](results/releases/system1_v5_hy4_qwen4_2026-12-11/NIMBLE_SUBQ_NOTES.md)
-- [Two first-primary audits](results/releases/system1_v5_hy4_qwen4_2026-12-11/nimble_subq_model_audits.json)
-- [Native usage, hashes and complete captured-tariff estimates](results/releases/system1_v5_hy4_qwen4_2026-12-11/nimble_subq_usage_evidence.csv.gz)
-- [All43categories/current34-model competition ranks and leader comparisons](results/releases/system1_v5_hy4_qwen4_2026-12-11/nimble_subq_analysis.json)
-- [Old/new counts and current-cohort category ranks](results/releases/system1_v5_hy4_qwen4_2026-12-11/nimble_subq_category_comparison.csv)
-- [Nimble paired version comparison](results/releases/system1_v5_hy4_qwen4_2026-12-11/nimble_version_comparison.json)
-- [SubQ regression and equal-estimate comparison](results/releases/system1_v5_hy4_qwen4_2026-12-11/subq_version_comparison.json)
-- [Nimble measured category pattern](results/releases/system1_v5_hy4_qwen4_2026-12-11/nimble_v41_max_STRENGTHS_WEAKNESSES.md)
-- [SubQ measured category pattern](results/releases/system1_v5_hy4_qwen4_2026-12-11/subq_snap12_STRENGTHS_WEAKNESSES.md)
-- [Nimble against all42 preceding configurations](results/releases/system1_v5_hy4_qwen4_2026-12-11/nimble_v41_max_paired_comparison_all42.json)
-- [SubQ against all42 preceding configurations](results/releases/system1_v5_hy4_qwen4_2026-12-11/subq_snap12_paired_comparison_all42.json)
-- [Frozen predecessor manifest](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_asus_manifest.json)
-- [Perplexity/HeyGen configuration, version replacement and cost qualifications](results/releases/system1_v5_hy4_qwen4_2026-12-11/HOSTED_REFRESH_NOTES.md)
-- [Four native hosted first-primary audits](results/releases/system1_v5_hy4_qwen4_2026-12-11/hosted_refresh_model_audits.json)
-- [Four native hosted usage and cost records](results/releases/system1_v5_hy4_qwen4_2026-12-11/hosted_refresh_usage_evidence.csv.gz)
-- [Historical November13 release-time category and paired analyses](results/releases/system1_v5_hy4_qwen4_2026-12-11/hosted_refresh_analysis.json)
-- [Four models against every other measured configuration by category](results/releases/system1_v5_hy4_qwen4_2026-12-11/hosted_refresh_category_comparison.csv)
-- [Perplexity native version replacement decision](results/releases/system1_v5_hy4_qwen4_2026-12-11/pplx_version_comparison.json)
-- [Frozen preceding Gemini-release audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_gemini_audit_receipt.json)
-- [November 22 model audits](results/releases/system1_v5_hy4_qwen4_2026-12-11/nov22_model_audits.json)
-- [November 22 per-item usage and route evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/nov22_usage_evidence.csv.gz)
-- [November 22 matched model outcomes](results/releases/system1_v5_hy4_qwen4_2026-12-11/nov22_paired_comparisons.json)
-- [Frozen November 17 manifest](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_liquid12_manifest.json)
-- [Local configurations, coverage and measurement scope](results/releases/system1_v5_hy4_qwen4_2026-12-11/t_decision_model_audits.json)
-- [Matched first 50, full-bank and category comparisons](results/releases/system1_v5_hy4_qwen4_2026-12-11/t_decision_paired_comparisons.json)
-- [9B full-bank usage and source hashes](results/releases/system1_v5_hy4_qwen4_2026-12-11/t_decision_usage_evidence.csv.gz)
-- [2B and 4B screen timings](results/releases/system1_v5_hy4_qwen4_2026-12-11/t_decision_screen_timing.csv.gz)
-- [2B and 4B unmetered cost evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/t_decision_screen_cost.csv.gz)
-- [2B and 4B correctness and usability flags](results/releases/system1_v5_hy4_qwen4_2026-12-11/t_decision_screen_correctness.csv.gz)
-- [2B and 4B native usage and source hashes](results/releases/system1_v5_hy4_qwen4_2026-12-11/t_decision_screen_usage.csv.gz)
-- [Preserved December 11 hosted release manifest](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_dec11_hosted_manifest.json)
-- [Preserved December 11 hosted audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_dec11_hosted_audit_receipt.json)
-- [December 11 hosted model audits and cost notes](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec11_model_audits.json)
-- [December 11 hosted per-item native usage and source hashes](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec11_usage_evidence.csv.gz)
-- [December 11 hosted matched model and category outcomes](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec11_paired_comparisons.json)
-- [December 11 hosted calibration metrics on jointly usable inputs](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec11_calibration_diagnostics.json)
-- [Preserved December 3 release manifest](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_dec3_manifest.json)
-- [Preserved December 3 audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_dec3_audit_receipt.json)
-- [December 3 screen summaries and matched comparisons](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec3_screen_summary.json)
-- [December 3 per-item screen evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec3_screen_evidence.csv.gz)
-- [December 3 full-bank model audit](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec3_model_audits.json)
-- [December 3 per-item full-bank usage evidence](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec3_usage_evidence.csv.gz)
-- [December 3 full-bank paired comparisons](results/releases/system1_v5_hy4_qwen4_2026-12-11/dec3_paired_comparisons.json)
-- [Preserved November 22 release manifest](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_nov22_manifest.json)
-- [Preserved November 22 audit receipt](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_nov22_audit_receipt.json)
-- [Liquid version tradeoffs and collection limits](results/releases/system1_v5_hy4_qwen4_2026-12-11/LIQUID12_NOTES.md)
-- [Two native first-primary audits](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_model_audits.json)
-- [Native usage, reported USD and source hashes](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_usage_evidence.csv.gz)
-- [All43categories and current33-model ranks](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_current_analysis.json)
-- [Pair and predecessor matched outcomes](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_pair_version_comparison.json)
-- [Frozen preceding dated manifest](results/releases/system1_v5_hy4_qwen4_2026-12-11/parent_nimble_subq_manifest.json)
-- [Liquid d1.2-ultra historical collection analysis: FINAL_ANALYSIS.json](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_ultra_FINAL_ANALYSIS.json)
-- [Liquid d1.2-ultra historical collection analysis: STRENGTHS_WEAKNESSES.json](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_ultra_STRENGTHS_WEAKNESSES.json)
-- [Liquid d1.2-ultra historical collection analysis: paired_comparison_all44.json](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_ultra_paired_comparison_all44.json)
-- [Liquid d1.2-ultra historical collection analysis: category_comparison_all44.csv](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_ultra_category_comparison_all44.csv)
-- [Liquid d1.2 historical collection analysis: FINAL_ANALYSIS.json](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_FINAL_ANALYSIS.json)
-- [Liquid d1.2 historical collection analysis: STRENGTHS_WEAKNESSES.json](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_STRENGTHS_WEAKNESSES.json)
-- [Liquid d1.2 historical collection analysis: paired_comparison_all44.json](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_paired_comparison_all44.json)
-- [Liquid d1.2 historical collection analysis: category_comparison_all44.csv](results/releases/system1_v5_hy4_qwen4_2026-12-11/liquid12_category_comparison_all44.csv)
+- [Answer-free provisional v5 questions](results/releases/system1_v5_native_2026-12-17/questions_1456.jsonl)
+- [Question-level origin and license metadata](results/releases/system1_v5_native_2026-12-17/source_metadata_1456.jsonl)
+- [Source and license notes](results/releases/system1_v5_native_2026-12-17/SOURCE_AND_LICENSES.md)
+- [All model summaries](results/releases/system1_v5_native_2026-12-17/statistics.json)
+- [All models by 43 categories](results/releases/system1_v5_native_2026-12-17/all_category_scores.csv)
+- [Retained timing and status evidence](results/releases/system1_v5_native_2026-12-17/timing_evidence.csv.gz)
+- [Retained cost evidence](results/releases/system1_v5_native_2026-12-17/cost_evidence.csv.gz)
+- [Retained cost summaries](results/releases/system1_v5_native_2026-12-17/cost_statistics.json)
+- [Category guide](results/releases/system1_v5_native_2026-12-17/category_guide.json)
+- [701 removed question IDs and categories](results/releases/system1_v5_native_2026-12-17/removed_items.csv)
+- [1,456 retained question IDs and categories](results/releases/system1_v5_native_2026-12-17/retained_items.csv)
+- [Fixed selection cohort and subset provenance](results/releases/system1_v5_native_2026-12-17/selection_provenance.json)
+- [Retained correctness and usability booleans](results/releases/system1_v5_native_2026-12-17/correctness_evidence.csv.gz)
+- [Removed-item correctness and usability booleans](results/releases/system1_v5_native_2026-12-17/removed_correctness_evidence.csv.gz)
+- [Historical no-answer recovery evidence](results/releases/system1_v5_native_2026-12-17/transport_recoveries.json)
+- [Historical collection recovery evidence](results/releases/system1_v5_native_2026-12-17/model_collection_recoveries.json)
+- [Historical context diagnostics](results/releases/system1_v5_native_2026-12-17/model_context_diagnostics.json)
+- [Subset audit receipt](results/releases/system1_v5_native_2026-12-17/audit_receipt.json)
+- [Release checksums](results/releases/system1_v5_native_2026-12-17/manifest.json)
+- [Morph and REAX configuration, collection and billing notes](results/releases/system1_v5_native_2026-12-17/HOSTED_MODEL_NOTES.md)
+- [Independent new-model audit summaries](results/releases/system1_v5_native_2026-12-17/hosted_model_audits.json)
+- [New-model cost summaries](results/releases/system1_v5_native_2026-12-17/hosted_cost_summaries.json)
+- [Full-bank REAX, Terra, Fastino and Morph comparisons](results/releases/system1_v5_native_2026-12-17/new_model_comparison.json)
+- [REAX ensemble accuracy, speed and cost trade-off](results/releases/system1_v5_native_2026-12-17/REAX_TERRA_COMPARISON.md)
+- [Native EUR charges and separately estimated USD conversion](results/releases/system1_v5_native_2026-12-17/native_currency_cost_evidence.csv.gz)
+- [Captured ECB rate receipt](results/releases/system1_v5_native_2026-12-17/fx_receipt.json)
+- [Captured ECB exchange-rate XML](results/releases/system1_v5_native_2026-12-17/ecb_eurofxref_2026-11-09.xml)
+- [Frozen initial v5 audit receipt](results/releases/system1_v5_native_2026-12-17/baseline_v5_audit_receipt.json)
+- [Drex native version, replacement and collection notes](results/releases/system1_v5_native_2026-12-17/DREX_VERSION_NOTES.md)
+- [Drex old/new paired comparison and replacement decision](results/releases/system1_v5_native_2026-12-17/drex_comparison.json)
+- [Drex first-primary audit](results/releases/system1_v5_native_2026-12-17/drex_model_audit.json)
+- [Drex per-primary input usage and retained raw output counters](results/releases/system1_v5_native_2026-12-17/drex_usage_evidence.csv.gz)
+- [Drex raw output-counter interpretation](results/releases/system1_v5_native_2026-12-17/drex_counter_policy.json)
+- [Drex version and provider provenance](results/releases/system1_v5_native_2026-12-17/drex_version_provenance.json)
+- [Drex concurrency and rate-limit collection phases](results/releases/system1_v5_native_2026-12-17/drex_transport_phases.json)
+- [Frozen preceding hosted-release audit receipt](results/releases/system1_v5_native_2026-12-17/parent_hosted_audit_receipt.json)
+- [SingVL distributed deployment and collection notes](results/releases/system1_v5_native_2026-12-17/SINGVL_DISTRIBUTED_NOTES.md)
+- [User-reported hardware and captured serving configuration](results/releases/system1_v5_native_2026-12-17/singvl_hardware.json)
+- [Independent SingVL first-primary audit](results/releases/system1_v5_native_2026-12-17/singvl_model_audit.json)
+- [Per-primary native usage and source hashes](results/releases/system1_v5_native_2026-12-17/singvl_usage_evidence.csv.gz)
+- [Historical SingVL release-time category analysis](results/releases/system1_v5_native_2026-12-17/singvl_analysis.json)
+- [Previous Drex-release audit receipt](results/releases/system1_v5_native_2026-12-17/parent_drex_audit_receipt.json)
+- [D3 Flash configuration and neutral collection record](results/releases/system1_v5_native_2026-12-17/D3_FLASH_NOTES.md)
+- [D3 user-reported deployment and serving configuration](results/releases/system1_v5_native_2026-12-17/d3_flash_hardware.json)
+- [Independent D3 first-primary audit](results/releases/system1_v5_native_2026-12-17/d3_flash_model_audit.json)
+- [D3 native usage and retained missing telemetry](results/releases/system1_v5_native_2026-12-17/d3_flash_usage_evidence.csv.gz)
+- [D3 request pacing and retained timeout evidence](results/releases/system1_v5_native_2026-12-17/d3_flash_transport_phases.json)
+- [Historical D3 release-time category and paired analysis](results/releases/system1_v5_native_2026-12-17/d3_flash_analysis.json)
+- [D3 against every preceding model by category](results/releases/system1_v5_native_2026-12-17/d3_flash_category_comparison.csv)
+- [Frozen preceding SingVL audit receipt](results/releases/system1_v5_native_2026-12-17/parent_singvl_audit_receipt.json)
+- [Gemini native configuration and collection notes](results/releases/system1_v5_native_2026-12-17/GEMINI_DECISION1_NOTES.md)
+- [Independent Gemini first-primary audit](results/releases/system1_v5_native_2026-12-17/gemini_decision1_model_audit.json)
+- [Gemini per-primary usage, declared snapshot and API-reported USD](results/releases/system1_v5_native_2026-12-17/gemini_decision1_usage_evidence.csv.gz)
+- [Gemini release-time categories and paired comparisons](results/releases/system1_v5_native_2026-12-17/gemini_decision1_analysis.json)
+- [Gemini against all 37 preceding models by category](results/releases/system1_v5_native_2026-12-17/gemini_decision1_category_comparison.csv)
+- [Frozen preceding D3 audit receipt](results/releases/system1_v5_native_2026-12-17/parent_d3_flash_audit_receipt.json)
+- [Nimble/SubQ versions, measured tradeoffs and billing limits](results/releases/system1_v5_native_2026-12-17/NIMBLE_SUBQ_NOTES.md)
+- [Two first-primary audits](results/releases/system1_v5_native_2026-12-17/nimble_subq_model_audits.json)
+- [Native usage, hashes and complete captured-tariff estimates](results/releases/system1_v5_native_2026-12-17/nimble_subq_usage_evidence.csv.gz)
+- [All43categories/current34-model competition ranks and leader comparisons](results/releases/system1_v5_native_2026-12-17/nimble_subq_analysis.json)
+- [Old/new counts and current-cohort category ranks](results/releases/system1_v5_native_2026-12-17/nimble_subq_category_comparison.csv)
+- [Nimble paired version comparison](results/releases/system1_v5_native_2026-12-17/nimble_version_comparison.json)
+- [SubQ regression and equal-estimate comparison](results/releases/system1_v5_native_2026-12-17/subq_version_comparison.json)
+- [Nimble measured category pattern](results/releases/system1_v5_native_2026-12-17/nimble_v41_max_STRENGTHS_WEAKNESSES.md)
+- [SubQ measured category pattern](results/releases/system1_v5_native_2026-12-17/subq_snap12_STRENGTHS_WEAKNESSES.md)
+- [Nimble against all42 preceding configurations](results/releases/system1_v5_native_2026-12-17/nimble_v41_max_paired_comparison_all42.json)
+- [SubQ against all42 preceding configurations](results/releases/system1_v5_native_2026-12-17/subq_snap12_paired_comparison_all42.json)
+- [Frozen predecessor manifest](results/releases/system1_v5_native_2026-12-17/parent_asus_manifest.json)
+- [Perplexity/HeyGen configuration, version replacement and cost qualifications](results/releases/system1_v5_native_2026-12-17/HOSTED_REFRESH_NOTES.md)
+- [Four native hosted first-primary audits](results/releases/system1_v5_native_2026-12-17/hosted_refresh_model_audits.json)
+- [Four native hosted usage and cost records](results/releases/system1_v5_native_2026-12-17/hosted_refresh_usage_evidence.csv.gz)
+- [Historical November13 release-time category and paired analyses](results/releases/system1_v5_native_2026-12-17/hosted_refresh_analysis.json)
+- [Four models against every other measured configuration by category](results/releases/system1_v5_native_2026-12-17/hosted_refresh_category_comparison.csv)
+- [Perplexity native version replacement decision](results/releases/system1_v5_native_2026-12-17/pplx_version_comparison.json)
+- [Frozen preceding Gemini-release audit receipt](results/releases/system1_v5_native_2026-12-17/parent_gemini_audit_receipt.json)
+- [November 22 model audits](results/releases/system1_v5_native_2026-12-17/nov22_model_audits.json)
+- [November 22 per-item usage and route evidence](results/releases/system1_v5_native_2026-12-17/nov22_usage_evidence.csv.gz)
+- [November 22 matched model outcomes](results/releases/system1_v5_native_2026-12-17/nov22_paired_comparisons.json)
+- [Frozen November 17 manifest](results/releases/system1_v5_native_2026-12-17/parent_liquid12_manifest.json)
+- [Local configurations, coverage and measurement scope](results/releases/system1_v5_native_2026-12-17/t_decision_model_audits.json)
+- [Matched first 50, full-bank and category comparisons](results/releases/system1_v5_native_2026-12-17/t_decision_paired_comparisons.json)
+- [9B full-bank usage and source hashes](results/releases/system1_v5_native_2026-12-17/t_decision_usage_evidence.csv.gz)
+- [2B and 4B screen timings](results/releases/system1_v5_native_2026-12-17/t_decision_screen_timing.csv.gz)
+- [2B and 4B unmetered cost evidence](results/releases/system1_v5_native_2026-12-17/t_decision_screen_cost.csv.gz)
+- [2B and 4B correctness and usability flags](results/releases/system1_v5_native_2026-12-17/t_decision_screen_correctness.csv.gz)
+- [2B and 4B native usage and source hashes](results/releases/system1_v5_native_2026-12-17/t_decision_screen_usage.csv.gz)
+- [Preserved December 11 hosted release manifest](results/releases/system1_v5_native_2026-12-17/parent_dec11_hosted_manifest.json)
+- [Preserved December 11 hosted audit receipt](results/releases/system1_v5_native_2026-12-17/parent_dec11_hosted_audit_receipt.json)
+- [December 11 hosted model audits and cost notes](results/releases/system1_v5_native_2026-12-17/dec11_model_audits.json)
+- [December 11 hosted per-item native usage and source hashes](results/releases/system1_v5_native_2026-12-17/dec11_usage_evidence.csv.gz)
+- [December 11 hosted matched model and category outcomes](results/releases/system1_v5_native_2026-12-17/dec11_paired_comparisons.json)
+- [December 11 hosted calibration metrics on jointly usable inputs](results/releases/system1_v5_native_2026-12-17/dec11_calibration_diagnostics.json)
+- [Preserved December 3 release manifest](results/releases/system1_v5_native_2026-12-17/parent_dec3_manifest.json)
+- [Preserved December 3 audit receipt](results/releases/system1_v5_native_2026-12-17/parent_dec3_audit_receipt.json)
+- [December 3 screen summaries and matched comparisons](results/releases/system1_v5_native_2026-12-17/dec3_screen_summary.json)
+- [December 3 per-item screen evidence](results/releases/system1_v5_native_2026-12-17/dec3_screen_evidence.csv.gz)
+- [December 3 full-bank model audit](results/releases/system1_v5_native_2026-12-17/dec3_model_audits.json)
+- [December 3 per-item full-bank usage evidence](results/releases/system1_v5_native_2026-12-17/dec3_usage_evidence.csv.gz)
+- [December 3 full-bank paired comparisons](results/releases/system1_v5_native_2026-12-17/dec3_paired_comparisons.json)
+- [Preserved November 22 release manifest](results/releases/system1_v5_native_2026-12-17/parent_nov22_manifest.json)
+- [Preserved November 22 audit receipt](results/releases/system1_v5_native_2026-12-17/parent_nov22_audit_receipt.json)
+- [Liquid version tradeoffs and collection limits](results/releases/system1_v5_native_2026-12-17/LIQUID12_NOTES.md)
+- [Two native first-primary audits](results/releases/system1_v5_native_2026-12-17/liquid12_model_audits.json)
+- [Native usage, reported USD and source hashes](results/releases/system1_v5_native_2026-12-17/liquid12_usage_evidence.csv.gz)
+- [All43categories and current33-model ranks](results/releases/system1_v5_native_2026-12-17/liquid12_current_analysis.json)
+- [Pair and predecessor matched outcomes](results/releases/system1_v5_native_2026-12-17/liquid12_pair_version_comparison.json)
+- [Frozen preceding dated manifest](results/releases/system1_v5_native_2026-12-17/parent_nimble_subq_manifest.json)
+- [Liquid d1.2-ultra historical collection analysis: FINAL_ANALYSIS.json](results/releases/system1_v5_native_2026-12-17/liquid12_ultra_FINAL_ANALYSIS.json)
+- [Liquid d1.2-ultra historical collection analysis: STRENGTHS_WEAKNESSES.json](results/releases/system1_v5_native_2026-12-17/liquid12_ultra_STRENGTHS_WEAKNESSES.json)
+- [Liquid d1.2-ultra historical collection analysis: paired_comparison_all44.json](results/releases/system1_v5_native_2026-12-17/liquid12_ultra_paired_comparison_all44.json)
+- [Liquid d1.2-ultra historical collection analysis: category_comparison_all44.csv](results/releases/system1_v5_native_2026-12-17/liquid12_ultra_category_comparison_all44.csv)
+- [Liquid d1.2 historical collection analysis: FINAL_ANALYSIS.json](results/releases/system1_v5_native_2026-12-17/liquid12_FINAL_ANALYSIS.json)
+- [Liquid d1.2 historical collection analysis: STRENGTHS_WEAKNESSES.json](results/releases/system1_v5_native_2026-12-17/liquid12_STRENGTHS_WEAKNESSES.json)
+- [Liquid d1.2 historical collection analysis: paired_comparison_all44.json](results/releases/system1_v5_native_2026-12-17/liquid12_paired_comparison_all44.json)
+- [Liquid d1.2 historical collection analysis: category_comparison_all44.csv](results/releases/system1_v5_native_2026-12-17/liquid12_category_comparison_all44.csv)
 
 The [scripts/](scripts/README.md) support offline validation without credentials. The [preceding hosted v5 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v5_hosted_2026-11-09/report.html), [initial v5 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v5_provisional_2026-11-09/report.html), [full v4 report](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v4_openai_2026-11-06/report.html), [v3](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v3_presentation_2026-11-01/report.html) and [v2](https://github.com/etsabary/system-1-decision-benchmark/blob/main/results/releases/system1_v2_presentation_2026-11-01/report.html) remain unchanged. Model-selected choices and the gold scoring key remain private.
 
 ```sh
-python3 scripts/validate_system1_v5_hy4_qwen4_2026_12_11.py results/releases/system1_v5_hy4_qwen4_2026-12-11 results/releases/system1_v5_local_labels_2026-12-11 --mirror docs/v5
+python3 scripts/validate_system1_v5_native_2026_12_17.py results/releases/system1_v5_native_2026-12-17 results/releases/system1_v5_hy4_qwen4_2026-12-11 --mirror docs/v5
 python3 scripts/validate_october21_release.py
 ```
