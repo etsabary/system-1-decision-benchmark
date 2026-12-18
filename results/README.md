@@ -2,10 +2,11 @@
 
 ## Current: provisional System 1 Decision Benchmark v5
 
-[1,456 questions across 43 categories](releases/system1_v5_native_2026-12-17/report.html), with **41 qualifying configurations at exactly 45%** and **64 complete configurations**. T-Decision-1 9B Q5_K_M scored **807/1,456 (55.43%)**, the highest recorded local result on this bank.
+[1,456 questions across 43 categories](releases/system1_v5_raven_partial_2026-12-17/report.html), with **41 qualifying configurations at exactly 45%** and **64 complete configurations**. T-Decision-1 9B Q5_K_M scored **807/1,456 (55.43%)**, the highest recorded local result on this bank.
 
 The release retains all 56 prior model and cost summaries and 81,536 existing rows in each main ledger. Two separate 50-question speed screens cover the 2B and 4B variants.
 
+- [Raven-1 partial benchmark](releases/system1_v5_raven_partial_2026-12-17/report.html#raven-partial) · [Partial audit](releases/system1_v5_raven_partial_2026-12-17/raven_partial_summary.json) · [Answer-free evidence](releases/system1_v5_raven_partial_2026-12-17/raven_partial_evidence.csv.gz).
 - [December 17 native results](releases/system1_v5_native_2026-12-17/report.html#dec17-native), [scores](releases/system1_v5_native_2026-12-17/statistics.json) and [matched outcomes](releases/system1_v5_native_2026-12-17/dec17_native_matched_results.json).
 - [HY4 Flash and Qwen 4 Max results](releases/system1_v5_hy4_qwen4_2026-12-11/report.html#openrouter-references), [scores](releases/system1_v5_hy4_qwen4_2026-12-11/statistics.json) and [same-input comparisons](releases/system1_v5_hy4_qwen4_2026-12-11/dec11_openrouter_matched_results.json).
 - [Frozen local display update](releases/system1_v5_local_labels_2026-12-11/README_V5.md).

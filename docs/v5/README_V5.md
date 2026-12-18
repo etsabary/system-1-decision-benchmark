@@ -58,7 +58,7 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 
 ## December 17 hosted decision models
 
-8 native configurations completed all 1,456 frozen text inputs. Operational accuracy scores the typed choice from the first attempt, when valid. Probability normalization and argmax agreement are reported separately. Raw output accounting and observed generated text are distinct measures. The free Raven trajectory run was still collecting at publication.
+8 native configurations completed all 1,456 frozen text inputs. Operational accuracy scores the typed choice from the first attempt, when valid. Probability normalization and argmax agreement are reported separately. Raw output accounting and observed generated text are distinct measures. Raven-1 returned 106 correct answers in 373 first attempts, with 332 usable responses. This is an unstratified prefix of the fixed 1,456-question order. The original text was wrapped as a string under state.input, with each question and option set preserved. The upstream LangChain shared pool returned HTTP 429 on 41 attempts. OpenRouter reported a USD 0 subtotal across 332 requests. Charges are unknown for 41 requests. Upstream LangChain throttling recurred after two cooldowns and again after OpenRouter’s daily allowance reset at midnight UTC. Latency was 434.99 ms median and 678.65 ms p95 across all 373 first attempts, including HTTP 429 responses. Testing ended after repeated upstream rate limits. The main ranking and cutoff apply to completed full-bank results. [Partial audit](raven_partial_summary.json) · [Answer-free evidence](raven_partial_evidence.csv.gz).
 
 ### Fastino GLiDE 27B read-once BF16
 
