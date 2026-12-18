@@ -406,5 +406,13 @@ python3 scripts/validate_system1_v5_hy4_qwen4_2026_12_11.py results/releases/sys
 The validator recomputes full-bank scores, pooled timings, measured and estimated costs, the active version choices, and same-input category comparisons.
 
 ```sh
-python3 scripts/validate_system1_v5_native_2026_12_17.py results/releases/system1_v5_native_2026-12-17 results/releases/system1_v5_hy4_qwen4_2026-12-11 --mirror docs/v5
+python3 scripts/validate_system1_v5_native_2026_12_17.py results/releases/system1_v5_native_2026-12-17 results/releases/system1_v5_hy4_qwen4_2026-12-11
+```
+
+## Raven-1 partial benchmark
+
+The validator checks the audited Raven prefix, its separate cost evidence, and the frozen full-bank artifacts.
+
+```sh
+python3 scripts/publish_system1_v5_raven_partial_2026_12_17.py verify results/releases/system1_v5_raven_partial_2026-12-17 results/releases/system1_v5_native_2026-12-17 --mirror docs/v5
 ```

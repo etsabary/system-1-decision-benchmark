@@ -24,4 +24,5 @@ jobs:
       - run: python3 scripts/validate_system1_v5_t_decision_2026_12_11.py results/releases/system1_v5_t_decision_2026-12-11 results/releases/system1_v5_snap13_drex12_2026-12-11
       - run: python3 scripts/validate_system1_v5_local_labels_2026_12_11.py results/releases/system1_v5_local_labels_2026-12-11 results/releases/system1_v5_t_decision_2026-12-11
       - run: python3 scripts/validate_system1_v5_hy4_qwen4_2026_12_11.py results/releases/system1_v5_hy4_qwen4_2026-12-11 results/releases/system1_v5_local_labels_2026-12-11
-      - run: python3 scripts/validate_system1_v5_native_2026_12_17.py results/releases/system1_v5_native_2026-12-17 results/releases/system1_v5_hy4_qwen4_2026-12-11 --mirror docs/v5
+      - run: python3 scripts/validate_system1_v5_native_2026_12_17.py results/releases/system1_v5_native_2026-12-17 results/releases/system1_v5_hy4_qwen4_2026-12-11
+      - run: python3 scripts/publish_system1_v5_raven_partial_2026_12_17.py verify results/releases/system1_v5_raven_partial_2026-12-17 results/releases/system1_v5_native_2026-12-17 --mirror docs/v5

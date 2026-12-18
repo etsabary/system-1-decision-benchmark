@@ -1,0 +1,108 @@
+{
+  "question_count": 1456,
+  "question_sha256": "d6d7e830447c95b35e0b37f2c2dc46e29a6233ec59fac3569615606ef62715f3",
+  "parent_manifest_sha256": "3b7121c12c337b7e2df377c38078dcd762d07c3a271b2dd765bac66c5c972cd5",
+  "evidence_sha256": "8a0c1eaa31af05ba75ae224bfffa69b223bb3a5a70c9d392eb331ba6f156da9e",
+  "order_sha256": "c4797e1ec12c9af54772af5c5d8ce7edb24475e6b3a9b02972b8eab7f12b23c1",
+  "gold_sha256": "6e7215c5190517fb3e7df74880a5ddfb6f14b51033b2f53186f8870fe007f699",
+  "terra_message_source_sha256": "887bf5dcedf785c677e65f1f389eb3af4662b818189737f7dccb671ed67b6d17",
+  "adapter_sha256": "c63ab93734845c524eafc473b37ec637e6c8399e0a58b885065b1921f894c1b1",
+  "scored_retries": 0,
+  "readiness_excluded": true,
+  "models": {
+    "hy4_flash_or": {
+      "requested_model": "tencent/hy4-flash",
+      "declared_endpoint": "tencent/hy4-flash-20261116",
+      "provider": "Tencent",
+      "provider_tag": "tencent/fp8",
+      "endpoint": {
+        "name": "Tencent | tencent/hy4-flash-20261116",
+        "provider_name": "Tencent",
+        "tag": "tencent/fp8",
+        "context_length": 1048576,
+        "pricing": {
+          "completion": "0.000000281",
+          "discount": 0,
+          "input_cache_read": "0.000000003",
+          "prompt": "0.00000007"
+        },
+        "quantization": "fp8",
+        "service_tier": null,
+        "max_prompt_tokens": null,
+        "max_completion_tokens": 65536,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "response_format",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "temperature",
+          "stop",
+          "max_completion_tokens",
+          "max_tokens"
+        ]
+      },
+      "workers": 3,
+      "n": 1456,
+      "scored_retries": 0,
+      "plan_sha256": "812157b80319d1acff0c2e394fb9060909fcdf0efbcbfed22d2201442e7e7a49",
+      "run_manifest_sha256": "2df8f474ab68a6d9760349399da923f27422fd81cc690302b9eec75a74d32fcf",
+      "readiness_sha256": "f5aa5258bca2af65dbf569dc8cff9b68033001beb110e610b00834a4b295a722",
+      "terminal_sha256": "6c48d2cd1bfdccdef298a24d07c38a2778836db069044deba9212c54dffe6d55",
+      "catalogue_before_sha256": "a71d600eeab4fd68db30f37cfd0feef095681e7d7d47dfc700209f7cbc8cec3e",
+      "catalogue_after_sha256": "1b47512d926f6f5a9522f1709a4a38047f2ac759f11a26e8bd5ff8e709547449"
+    },
+    "qwen4_max_or": {
+      "requested_model": "qwen/qwen4-max",
+      "declared_endpoint": "qwen/qwen4-max-20261115",
+      "provider": "Alibaba",
+      "provider_tag": "alibaba/us-east-1",
+      "endpoint": {
+        "name": "Alibaba | qwen/qwen4-max-20261115",
+        "provider_name": "Alibaba",
+        "tag": "alibaba/us-east-1",
+        "context_length": 1000000,
+        "pricing": {
+          "completion": "0.000004275",
+          "discount": 0.05,
+          "input_cache_read": "0.00000007125",
+          "input_cache_write": "0.00000178125",
+          "prompt": "0.000001425"
+        },
+        "quantization": "unknown",
+        "service_tier": null,
+        "max_prompt_tokens": null,
+        "max_completion_tokens": 131072,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "seed",
+          "presence_penalty",
+          "response_format",
+          "tools",
+          "tool_choice",
+          "structured_outputs",
+          "logprobs",
+          "top_logprobs",
+          "top_k",
+          "frequency_penalty",
+          "stop",
+          "reasoning_effort"
+        ]
+      },
+      "workers": 3,
+      "n": 1456,
+      "scored_retries": 0,
+      "plan_sha256": "cd4fa97342a4d459571d7f8aca6fd48d30d40efb303658e305bacb0cd4d8f86a",
+      "run_manifest_sha256": "b78a6fa3e41a069e6d98087fcfa8b52f569439bc2b513caa9746a34c75dcfcfc",
+      "readiness_sha256": "f5aa5258bca2af65dbf569dc8cff9b68033001beb110e610b00834a4b295a722",
+      "terminal_sha256": "fd182584cb3c453ffd4abfb77c1492826a9e606f182d3795d9b1f966e3da2a78",
+      "catalogue_before_sha256": "a65681d81050b77657a33933bd3c5e5945ffe93a9da5e21090ef606a12a1191b",
+      "catalogue_after_sha256": "1ac34ca916f1f0d7c4e45bd29fc9e0894d9040f9c13ab6986e4e7970b009759d"
+    }
+  }
+}
