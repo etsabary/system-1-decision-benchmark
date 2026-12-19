@@ -8,7 +8,7 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 
 ## Main comparison
 
-**Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, and gold for reasoning-off LLM references.
+**Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, gold for reasoning-off LLM references, and orange for hosted decision models priced like LLMs. Orange marks a hosted decision model whose known cost per 1,000 questions is at or above the cheapest active reasoning-off LLM reference (GPT-6.1 Terra, $0.52014). Only REAX 1.3 qualifies, at $0.78451 FX estimated per 1,000 questions, so it gives up the low cost that is the point of a decision model. The next most expensive, Cloudflare Clef 2, costs $0.14567.
 
 ![Accuracy on the 1,456 retained questions](comparison_accuracy.png)
 

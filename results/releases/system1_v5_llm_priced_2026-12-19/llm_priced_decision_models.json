@@ -1,0 +1,208 @@
+{
+  "active_decision_models_by_cost": [
+    {
+      "known_usd_per_1000": "0.78450876000",
+      "label": "REAX 1.3 · ensemble",
+      "llm_priced": true,
+      "model_id": "reax_1_3"
+    },
+    {
+      "known_usd_per_1000": "0.1456717582417582417582417582",
+      "label": "Cloudflare Clef 2",
+      "llm_priced": false,
+      "model_id": "clef2"
+    },
+    {
+      "known_usd_per_1000": "0.1117842307692307692307692308",
+      "label": "HeyGen Decision 1 · Nov 12",
+      "llm_priced": false,
+      "model_id": "heygen_decision1_openrouter_20261112"
+    },
+    {
+      "known_usd_per_1000": "0.09103734890109890109890109890",
+      "label": "HeyGen Decision 1 Turbo · preview",
+      "llm_priced": false,
+      "model_id": "heygen_decision1_turbo_openrouter_20261112"
+    },
+    {
+      "known_usd_per_1000": "0.05536936813186813186813186813",
+      "label": "Baseten Bison 1",
+      "llm_priced": false,
+      "model_id": "bison1"
+    },
+    {
+      "known_usd_per_1000": "0.05323427197802197802197802198",
+      "label": "Gemini Decision 2",
+      "llm_priced": false,
+      "model_id": "gemini_decision2"
+    },
+    {
+      "known_usd_per_1000": "0.03319519230769230769230769231",
+      "label": "Mammoth-1 (latest named alias)",
+      "llm_priced": false,
+      "model_id": "mammoth1"
+    },
+    {
+      "known_usd_per_1000": "0.02715239010989010989010989011",
+      "label": "kettei-fat",
+      "llm_priced": false,
+      "model_id": "kettei_fat"
+    },
+    {
+      "known_usd_per_1000": "0.02689208653846153846153846154",
+      "label": "Nemotron 3.5 Decision 8B BF16",
+      "llm_priced": false,
+      "model_id": "nemotron35_decision_8b_bf16"
+    },
+    {
+      "known_usd_per_1000": "0.02452208104395604395604395604",
+      "label": "Levanto Sage 2",
+      "llm_priced": false,
+      "model_id": "levanto_sage_2"
+    },
+    {
+      "known_usd_per_1000": "0.02243294093406593406593406593",
+      "label": "Morph Reflex",
+      "llm_priced": false,
+      "model_id": "morph_reflex"
+    },
+    {
+      "known_usd_per_1000": "0.02224816849816849816849816851",
+      "label": "Sarvam Prism",
+      "llm_priced": false,
+      "model_id": "sarvam_prism"
+    },
+    {
+      "known_usd_per_1000": "0.02159980769230769230769230769",
+      "label": "Drex Max v2",
+      "llm_priced": false,
+      "model_id": "drex_max_v2"
+    },
+    {
+      "known_usd_per_1000": "0.02131832417582417582417582418",
+      "label": "Nimble v4.1 Max",
+      "llm_priced": false,
+      "model_id": "nimble_v41_max"
+    },
+    {
+      "known_usd_per_1000": "0.02104662087912087912087912088",
+      "label": "Celeris 1.1 Decision",
+      "llm_priced": false,
+      "model_id": "celeris11_decision"
+    },
+    {
+      "known_usd_per_1000": "0.02055832417582417582417582418",
+      "label": "Fastino GLiDE 27B read-once BF16",
+      "llm_priced": false,
+      "model_id": "fastino_glide_ro27_bf16"
+    },
+    {
+      "known_usd_per_1000": "0.02020099038461538461538461538",
+      "label": "Microsoft-Decision-1.1",
+      "llm_priced": false,
+      "model_id": "microsoft_decision11"
+    },
+    {
+      "known_usd_per_1000": "0.01978635576923076923076923077",
+      "label": "Liquid d1.3-ultra",
+      "llm_priced": false,
+      "model_id": "liquid13_ultra"
+    },
+    {
+      "known_usd_per_1000": "0.01937927884615384615384615385",
+      "label": "Baseten Groundhog 1",
+      "llm_priced": false,
+      "model_id": "groundhog1"
+    },
+    {
+      "known_usd_per_1000": "0.01656515109890109890109890110",
+      "label": "Super Decider",
+      "llm_priced": false,
+      "model_id": "super_decider"
+    },
+    {
+      "known_usd_per_1000": "0.01626268269230769230769230769",
+      "label": "Jev 1.16",
+      "llm_priced": false,
+      "model_id": "jev116"
+    },
+    {
+      "known_usd_per_1000": "0.01165490384615384615384615385",
+      "label": "Elephant-1",
+      "llm_priced": false,
+      "model_id": "elephant1"
+    },
+    {
+      "known_usd_per_1000": "0.01082042582417582417582417582",
+      "label": "Mercury Decide",
+      "llm_priced": false,
+      "model_id": "mercury_decide"
+    },
+    {
+      "known_usd_per_1000": "0.01053990384615384615384615385",
+      "label": "Perplexity Decider v1.3 · native",
+      "llm_priced": false,
+      "model_id": "pplx_decider13_native_20261112"
+    },
+    {
+      "known_usd_per_1000": "0.01053990384615384615384615385",
+      "label": "Perplexity Guardian 1 Decider",
+      "llm_priced": false,
+      "model_id": "perplexity_guardian1"
+    },
+    {
+      "known_usd_per_1000": "0.009461263736263736263736263736",
+      "label": "Liquid d1.3",
+      "llm_priced": false,
+      "model_id": "liquid13"
+    },
+    {
+      "known_usd_per_1000": "0.00563125",
+      "label": "Respan Span-02 (20261015)",
+      "llm_priced": false,
+      "model_id": "respan02"
+    },
+    {
+      "known_usd_per_1000": "0.005269951923076923076923076923",
+      "label": "Perplexity Decider Flash v1.3 · native",
+      "llm_priced": false,
+      "model_id": "pplx_decider_flash13_native_20261112"
+    },
+    {
+      "known_usd_per_1000": "0.0007551923076923076923076923077",
+      "label": "Turion Jev 31B",
+      "llm_priced": false,
+      "model_id": "turion_jev31b"
+    },
+    {
+      "known_usd_per_1000": "0",
+      "label": "D3 Ultra",
+      "llm_priced": false,
+      "model_id": "d3_ultra"
+    },
+    {
+      "known_usd_per_1000": "0",
+      "label": "Amos 1 Large",
+      "llm_priced": false,
+      "model_id": "amos_large"
+    }
+  ],
+  "active_llm_reference_costs_usd_per_1000": {
+    "qwen4_max_or": "0.7358040350274725274725274725",
+    "reference_opus5": "4.085995879120879120879120879",
+    "reference_sol": "1.040743131868131868131868132",
+    "reference_sonnet": "1.994564560439560439560439560",
+    "reference_terra61": "0.5201414835164835164835164835"
+  },
+  "cost_floor_model_id": "reference_terra61",
+  "cost_floor_usd_per_1000": "0.5201414835164835164835164835",
+  "display": {
+    "color": "#d9480f",
+    "label": "Orange · LLM-priced decision"
+  },
+  "note": "Orange marks a hosted decision model whose known cost per 1,000 questions is at or above the cheapest active reasoning-off LLM reference (GPT-6.1 Terra, $0.52014). Only REAX 1.3 qualifies, at $0.78451 FX estimated per 1,000 questions, so it gives up the low cost that is the point of a decision model. The next most expensive, Cloudflare Clef 2, costs $0.14567.",
+  "priced_like_llms": [
+    "reax_1_3"
+  ],
+  "rule": "known cost per 1,000 questions at or above the cheapest active reasoning-off LLM reference"
+}
