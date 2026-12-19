@@ -1,0 +1,29 @@
+{
+  "state": "ended",
+  "scope": "Unstratified prefix of the fixed full-bank order",
+  "attempted": 373,
+  "planned": 1456,
+  "usable": 332,
+  "correct": 106,
+  "upstream_langchain_http_429": 41,
+  "http_status_counts": {
+    "200": 332,
+    "429": 41
+  },
+  "reported_usd_subtotal": "0",
+  "reported_cost_rows": 332,
+  "unknown_charge_rows": 41,
+  "median_ms": 434.98641694895923,
+  "p95_ms": 678.6503503913991,
+  "route": "https://openrouter.ai/api/v1/decisions",
+  "model": "langchain/raven-1:free",
+  "provider": "LangChain",
+  "returned_model": "langchain/raven-1-20261208",
+  "state_protocol": "Original text encoded as a string under state.input. Question and option set preserved.",
+  "parent_release": "system1_v5_native_2026-12-17",
+  "parent_commit": "704e867e745d0457ead698949812e166f9f52265",
+  "parent_manifest_sha256": "35b68ca793003d4e1dfcc15805a7f19e20cd07ea2d62a575c46abea37d64908b",
+  "independent_audit_sha256": "8dba5a5b5c93ae5fb7e039e8d04596638c0b891e42bd121990a37f1441052995",
+  "independent_bindings_sha256": "702850a89bbebffd3734f8180eb53bba52d7eed89a0a2e1c2c6351f361a00c17",
+  "public_evidence_sha256": "e7dfc1eff354269240981b021d8565c9501d65810c0831853e017bf13f848170"
+}

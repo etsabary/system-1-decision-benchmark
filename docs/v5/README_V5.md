@@ -8,7 +8,7 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 
 ## Main comparison
 
-**Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, and gold for reasoning-off LLM references.
+**Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, gold for reasoning-off LLM references, and orange for hosted decision models priced like LLMs. Orange marks a hosted decision model whose known cost per 1,000 questions is at or above the cheapest active reasoning-off LLM reference (GPT-6.1 Terra, $0.52014). Only REAX 1.3 qualifies, at $0.78451 FX estimated per 1,000 questions, so it gives up the low cost that is the point of a decision model. The next most expensive, Cloudflare Clef 2, costs $0.14567.
 
 ![Accuracy on the 1,456 retained questions](comparison_accuracy.png)
 
@@ -374,7 +374,7 @@ Native Drex returns typed choices and probabilities. Raw output-token counters a
 
 The provider describes REAX 1.3 as a large two-model native decision ensemble: it returns probabilities with zero generated answer tokens. In this full-bank test its cost and latency are closer to the LLM references than to the fastest inexpensive decision specialists. It scored 1077/1,456 (73.97%), versus Terra’s 1188/1,456 (81.59%); its median was 946 ms versus Terra’s 1,160 ms (18.4% faster). REAX’s FX-estimated USD cost is 50.8% higher than Terra’s known USD subtotal on the same 1,456 inputs. Terra has 2 unknown charges, so this compares available subtotals rather than complete final bills.
 
-REAX’s FX-estimated selected-record USD cost is 38.2× Fastino’s tariff-estimated cost and 35.0× Morph Reflex’s API-reported cost. These ratios describe the recorded sessions and conversion rate, not guaranteed future prices. Its accuracy qualifies it for the graph; the ensemble’s resource trade-off remains visible.
+REAX’s FX-estimated selected-record USD cost is 38.2× Fastino’s tariff-estimated cost and 35.0× Morph Reflex’s API-reported cost. These ratios describe the recorded sessions and conversion rate, not guaranteed future prices. Its accuracy qualifies it for the graph; the ensemble’s resource trade-off remains visible. Orange names and bars mark REAX 1.3 as a decision model priced like an LLM: its known cost per 1,000 questions ($0.78451, FX estimated) is above the cheapest reasoning-off LLM reference, GPT-6.1 Terra ($0.52014).
 
 
 Speed and cost use 🟩 green / 🟨 yellow / 🟧 orange / 🟥 red bands: ≤250 / ≤500 / ≤1,000 / >1,000 ms; ≤$0.010 / ≤$0.025 / ≤$0.050 / >$0.050 per 1,000 questions. ⬜ denotes unmetered or unknown cost. “+ ?” marks missing charges. API-reported USD, tariff estimates, EUR-to-USD FX estimates and free access remain distinct.
