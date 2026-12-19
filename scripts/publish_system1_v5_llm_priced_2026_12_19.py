@@ -32,6 +32,7 @@ KEY_WORDS = ('Teal for hosted decisions, purple for single-computer local, rose 
 OLD_KEY_WORDS = ('Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, '
                  'and gold for reasoning-off LLM references.')
 DOCS = ('report.html', 'README_V5.md')
+SECTION_ANCHOR = 'Its accuracy qualifies it for the graph; the ensemble’s resource trade-off remains visible.'
 EXTRA_FILE = 'llm_priced_decision_models.json'
 SCRIPTS = ('scripts/publish_system1_v5_llm_priced_2026_12_19.py',
            'scripts/validate_system1_v5_llm_priced_2026_12_19.py')
@@ -49,6 +50,10 @@ def inventory(directory):
 
 def json_write(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + '\n')
+
+
+def floor_short(label):
+    return label.split(' · ')[0]
 
 
 def evaluate_rule(statistics, cost):
@@ -174,21 +179,24 @@ def render_png(svg, prior, output):
         image.save(output, pnginfo=info)
 
 
-def present_html(text, labels, floor_note):
+def present_html(text, labels, floor_note, section_note):
     for label in labels:
         marker = f'<span class="model-name" style="color:{TEAL}">{label}</span>'
         assert text.count(marker) >= 3, label
         text = text.replace(marker, f'<span class="model-name" style="color:{ORANGE}">{label}</span>')
     gold = '<span style="color:#806100">Gold · reasoning-off LLM</span></p>'
     assert text.count(gold) == 1
-    return text.replace(gold, f'<span style="color:#806100">Gold · reasoning-off LLM</span> / '
+    text = text.replace(gold, f'<span style="color:#806100">Gold · reasoning-off LLM</span> / '
                               f'<span style="color:{ORANGE}">{ORANGE_LABEL}</span></p>'
                               f'<p id="llm-priced-note">{floor_note}</p>')
+    assert text.count(SECTION_ANCHOR + '</p>') == 1
+    return text.replace(SECTION_ANCHOR + '</p>', SECTION_ANCHOR + ' ' + section_note + '</p>')
 
 
-def present_markdown(text, floor_note):
-    assert text.count(OLD_KEY_WORDS) == 1
-    return text.replace(OLD_KEY_WORDS, KEY_WORDS + ' ' + floor_note)
+def present_markdown(text, floor_note, section_note):
+    assert text.count(OLD_KEY_WORDS) == 1 and text.count(SECTION_ANCHOR) == 1
+    text = text.replace(OLD_KEY_WORDS, KEY_WORDS + ' ' + floor_note)
+    return text.replace(SECTION_ANCHOR, SECTION_ANCHOR + ' ' + section_note)
 
 
 def publish(parent, output, repo):
@@ -210,12 +218,17 @@ def publish(parent, output, repo):
                   f'${Decimal(decisions[0]["known_usd_per_1000"]):.5f} FX estimated per 1,000 questions, so it gives up the '
                   f'low cost that is the point of a decision model. The next most expensive, {runner_up["label"]}, costs '
                   f'${Decimal(runner_up["known_usd_per_1000"]):.5f}.')
+    reax = cost[priced[0]]
+    fx = ', FX estimated' if reax.get('fx_estimate_count', 0) else ''
+    section_note = (f'Orange names and bars mark {floor_short(labels[0])} as a decision model priced like an LLM: its known cost per 1,000 '
+                    f'questions (${Decimal(decisions[0]["known_usd_per_1000"]):.5f}{fx}) is above the cheapest reasoning-off LLM reference, '
+                    f'{floor_label} (${floor:.5f}).')
     copytree(parent, output)
     changed = set(DOCS)
     for name in DOCS:
         text = (parent / name).read_text()
-        (output / name).write_text(present_html(text, labels, floor_note) if name.endswith('.html')
-                                   else present_markdown(text, floor_note))
+        (output / name).write_text(present_html(text, labels, floor_note, section_note) if name.endswith('.html')
+                                   else present_markdown(text, floor_note, section_note))
     for svg_path in sorted(parent.glob('*.svg')):
         text = svg_path.read_text()
         if '<g id="model-deployment-key">' not in text:
@@ -230,7 +243,7 @@ def publish(parent, output, repo):
         'cost_floor_model_id': floor_id, 'cost_floor_usd_per_1000': str(floor),
         'active_llm_reference_costs_usd_per_1000': references,
         'priced_like_llms': priced, 'active_decision_models_by_cost': decisions,
-        'display': {'color': ORANGE, 'label': ORANGE_LABEL}, 'note': floor_note,
+        'display': {'color': ORANGE, 'label': ORANGE_LABEL}, 'note': floor_note, 'section_note': section_note,
     })
     baseline.pop('manifest.json')
     presentation = sorted(changed)

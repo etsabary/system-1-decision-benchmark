@@ -118,17 +118,19 @@ def validate(release, parent, mirror, repo):
         check(new_html.count(teal) == 0 and new_html.count(orange) == old_html.count(teal) >= 3, f'report.html: {label} colour is wrong')
     note = f'<p id="llm-priced-note">{extra["note"]}</p>'
     check(new_html.count(note) == 1, 'report.html: note paragraph missing')
-    rebuilt = new_html.replace(note, '').replace(f' / <span style="color:{build.ORANGE}">{build.ORANGE_LABEL}</span>', '')
+    section = ' ' + extra['section_note']
+    check(new_html.count(section + '</p>') == 1, 'report.html: REAX section note missing')
+    rebuilt = new_html.replace(section + '</p>', '</p>').replace(note, '').replace(f' / <span style="color:{build.ORANGE}">{build.ORANGE_LABEL}</span>', '')
     rebuilt = rebuilt.replace(f'style="color:{build.ORANGE}">', f'style="color:{build.TEAL}">')
     check(rebuilt == old_html, 'report.html changed outside the intended edits')
-    check((release / 'README_V5.md').read_text().replace(build.KEY_WORDS + ' ' + extra['note'], build.OLD_KEY_WORDS)
-          == (parent / 'README_V5.md').read_text(), 'README_V5.md changed outside the intended edit')
+    check((release / 'README_V5.md').read_text().replace(section, '').replace(build.KEY_WORDS + ' ' + extra['note'], build.OLD_KEY_WORDS)
+          == (parent / 'README_V5.md').read_text(), 'README_V5.md changed outside the intended edits')
 
     if mirror is not None:
         check(build.inventory(mirror) == {**files, 'manifest.json': own_manifest}, 'mirror differs from the release')
     if repo is not None and (repo / 'README.md').exists():
         readme = (repo / 'README.md').read_text()
-        check(build.KEY_WORDS in readme and f'results/releases/{build.RELEASE}/comparison_accuracy.png' in readme,
+        check(build.KEY_WORDS in readme and extra['section_note'] in readme and f'results/releases/{build.RELEASE}/comparison_accuracy.png' in readme,
               'root README.md does not show the orange key or the new chart')
     print(f'OK: {build.RELEASE} is a presentation-only successor of {build.PARENT}; '
           f'{len(presentation)} files changed; priced like LLMs: {", ".join(labels.values())}.')
