@@ -2,20 +2,20 @@
 
 This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 56 preceding configurations retain their recorded answers. The December 17 native runs use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
 
-**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 64 complete configurations. The active graph includes 41 after applying the threshold and version choices. The archive has 17 superseded configurations.
+**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 65 complete configurations. The active graph includes 41 after applying the threshold and version choices. The archive has 18 superseded configurations.
 
 [December 17 hosted decision models](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec17-native) · [HY4 Flash and Qwen 4 Max](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#openrouter-references) · [T-Decision-1 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#t-decision-update) · [December 11 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec11-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
 
 ## Main comparison
 
-**Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, gold for reasoning-off LLM references, and orange for hosted decision models priced like LLMs. Orange marks a hosted decision model whose known cost per 1,000 questions is at or above the cheapest active reasoning-off LLM reference (GPT-6.1 Terra, $0.52014). Only REAX 1.3 qualifies, at $0.78451 FX estimated per 1,000 questions, so it gives up the low cost that is the point of a decision model. The next most expensive, Cloudflare Clef 2, costs $0.14567.
+**Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, and gold for reasoning-off LLM references.
 
 ![Accuracy on the 1,456 retained questions](comparison_accuracy.png)
 
 | Configuration | Correct / 1,456 | Accuracy | Median | p95 | Selected-record known cost | Cost / 1,000 | Usable | Cost evidence |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | GPT-6.1 Terra · no reasoning | 1188/1,456 | 81.59% | 🟥 1,160 ms | 🟥 1,729 ms | 🟥 $0.75733 + ? | 🟥 $0.52014 + ? | 1454/1,456 | 1454 reported; 0 estimates; 0 free-access; 2 no-price/usage |
-| REAX 1.3 · ensemble | 1077/1,456 | 73.97% | 🟧 946 ms | 🟥 1,541 ms | 🟥 $1.14224 FX est. | 🟥 $0.78451 FX est. | 1456/1,456 | EUR 1.0204992 reported (1456 records); 1456 USD FX estimates; 0 unknown |
+| REAX 1.5 · EU text | 1111/1,456 | 76.30% | 🟧 795 ms | 🟥 1,097 ms | 🟨 $0.02291 FX est. | 🟨 $0.01574 FX est. | 1456/1,456 | EUR 0.021433644 API-reported across 1,456 records. USD values are ECB FX estimates. |
 | Fastino GLiDE 27B read-once BF16 | 1070/1,456 | 73.49% | 🟩 210 ms | 🟨 358 ms | 🟨 $0.02993 | 🟨 $0.02056 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | GPT-6 Sol · no reasoning | 1059/1,456 | 72.73% | 🟧 986 ms | 🟥 1,520 ms | 🟥 $1.51532 | 🟥 $1.04074 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Gemini Decision 2 | 1055/1,456 | 72.46% | 🟩 195 ms | 🟨 301 ms | 🟥 $0.07751 | 🟥 $0.05323 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
@@ -55,6 +55,14 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | StartLux Instant 4B Q8 | 678/1,456 | 46.57% | 🟨 336 ms | 🟧 901 ms | ⬜ Unmetered local | ⬜ Unmetered local | 1456/1,456 | Hardware and electricity unmeasured |
 | Super Decider | 669/1,456 | 45.95% | 🟩 215 ms | 🟨 263 ms | 🟨 $0.02412 | 🟨 $0.01657 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Perplexity Decider Flash v1.3 · native | 667/1,456 | 45.81% | 🟩 125 ms | 🟩 147 ms | 🟩 $0.00767 | 🟩 $0.00527 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
+
+## REAX 1.5
+
+REAX 1.5 led the specialized decision models with 1,111/1,456 correct (76.30%). GPT-6.1 Terra remains first overall. REAX 1.5 answered 34 more questions correctly than REAX 1.3 and 41 more than Fastino GLiDE 27B. Its median/p95 response times were 794.78/1,096.72 ms. The API reported EUR 0.021433644 across all 1,456 primaries, including 198 zero-charge primaries. REAX 1.3 reported EUR 1.0204992. Its hosted route was retired.
+
+The largest gain over Fastino was in quantitative reasoning (147/200 vs. 94/200), followed by sequential procedures (27/47 vs. 17/47). Fastino led truth-teller consistency (64/69 vs. 57/69) and had a lower median response time (209.73 ms). The quantitative sample was selected around errors by earlier models, which limits generalization.
+
+[Audit](reax15_audit.json) · [Native EUR charges](native_currency_cost_evidence.csv.gz)
 
 ## December 17 hosted decision models
 
@@ -374,7 +382,7 @@ Native Drex returns typed choices and probabilities. Raw output-token counters a
 
 The provider describes REAX 1.3 as a large two-model native decision ensemble: it returns probabilities with zero generated answer tokens. In this full-bank test its cost and latency are closer to the LLM references than to the fastest inexpensive decision specialists. It scored 1077/1,456 (73.97%), versus Terra’s 1188/1,456 (81.59%); its median was 946 ms versus Terra’s 1,160 ms (18.4% faster). REAX’s FX-estimated USD cost is 50.8% higher than Terra’s known USD subtotal on the same 1,456 inputs. Terra has 2 unknown charges, so this compares available subtotals rather than complete final bills.
 
-REAX’s FX-estimated selected-record USD cost is 38.2× Fastino’s tariff-estimated cost and 35.0× Morph Reflex’s API-reported cost. These ratios describe the recorded sessions and conversion rate, not guaranteed future prices. Its accuracy qualifies it for the graph; the ensemble’s resource trade-off remains visible. Orange names and bars mark REAX 1.3 as a decision model priced like an LLM: its known cost per 1,000 questions ($0.78451, FX estimated) is above the cheapest reasoning-off LLM reference, GPT-6.1 Terra ($0.52014).
+REAX’s FX-estimated selected-record USD cost is 38.2× Fastino’s tariff-estimated cost and 35.0× Morph Reflex’s API-reported cost. These ratios describe the recorded sessions and conversion rate, not guaranteed future prices. Its accuracy qualified it for the December 19 graph. REAX 1.5 supersedes it in the active comparison.
 
 
 Speed and cost use 🟩 green / 🟨 yellow / 🟧 orange / 🟥 red bands: ≤250 / ≤500 / ≤1,000 / >1,000 ms; ≤$0.010 / ≤$0.025 / ≤$0.050 / >$0.050 per 1,000 questions. ⬜ denotes unmetered or unknown cost. “+ ?” marks missing charges. API-reported USD, tariff estimates, EUR-to-USD FX estimates and free access remain distinct.
@@ -511,6 +519,8 @@ Version replacement is separate from the 45% cutoff. All measurements and record
 - Jev 1.14 scored 786/1,456 (53.98%). The active version choice is Jev 1.16.
 - Liquid d1.2 scored 805/1,456 (55.29%). The active version choice is Liquid d1.3.
 - Cloudflare Clef scored 615/1,456 (42.24%). The active version choice is Cloudflare Clef 2.
+
+- **REAX 1.3 · ensemble** scored **1,077/1,456 (73.97%)**. REAX 1.5 is the active successor.
 
 ## Historical v4 exploratory screens
 
