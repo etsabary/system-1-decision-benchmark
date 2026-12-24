@@ -1,6 +1,6 @@
 {
   "currency": "USD",
-  "scope": "64 complete configurations on the frozen 1,456-question bank with item-level cost evidence.",
+  "scope": "65 complete configurations on the frozen 1,456-question bank with item-level cost evidence.",
   "models": {
     "fastino_glide_v23_bf16": {
       "model_id": "fastino_glide_v23_bf16",
@@ -901,6 +901,31 @@
       "known_usd_per_1000": "0.02689208653846153846153846154",
       "actual_charge_unknown_count": 0,
       "actual_charge_telemetry": "reported"
+    },
+    "reax_1_5": {
+      "model_id": "reax_1_5",
+      "n": 1456,
+      "reported_count": 0,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 0,
+      "reported_subtotal_usd": null,
+      "estimate_only_subtotal_usd": "0.0229125654360",
+      "known_subtotal_usd": "0.0229125654360",
+      "known_usd_per_1000": "0.01573665208516483516483516484",
+      "fx_estimate_count": 1456,
+      "fx_estimate_subtotal_usd": "0.0229125654360",
+      "native_reported_currency": "EUR",
+      "native_reported_count": 1456,
+      "native_reported_subtotal": "0.021433644",
+      "native_reported_subtotal_nanos": 21433644,
+      "cost_basis": "fx_conversion_estimate",
+      "fx_rate_usd_per_eur": "1.0690",
+      "fx_date": "2026-12-22",
+      "fx_source_url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261222.pdf",
+      "fx_receipt_sha256": "4a4a86623485a404500b29752482fbe05fc8e8889bc4d18e7542f70ceedaded0",
+      "cost_qualification": "22 December ECB reference fix used for chart comparison. API charges were reported in EUR."
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "version": "v5-provisional-dec17-native",
+  "version": "v5-provisional-reax15-text",
   "questions": 1456,
   "categories": 43,
   "minimum_overall_accuracy": 0.45,
@@ -2176,11 +2176,40 @@
       "identity_limit": "Catalogue and response fields identify the measured route and declared snapshot. Exact weights remain independently unverified.",
       "new_collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
       "cost_qualification": "API-reported USD and captured tariff estimates are distinguished. Missing cost evidence remains unknown."
+    },
+    "reax_1_5": {
+      "model_id": "reax_1_5",
+      "label": "REAX 1.5 · EU text",
+      "role": "Hosted native",
+      "configuration": "reax-1.5 · Decision Models · EU TEE text · provider-declared alias",
+      "n": 1456,
+      "correct": 1111,
+      "valid": 1456,
+      "accuracy": 0.7630494505494505,
+      "coverage": 1.0,
+      "answer_accuracy_among_usable": 0.7630494505494505,
+      "accuracy_upper_if_all_unusable_correct": 0.7630494505494505,
+      "macro_category_accuracy": 0.7715159723046594,
+      "mean_ms": 849.4656079222166,
+      "median_ms": 794.7845625021728,
+      "p95_ms": 1096.7199794977205,
+      "input_tokens": 694477,
+      "collection_dates_toronto": {
+        "2026-12-23": 1456
+      },
+      "raw_output_tokens": 0,
+      "nonzero_output_counter_responses": 0,
+      "no_generated_reasoning_text_observed": true,
+      "zero_generation_attested": false,
+      "new_request_failures": 0,
+      "identity_limit": "Provider alias, model/version response headers and declared HF revision; hidden weights not independently attested.",
+      "new_collection_limit": "All scored requests were first attempts. Two synthetic readiness responses were excluded. Latencies include client and network overhead.",
+      "cost_qualification": "22 December ECB reference fix used for chart comparison. API charges were reported in EUR."
     }
   },
   "ranked_model_ids": [
     "reference_terra61",
-    "reax_1_3",
+    "reax_1_5",
     "fastino_glide_ro27_bf16",
     "reference_sol",
     "gemini_decision2",
@@ -2248,7 +2277,8 @@
     "fastino_glide_v23_bf16",
     "gemini_decision1_openrouter_20261111",
     "jev114",
-    "liquid12"
+    "liquid12",
+    "reax_1_3"
   ],
   "supersession_decisions": [
     {
@@ -2316,6 +2346,12 @@
       "new_model_id": "liquid13",
       "decision": "supersede_previous_default_configuration",
       "reason": "Separately measured current family version on the frozen bank. Prior evidence remains in the dated release."
+    },
+    {
+      "previous_model_id": "reax_1_3",
+      "new_model_id": "reax_1_5",
+      "decision": "supersede_previous_default_configuration",
+      "reason": "REAX 1.3 retired. REAX 1.5 achieved higher full-bank accuracy and lower measured latency and EUR cost."
     }
   ]
 }

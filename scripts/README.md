@@ -416,3 +416,11 @@ The validator checks the audited Raven prefix, its separate cost evidence, and t
 ```sh
 python3 scripts/publish_system1_v5_raven_partial_2026_12_17.py verify results/releases/system1_v5_raven_partial_2026-12-17 results/releases/system1_v5_native_2026-12-17 --mirror docs/v5
 ```
+
+## December 23 REAX 1.5 text benchmark
+
+Validate the frozen parent, ranked cohort, native EUR charges and Pages mirror.
+
+```sh
+python3 scripts/validate_system1_v5_reax15_2026_12_23.py results/releases/system1_v5_reax15_2026-12-23 results/releases/system1_v5_llm_priced_2026-12-19 --mirror docs/v5 --repo .
+```

@@ -1,6 +1,6 @@
 # Historical initial v5 selection notes only
 
-The original body below describes the initial 32-configuration, 26-model provisional v5 recalculation and its reuse-only inference scope. This dated successor has 64 complete configurations and 41 active graph models. It preserves all earlier sessions and adds audited December 17 hosted native configurations. The 1,456-question bank, original removal cohort and 45% cutoff are unchanged. See [DREX_VERSION_NOTES.md](DREX_VERSION_NOTES.md), [prior hosted-session notes](HOSTED_MODEL_NOTES.md) and [current results](statistics.json) for the applicable versions and scopes. The original selection-note body follows as historical provenance.
+The original body below describes the initial 32-configuration, 26-model provisional v5 recalculation and its reuse-only inference scope. This dated successor has 65 complete configurations and 41 active graph models. It preserves all earlier sessions and adds audited December 17 hosted native configurations. The 1,456-question bank, original removal cohort and 45% cutoff are unchanged. See [DREX_VERSION_NOTES.md](DREX_VERSION_NOTES.md), [prior hosted-session notes](HOSTED_MODEL_NOTES.md) and [current results](statistics.json) for the applicable versions and scopes. The original selection-note body follows as historical provenance.
 
 ---
 
@@ -36,3 +36,5 @@ No answer choices, gold keys or absolute private paths are included here.
 
 MAIQ rights limitations and AQuA error-selected item bias remain in force; see
 SOURCE_AND_LICENSES.md and the retained per-question source metadata.
+
+REAX 1.5 is the active REAX version on the same bank.
