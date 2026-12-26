@@ -422,5 +422,13 @@ python3 scripts/publish_system1_v5_raven_partial_2026_12_17.py verify results/re
 Validate the frozen parent, ranked cohort, native EUR charges and Pages mirror.
 
 ```sh
-python3 scripts/validate_system1_v5_reax15_2026_12_23.py results/releases/system1_v5_reax15_2026-12-23 results/releases/system1_v5_llm_priced_2026-12-19 --mirror docs/v5 --repo .
+python3 scripts/validate_system1_v5_reax15_2026_12_23.py results/releases/system1_v5_reax15_2026-12-23 results/releases/system1_v5_llm_priced_2026-12-19 --repo .
+```
+
+## December 26 Salesforce Koa Decisions preview
+
+Validate the frozen parent, Koa evidence and Pages mirror.
+
+```sh
+python3 scripts/validate_system1_v5_koa_2026_12_26.py results/releases/system1_v5_koa_2026-12-26 results/releases/system1_v5_reax15_2026-12-23 --mirror docs/v5 --repo .
 ```
