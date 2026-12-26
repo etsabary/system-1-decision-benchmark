@@ -2794,3 +2794,46 @@ reax_1_5,REAX 1.5 · EU text,P09,Checking claims against supplied evidence,32,24
 reax_1_5,REAX 1.5 · EU text,P10,Assigning severity or priority from a rubric,31,22,0.7096774193548387,988.1819503226002,1011.4932910073549,1296.5313540044008
 reax_1_5,REAX 1.5 · EU text,F32,Numerical pattern recognition,20,16,0.8,781.5251414998784,759.72285449825,917.8248660013196
 reax_1_5,REAX 1.5 · EU text,F33,Quantitative reasoning,200,147,0.735,810.8555302450986,787.157250000746,973.2263978970877
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F01,Lookup and filtering,5,3,0.6,582.5572166009806,574.4350830063922,709.0506253909552
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F02,Forward conditionals,22,20,0.9090909090909091,546.1169108675676,520.8199375192635,713.4595705043466
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F03,Necessary conditions,32,29,0.90625,531.1396823130963,501.8249165150337,684.6737999978359
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F04,Boolean scope,18,16,0.8888888888888888,594.4238980591763,564.9522290332243,869.4310606457293
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F05,Quantifiers and sets,9,5,0.5555555555555556,692.4534443355192,579.1644590062788,1358.3367746032309
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F06,Comparisons,7,7,1.0,656.7121965615245,550.5257920012809,1175.1339497874142
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F07,Scheduling,54,44,0.8148148148148148,612.1885956667096,545.4813335018116,1019.0556999950786
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F08,One-to-one assignments,44,41,0.9318181818181818,548.3539441156609,518.7647710263263,740.6162874598522
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F09,Exact truth counting,68,46,0.6764705882352942,608.6854957660869,538.4847920140601,652.6010810433945
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F10,Truth-teller consistency,69,56,0.8115942028985508,633.8251618104498,544.7013749944745,761.7380500159925
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F11,Sufficiency and inconsistency,29,25,0.8620689655172413,710.7202600700789,525.860207999358,1963.8344911916647
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F12,Object swaps,43,28,0.6511627906976745,549.1367577420152,528.6347079963889,714.5598624949344
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F13,Sequential procedures,47,24,0.5106382978723404,565.1038829590184,541.2668749922886,729.2337874168879
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F14,Temporal intervals,25,25,1.0,554.3291351245716,531.573207990732,727.9690586263314
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F15,Spatial tracking,35,28,0.8,625.815490516834,538.7365409987979,823.3798703935463
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F16,Reference binding,35,24,0.6857142857142857,545.5332594869625,524.3257909896784,706.0630668041995
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F17,Beliefs and perspectives,19,15,0.7894736842105263,540.6546665839605,529.8381249886006,686.2746545040864
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F18,Causal intervention,37,32,0.8648648648648649,574.4614943769931,537.2853750013746,828.245416408754
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F19,Exceptions and priorities,24,22,0.9166666666666666,557.0862638718003,533.0193334812066,747.0179312484106
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F20,Planning,16,13,0.8125,536.0710286913672,528.7423330155434,652.9055517421511
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F21,Directed reachability,5,3,0.6,528.6760249960935,518.2970000023488,575.6927749956958
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F22,Preference ordering,9,5,0.5555555555555556,511.35391655326305,491.87116700340994,603.9421910012607
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F23,Rule counterexamples,14,13,0.9285714285714286,552.8796309310045,528.9088120334782,724.764871050138
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F24,Authority and stale records,8,6,0.75,547.7541977525107,521.8685415020445,692.612887400901
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F25,Fault diagnosis,11,7,0.6363636363636364,572.9038749122992,530.424666008912,795.432520491886
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F26,Probabilistic risk,30,18,0.6,694.7031056707298,544.8000414980925,1101.0791729357152
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F27,Value of information,40,24,0.6,571.3862446718849,516.0413954945398,831.0895975693711
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F28,Robust decisions without a prior,39,11,0.28205128205128205,650.6306826131782,584.3668750021607,748.5627076763194
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F29,Strategic decisions,39,31,0.7948717948717948,642.1652338948871,538.2978330017067,1127.8285790773225
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F30,Concurrent-history consistency,38,24,0.631578947368421,618.2461513392474,571.5274585018051,823.9806205361674
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F31,Information-flow security,36,29,0.8055555555555556,912.8740902233403,577.8585625012056,4036.106676743657
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P01,Understanding requests and routing,31,28,0.9032258064516129,598.3056048059933,517.9125830036355,1149.4309170084307
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P02,Recognizing multiple requested actions,34,31,0.9117647058823529,554.1835723548395,536.0226040065754,677.8940960757609
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P03,Tracking current conversational intention,33,33,1.0,634.897654150281,566.8650000006892,712.6959167973837
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P04,Selecting a tool or requesting clarification,35,17,0.4857142857142857,569.6644797376523,550.8689580019563,689.1822499965201
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P05,Checking authorization and scope,35,20,0.5714285714285714,703.0548679164245,594.4552919827402,734.8240463950788
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P06,Making decisions with untrusted content,35,34,0.9714285714285714,691.6396453145093,566.2664170376956,790.7750839876826
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P07,Applying a contextual content policy,27,22,0.8148148148148148,631.6870153661714,617.8795829764567,848.7647963920608
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P08,Extracting and normalizing facts,36,16,0.4444444444444444,605.9455346924855,566.580687489477,851.8617605041072
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P09,Checking claims against supplied evidence,32,25,0.78125,644.7792709359419,554.9450004837126,732.9427500073507
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),P10,Assigning severity or priority from a rubric,31,22,0.7096774193548387,607.6273709688628,587.8191670053639,791.3656245000311
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F32,Numerical pattern recognition,20,13,0.65,1725.210704156052,489.4605205190601,1903.8556690502446
+salesforce_koa_decisions_preview,Salesforce Koa Decisions (Preview),F33,Quantitative reasoning,200,137,0.685,556.2627058316866,489.8049164985423,1001.3806104478135

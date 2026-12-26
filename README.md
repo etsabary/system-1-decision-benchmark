@@ -2,20 +2,23 @@
 
 This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 56 preceding configurations retain their recorded answers. The December 17 native runs use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
 
-**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 65 complete configurations. The active graph includes 41 after applying the threshold and version choices. The archive has 18 superseded configurations.
+**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 66 complete configurations. The active graph includes 42 after applying the threshold and version choices. The archive has 18 superseded configurations.
 
 [REAX 1.5 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#reax15) · [Raven-1 partial benchmark](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#raven-partial) · [December 17 hosted decision models](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec17-native) · [HY4 Flash and Qwen 4 Max](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#openrouter-references) · [T-Decision-1 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#t-decision-update) · [December 11 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec11-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
+
+[Koa Decisions results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#koa-decisions)
 
 ## Main comparison
 
 **Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, and gold for reasoning-off LLM references.
 
-![Accuracy on the 1,456 retained questions](results/releases/system1_v5_reax15_2026-12-23/comparison_accuracy.png)
+![Accuracy on the 1,456 retained questions](results/releases/system1_v5_koa_2026-12-26/comparison_accuracy.png)
 
 | Configuration | Correct / 1,456 | Accuracy | Median | p95 | Selected-record known cost | Cost / 1,000 | Usable | Cost evidence |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | GPT-6.1 Terra · no reasoning | 1188/1,456 | 81.59% | 🟥 1,160 ms | 🟥 1,729 ms | 🟥 $0.75733 + ? | 🟥 $0.52014 + ? | 1454/1,456 | 1454 reported; 0 estimates; 0 free-access; 2 no-price/usage |
 | REAX 1.5 · EU text | 1111/1,456 | 76.30% | 🟧 795 ms | 🟥 1,097 ms | 🟨 $0.02291 FX est. | 🟨 $0.01574 FX est. | 1456/1,456 | EUR 0.021433644 API-reported across 1,456 records. USD values are ECB FX estimates. |
+| Salesforce Koa Decisions (Preview) | 1072/1,456 | 73.63% | 🟧 538 ms | 🟧 830 ms | ⬜ Free access + ? | ⬜ Free access + ? | 1449/1,456 | Free preview access for 1,449 usable requests. Seven charges unknown. API monetary telemetry and a production tariff were unavailable. |
 | Fastino GLiDE 27B read-once BF16 | 1070/1,456 | 73.49% | 🟩 210 ms | 🟨 358 ms | 🟨 $0.02993 | 🟨 $0.02056 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | GPT-6 Sol · no reasoning | 1059/1,456 | 72.73% | 🟧 986 ms | 🟥 1,520 ms | 🟥 $1.51532 | 🟥 $1.04074 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Gemini Decision 2 | 1055/1,456 | 72.46% | 🟩 195 ms | 🟨 301 ms | 🟥 $0.07751 | 🟥 $0.05323 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
@@ -56,13 +59,25 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | Super Decider | 669/1,456 | 45.95% | 🟩 215 ms | 🟨 263 ms | 🟨 $0.02412 | 🟨 $0.01657 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Perplexity Decider Flash v1.3 · native | 667/1,456 | 45.81% | 🟩 125 ms | 🟩 147 ms | 🟩 $0.00767 | 🟩 $0.00527 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 
+## Salesforce Koa Decisions
+
+Salesforce Koa Decisions (Preview) scored 1,072/1,456 (73.63%), placing second among specialized decision models and third overall, behind REAX 1.5 and GPT-6.1 Terra. Median response time was 537.56 ms and p95 was 829.90 ms. Koa edged Fastino GLiDE 27B by two correct answers (143 Koa-only and 141 Fastino-only), with a 2.56× higher median response time.
+
+Koa led Fastino on quantitative reasoning (137/200 vs. 94/200) and sequential procedures (24/47 vs. 17/47). Fastino led on truth-teller consistency (64/69 vs. 56/69), robust decisions without a prior (19/39 vs. 11/39), and probabilistic risk (23/30 vs. 18/30). The quantitative sample was selected around errors by earlier models, which limits generalization.
+
+The native preview was tested over two Toronto dates. December 23 yielded 997 usable responses from 1,004 attempts before a rate-limit pause. December 26 completed the remaining 452 inputs, all usable. The seven unusable first attempts (five HTTP 429s, one HTTP 504 and one client timeout) remain in the accuracy and timing denominators. No scored inputs were retried. The API declared SalesforceKoaDecisions in both sessions. The precise checkpoint and precision were undisclosed. Each usable response reported one output-accounting token, with no generated text observed.
+
+Free preview access for 1,449 usable requests. Seven charges unknown. API monetary telemetry and a production tariff were unavailable.
+
+[Audit](results/releases/system1_v5_koa_2026-12-26/koa_audit.json) · [Usage evidence](results/releases/system1_v5_koa_2026-12-26/koa_usage_evidence.csv.gz) · [Preview access](https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview)
+
 ## REAX 1.5
 
 REAX 1.5 led the specialized decision models with 1,111/1,456 correct (76.30%). GPT-6.1 Terra remains first overall. REAX 1.5 answered 34 more questions correctly than REAX 1.3 and 41 more than Fastino GLiDE 27B. Its median/p95 response times were 794.78/1,096.72 ms. The API reported EUR 0.021433644 across all 1,456 primaries, including 198 zero-charge primaries. REAX 1.3 reported EUR 1.0204992. Its hosted route was retired.
 
 The largest gain over Fastino was in quantitative reasoning (147/200 vs. 94/200), followed by sequential procedures (27/47 vs. 17/47). Fastino led truth-teller consistency (64/69 vs. 57/69) and had a lower median response time (209.73 ms). The quantitative sample was selected around errors by earlier models, which limits generalization.
 
-[Audit](results/releases/system1_v5_reax15_2026-12-23/reax15_audit.json) · [Native EUR charges](results/releases/system1_v5_reax15_2026-12-23/native_currency_cost_evidence.csv.gz)
+[Audit](results/releases/system1_v5_koa_2026-12-26/reax15_audit.json) · [Native EUR charges](results/releases/system1_v5_koa_2026-12-26/native_currency_cost_evidence.csv.gz)
 
 ## December 17 hosted decision models
 
@@ -70,7 +85,7 @@ The largest gain over Fastino was in quantitative reasoning (147/200 vs. 94/200)
 
 ### Fastino GLiDE 27B read-once BF16
 
-1,070/1,456 correct (73.49%), 1,456 usable. Median 209.73 ms and p95 357.56 ms. Rank 3 of 41 qualifying configurations. Captured tariffs estimate USD 0.02993292 across 1,456 rows.
+1,070/1,456 correct (73.49%), 1,456 usable. Median 209.73 ms and p95 357.56 ms. Rank 3 of 41 in the December 17 comparison. Captured tariffs estimate USD 0.02993292 across 1,456 rows.
 
 Fastino GLiDE v2.3 BF16 scored 1,008/1,456 at 216.11 ms median and 529.96 ms p95. On the same inputs, 123 were correct only for Fastino GLiDE 27B read-once BF16 and 61 only for Fastino GLiDE v2.3 BF16. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Applying a contextual content policy (27/27 versus 17/27). The largest relative deficit was Sequential procedures (17/47 versus 23/47).
 
@@ -78,7 +93,7 @@ Requested fastino/GLiDE via https://api.fastino.ai/v1/systemone, pinned to Fasti
 
 ### Gemini Decision 2
 
-1,055/1,456 correct (72.46%), 1,456 usable. Median 195.01 ms and p95 300.56 ms. Rank 5 of 41 qualifying configurations. API reported USD 0.0775091 across 1,456 rows.
+1,055/1,456 correct (72.46%), 1,456 usable. Median 195.01 ms and p95 300.56 ms. Rank 5 of 41 in the December 17 comparison. API reported USD 0.0775091 across 1,456 rows.
 
 Gemini Decision 1 · Nov 11 scored 798/1,456 at 372.08 ms median and 495.57 ms p95. On the same inputs, 344 were correct only for Gemini Decision 2 and 87 only for Gemini Decision 1 · Nov 11. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Tracking current conversational intention (32/33 versus 18/33). The largest relative deficit was Exceptions and priorities (21/24 versus 23/24).
 
@@ -86,7 +101,7 @@ Requested google/gemini-decision-2 via https://openrouter.ai/api/v1/decisions, p
 
 ### Drex Max v2
 
-996/1,456 correct (68.41%), 1,456 usable. Median 277.48 ms and p95 394.91 ms. Rank 8 of 41 qualifying configurations. Captured tariffs estimate USD 0.03144932 across 1,456 rows. The aggregate Nace debit of USD 0.03155612 reconciled to the scored tariff estimate plus USD 0.00010680 estimated for the unscored readiness calls. The API omitted per-request dollar charges.
+996/1,456 correct (68.41%), 1,456 usable. Median 277.48 ms and p95 394.91 ms. Rank 8 of 41 in the December 17 comparison. Captured tariffs estimate USD 0.03144932 across 1,456 rows. The aggregate Nace debit of USD 0.03155612 reconciled to the scored tariff estimate plus USD 0.00010680 estimated for the unscored readiness calls. The API omitted per-request dollar charges.
 
 Drex Max v1.2 scored 1,000/1,456 at 335.45 ms median and 465.07 ms p95. On the same inputs, 45 were correct only for Drex Max v2 and 49 only for Drex Max v1.2. Both returned usable answers on 1,456 inputs. Drex Max v2 answered 4 fewer questions correctly. It reduced median and p95 latency by 57.97 ms and 70.15 ms. The two captured tariff estimates were equal on this bank. Among categories with at least 20 inputs, the largest relative gain was Spatial tracking (31/35 versus 27/35). The largest relative deficit was Concurrent-history consistency (23/38 versus 27/38).
 
@@ -94,7 +109,7 @@ Requested drex-max-v2 via https://console.nace.ai/v1/systemone, pinned to Nace. 
 
 ### Jev 1.16
 
-983/1,456 correct (67.51%), 1,456 usable. Median 149.99 ms and p95 267.78 ms. Rank 10 of 41 qualifying configurations. API reported USD 0.023678466 across 1,456 rows.
+983/1,456 correct (67.51%), 1,456 usable. Median 149.99 ms and p95 267.78 ms. Rank 10 of 41 in the December 17 comparison. API reported USD 0.023678466 across 1,456 rows.
 
 Jev 1.14 scored 786/1,456 at 172.76 ms median and 472.05 ms p95. On the same inputs, 320 were correct only for Jev 1.16 and 123 only for Jev 1.14. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Recognizing multiple requested actions (33/34 versus 17/34). The largest relative deficit was Forward conditionals (20/22 versus 22/22).
 
@@ -102,7 +117,7 @@ Requested typesafe/jev-1.16 via https://openrouter.ai/api/v1/decisions, pinned t
 
 ### Liquid d1.3
 
-961/1,456 correct (66.00%), 1,456 usable. Median 207.39 ms and p95 318.34 ms. Rank 13 of 41 qualifying configurations. API reported USD 0.01377560 across 1,456 rows.
+961/1,456 correct (66.00%), 1,456 usable. Median 207.39 ms and p95 318.34 ms. Rank 13 of 41 in the December 17 comparison. API reported USD 0.01377560 across 1,456 rows.
 
 Liquid d1.2 scored 805/1,456 at 224.86 ms median and 391.23 ms p95. On the same inputs, 283 were correct only for Liquid d1.3 and 127 only for Liquid d1.2. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Recognizing multiple requested actions (32/34 versus 22/34). The largest relative deficit was Temporal intervals (14/25 versus 20/25).
 
@@ -110,7 +125,7 @@ Requested liquid/d1.3 via https://openrouter.ai/api/v1/decisions, pinned to Liqu
 
 ### Perplexity Guardian 1 Decider
 
-924/1,456 correct (63.46%), 1,456 usable. Median 206.50 ms and p95 286.68 ms. Rank 19 of 41 qualifying configurations. API reported USD 0.01534610 across 1,456 rows.
+924/1,456 correct (63.46%), 1,456 usable. Median 206.50 ms and p95 286.68 ms. Rank 19 of 41 in the December 17 comparison. API reported USD 0.01534610 across 1,456 rows.
 
 Perplexity Decider v1.3 · native scored 984/1,456 at 215.68 ms median and 334.64 ms p95. On the same inputs, 138 were correct only for Perplexity Guardian 1 Decider and 198 only for Perplexity Decider v1.3 · native. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Value of information (26/40 versus 18/40). The largest relative deficit was Understanding requests and routing (20/31 versus 27/31).
 
@@ -118,7 +133,7 @@ Requested perplexity/guardian-1-decider via https://openrouter.ai/api/v1/decisio
 
 ### Nemotron 3.5 Decision 8B BF16
 
-850/1,456 correct (58.38%), 1,456 usable. Median 189.05 ms and p95 308.84 ms. Rank 25 of 41 qualifying configurations. API reported USD 0.039154878 across 1,456 rows.
+850/1,456 correct (58.38%), 1,456 usable. Median 189.05 ms and p95 308.84 ms. Rank 25 of 41 in the December 17 comparison. API reported USD 0.039154878 across 1,456 rows.
 
 Baseten Bison 1 scored 980/1,456 at 279.98 ms median and 954.95 ms p95. On the same inputs, 138 were correct only for Nemotron 3.5 Decision 8B BF16 and 268 only for Baseten Bison 1. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Reference binding (24/35 versus 19/35). The largest relative deficit was Tracking current conversational intention (22/33 versus 33/33).
 
@@ -126,7 +141,7 @@ Requested nvidia/nemotron-3.5-decision-8b via https://openrouter.ai/api/v1/decis
 
 ### Cloudflare Clef 2
 
-745/1,456 correct (51.17%), 1,456 usable. Median 225.33 ms and p95 438.10 ms. Rank 33 of 41 qualifying configurations. API reported USD 0.21209808 across 1,456 rows.
+745/1,456 correct (51.17%), 1,456 usable. Median 225.33 ms and p95 438.10 ms. Rank 33 of 41 in the December 17 comparison. API reported USD 0.21209808 across 1,456 rows.
 
 Cloudflare Clef scored 615/1,456 at 341.92 ms median and 685.21 ms p95. On the same inputs, 298 were correct only for Cloudflare Clef 2 and 168 only for Cloudflare Clef. Both returned usable answers on 1,456 inputs. Among categories with at least 20 inputs, the largest relative gain was Value of information (27/40 versus 9/40). The largest relative deficit was Reference binding (12/35 versus 16/35).
 
@@ -327,7 +342,7 @@ Four full-bank native hosted sessions add 5,824 first attempts, all usable, with
 
 Perplexity Decider v1.3 scored 984/1,456 (67.58%), versus v1.2’s 949; median response time was 215.68 ms versus 245.84 ms. Flash v1.3 scored 667/1,456 (45.81%) at a 124.87 ms median. HeyGen Decision 1 scored 937/1,456 (64.35%) at 340.16 ms, and Turbo preview 959/1,456 (65.87%) at 270.98 ms. Turbo adds 22 correct answers with lower measured median and API-reported cost. The paired HeyGen outcomes were 863 both correct, 74 standard-only, 96 Turbo-only and 423 neither. Both remain distinct native decision models; Turbo is preview, not an ordinary generative LLM reference.
 
-Current ranks are 9/41 for Perplexity Decider v1.3 · native, 14/41 for HeyGen Decision 1 Turbo · preview, 18/41 for HeyGen Decision 1 · Nov 12, and 41/41 for Perplexity Decider Flash v1.3 · native.
+In the December 23 comparison the ranks were 9/41 for Perplexity Decider v1.3 · native, 14/41 for HeyGen Decision 1 Turbo · preview, 18/41 for HeyGen Decision 1 · Nov 12, and 41/41 for Perplexity Decider Flash v1.3 · native.
 
 Perplexity’s native input tariffs of USD 0.02/M (Decider) and 0.01/M (Flash) yield captured estimates of USD 0.01534610 and 0.00767305. All 1,456 primaries per model have estimates, but actual API monetary charges are unreported for all 1,456; they are not reported zero charges. Separate readiness estimates of USD 0.00000194 and 0.00000097 are excluded. HeyGen API-reported charges total USD 0.16275784 standard and 0.13255038 Turbo, with no missing charges; their separate USD 0.00001666 and 0.00001071 readiness charges are excluded. These are session subtotals and captured tariffs, not future price guarantees.
 
@@ -395,65 +410,65 @@ Morph Reflex’s selected 1,456 primaries have API-reported USD charges of $0.03
 
 ### Response time
 
-![Response time for provisional v5](results/releases/system1_v5_reax15_2026-12-23/comparison_latency.png)
+![Response time for provisional v5](results/releases/system1_v5_koa_2026-12-26/comparison_latency.png)
 
 ### Cost per 1,000 questions
 
-![Cost per 1,000 questions for provisional v5](results/releases/system1_v5_reax15_2026-12-23/comparison_cost.png)
+![Cost per 1,000 questions for provisional v5](results/releases/system1_v5_koa_2026-12-26/comparison_cost.png)
 
 ## Category results
 
 The category scale is fixed at 0–100%. Each cell shows correct/retained total and percentage; ★ marks all tied leaders. Category sizes vary after removal.
 
-![Fixed accuracy scale](results/releases/system1_v5_reax15_2026-12-23/accuracy_legend.png)
+![Fixed accuracy scale](results/releases/system1_v5_koa_2026-12-26/accuracy_legend.png)
 
 ### Rules, evidence and logical scope
 
 F01 Lookup and filtering (n=5); F02 Forward conditionals (n=22); F03 Necessary conditions (n=32); F04 Boolean scope (n=18); F05 Quantifiers and sets (n=9); F11 Sufficiency and inconsistency (n=29).
 
-![Rules, evidence and logical scope accuracy with retained counts and tied leaders](results/releases/system1_v5_reax15_2026-12-23/categories_rules.png)
+![Rules, evidence and logical scope accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_rules.png)
 
 ### Ordering, schedules and assignments
 
 F06 Comparisons (n=7); F07 Scheduling (n=54); F08 One-to-one assignments (n=44); F14 Temporal intervals (n=25); F22 Preference ordering (n=9).
 
-![Ordering, schedules and assignments accuracy with retained counts and tied leaders](results/releases/system1_v5_reax15_2026-12-23/categories_ordering.png)
+![Ordering, schedules and assignments accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_ordering.png)
 
 ### State tracking and perspectives
 
 F09 Exact truth counting (n=68); F10 Truth-teller consistency (n=69); F12 Object swaps (n=43); F13 Sequential procedures (n=47); F15 Spatial tracking (n=35); F16 Reference binding (n=35); F17 Beliefs and perspectives (n=19).
 
-![State tracking and perspectives accuracy with retained counts and tied leaders](results/releases/system1_v5_reax15_2026-12-23/categories_state.png)
+![State tracking and perspectives accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_state.png)
 
 ### Causes, plans and authoritative evidence
 
 F18 Causal intervention (n=37); F19 Exceptions and priorities (n=24); F20 Planning (n=16); F21 Directed reachability (n=5); F23 Rule counterexamples (n=14); F24 Authority and stale records (n=8); F25 Fault diagnosis (n=11).
 
-![Causes, plans and authoritative evidence accuracy with retained counts and tied leaders](results/releases/system1_v5_reax15_2026-12-23/categories_causes.png)
+![Causes, plans and authoritative evidence accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_causes.png)
 
 ### Decisions under uncertainty
 
 F26 Probabilistic risk (n=30); F27 Value of information (n=40); F28 Robust decisions without a prior (n=39); F29 Strategic decisions (n=39); F30 Concurrent-history consistency (n=38); F31 Information-flow security (n=36).
 
-![Decisions under uncertainty accuracy with retained counts and tied leaders](results/releases/system1_v5_reax15_2026-12-23/categories_uncertainty.png)
+![Decisions under uncertainty accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_uncertainty.png)
 
 ### Practical decisions: scope, policy and actions
 
 P01 Understanding requests and routing (n=31); P02 Recognizing multiple requested actions (n=34); P03 Tracking current conversational intention (n=33); P04 Selecting a tool or requesting clarification (n=35); P05 Checking authorization and scope (n=35).
 
-![Practical decisions: scope, policy and actions accuracy with retained counts and tied leaders](results/releases/system1_v5_reax15_2026-12-23/categories_practical_actions.png)
+![Practical decisions: scope, policy and actions accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_practical_actions.png)
 
 ### Practical decisions: evidence, security and quality
 
 P06 Making decisions with untrusted content (n=35); P07 Applying a contextual content policy (n=27); P08 Extracting and normalizing facts (n=36); P09 Checking claims against supplied evidence (n=32); P10 Assigning severity or priority from a rubric (n=31).
 
-![Practical decisions: evidence, security and quality accuracy with retained counts and tied leaders](results/releases/system1_v5_reax15_2026-12-23/categories_practical_evidence.png)
+![Practical decisions: evidence, security and quality accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_practical_evidence.png)
 
 ### IQ sequences and admissions-style mathematics
 
 F32 Numerical pattern recognition (n=20); F33 Quantitative reasoning (n=200).
 
-![IQ sequences and admissions-style mathematics accuracy with retained counts and tied leaders](results/releases/system1_v5_reax15_2026-12-23/categories_numerical.png)
+![IQ sequences and admissions-style mathematics accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_numerical.png)
 
 ## ASUS native v5 partial screens
 
@@ -668,6 +683,6 @@ The [scripts/](scripts/README.md) support offline validation without credentials
 
 ```sh
 python3 scripts/publish_system1_v5_raven_partial_2026_12_17.py verify results/releases/system1_v5_raven_partial_2026-12-17 results/releases/system1_v5_native_2026-12-17
-python3 scripts/validate_system1_v5_reax15_2026_12_23.py results/releases/system1_v5_reax15_2026-12-23 results/releases/system1_v5_llm_priced_2026-12-19 --mirror docs/v5 --repo .
+python3 scripts/validate_system1_v5_koa_2026_12_26.py results/releases/system1_v5_koa_2026-12-26 results/releases/system1_v5_reax15_2026-12-23 --mirror docs/v5 --repo .
 python3 scripts/validate_october21_release.py
 ```

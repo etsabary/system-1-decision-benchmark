@@ -1,5 +1,5 @@
 {
-  "version": "v5-provisional-reax15-text",
+  "version": "v5-provisional-koa-text",
   "questions": 1456,
   "categories": 43,
   "minimum_overall_accuracy": 0.45,
@@ -2205,11 +2205,42 @@
       "identity_limit": "Provider alias, model/version response headers and declared HF revision; hidden weights not independently attested.",
       "new_collection_limit": "All scored requests were first attempts. Two synthetic readiness responses were excluded. Latencies include client and network overhead.",
       "cost_qualification": "22 December ECB reference fix used for chart comparison. API charges were reported in EUR."
+    },
+    "salesforce_koa_decisions_preview": {
+      "model_id": "salesforce_koa_decisions_preview",
+      "label": "Salesforce Koa Decisions (Preview)",
+      "role": "Hosted native",
+      "configuration": "SalesforceKoaDecisions · Salesforce Agentforce Labs native /v2/decisions preview",
+      "n": 1456,
+      "correct": 1072,
+      "valid": 1449,
+      "accuracy": 0.7362637362637363,
+      "coverage": 0.9951923076923077,
+      "answer_accuracy_among_usable": 0.7398205659075224,
+      "accuracy_upper_if_all_unusable_correct": 0.7410714285714286,
+      "macro_category_accuracy": 0.7465318492256503,
+      "mean_ms": 619.6487162276674,
+      "median_ms": 537.5647705077427,
+      "p95_ms": 829.9030514936021,
+      "input_tokens_known_sum": 911498,
+      "collection_dates_toronto": {
+        "2026-12-23": 1004,
+        "2026-12-26": 452
+      },
+      "raw_output_tokens_known_sum": 1449,
+      "nonzero_output_counter_responses": 1449,
+      "no_generated_reasoning_text_observed": true,
+      "zero_generation_attested": false,
+      "new_request_failures": 7,
+      "identity_limit": "Provider response alias; checkpoint and precision undisclosed.",
+      "new_collection_limit": "The native preview was tested over two Toronto dates. December 23 yielded 997 usable responses from 1,004 attempts before a rate-limit pause. December 26 completed the remaining 452 inputs, all usable. The seven unusable first attempts (five HTTP 429s, one HTTP 504 and one client timeout) remain in the accuracy and timing denominators. No scored inputs were retried. The API declared SalesforceKoaDecisions in both sessions. The precise checkpoint and precision were undisclosed. Each usable response reported one output-accounting token, with no generated text observed.",
+      "cost_qualification": "Free preview access for 1,449 usable requests. Seven charges unknown. API monetary telemetry and a production tariff were unavailable."
     }
   },
   "ranked_model_ids": [
     "reference_terra61",
     "reax_1_5",
+    "salesforce_koa_decisions_preview",
     "fastino_glide_ro27_bf16",
     "reference_sol",
     "gemini_decision2",
