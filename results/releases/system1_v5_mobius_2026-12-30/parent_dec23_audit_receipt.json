@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "parent": "system1_v5_llm_priced_2026-12-19",
+  "parent_manifest_sha256": "7943d7f5dcb7117bb211cae853de7653b4a801f9ab5baf8637db01dfc74e5b91",
+  "prior_complete_configurations_retained": 64,
+  "model_added": "reax_1_5",
+  "active_version_replaced": "reax_1_3",
+  "bank_questions": 1456,
+  "categories": 43,
+  "appended_ledgers": {
+    "timing_evidence.csv.gz": {
+      "parent_sha256": "d9b0a9f84c3da49ca4036e28777388a306b9367bbccba8f028ac530e63c53a0d",
+      "new_sha256": "3e68ef75511bc9eba1b264f0f31da393d55f078865e7e94af7b2d2287f54a89d",
+      "appended_rows": 1456
+    },
+    "cost_evidence.csv.gz": {
+      "parent_sha256": "7396bc913212c371c3e4378b3b0afa6f3e21d5c32b3dfe697d81ce9f3b574067",
+      "new_sha256": "e686f333c086f9fa4725042828d36a270b3ed297b143f2e6ae3cd03dcecb1960",
+      "appended_rows": 1456
+    },
+    "correctness_evidence.csv.gz": {
+      "parent_sha256": "d2ff0280382a75b1a854bd6c0ecf4ece2469ce55a94cf925afbcedb877042f11",
+      "new_sha256": "20c2c13090c0c0ff4f7c11d3e6e2a2f440fdfad6533e25308de05b10c209eb75",
+      "appended_rows": 1456
+    },
+    "native_currency_cost_evidence.csv.gz": {
+      "parent_sha256": "e326532589d22fe3bfa4c88e3299ce4b6144d554d734c7a01baf99d637340e3e",
+      "new_sha256": "8e26f90a9789d3c4ea92120e4013f6e65497341f6b20b06500d52a99f92b957e",
+      "appended_rows": 1456
+    },
+    "all_category_scores.csv": {
+      "parent_sha256": "79d6be4199bed8081fbf442426073a8ebf9b791960e4fc7f831055fb21fef246",
+      "new_sha256": "6abccb10cb7a60afffea75568c8ca6665e3da91ec2512ca12c047ab19f4c08dc",
+      "appended_rows": 43
+    }
+  },
+  "primary_retries": 0
+}

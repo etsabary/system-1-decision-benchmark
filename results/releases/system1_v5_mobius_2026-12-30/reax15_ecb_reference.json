@@ -1,0 +1,8 @@
+{
+  "currency": "EUR",
+  "quoted_currency": "USD",
+  "rate_usd_per_eur": "1.0690",
+  "reference_date": "2026-12-22",
+  "source_url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261222.pdf",
+  "qualification": "22 December ECB reference fix used for chart comparison. API charges were reported in EUR."
+}

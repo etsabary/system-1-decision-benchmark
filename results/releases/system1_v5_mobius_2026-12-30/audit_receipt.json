@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "parent": "system1_v5_koa_2026-12-26",
+  "parent_manifest_sha256": "e211e5ec7dcd6e7c3c4f3e5961bafe80901a2c9399927421b950842413759649",
+  "prior_complete_configurations_retained": 66,
+  "models_added": [
+    "mobius_1",
+    "mobius_1_flash"
+  ],
+  "bank_questions": 1456,
+  "categories": 43,
+  "appended_ledgers": {
+    "timing_evidence.csv.gz": {
+      "parent_sha256": "f8f73a60d37921ce56b6e549ddbd4e42510252c3e58a21be41c0fc71aa2f4d94",
+      "new_sha256": "1d9345d7710a40d23c7ce7d2a5f7f1db45ff151615c2434b74b546712d38780b",
+      "appended_rows": 2912
+    },
+    "cost_evidence.csv.gz": {
+      "parent_sha256": "6aecb658ca03bf80e2506b6795128afa5f13b3c9eab59dcfb77e306deaabbbb7",
+      "new_sha256": "17b6a01ab2a8f3112d4d0828f0bb5a59a4d87c1279354d1324d97e9c5ba36ca3",
+      "appended_rows": 2912
+    },
+    "correctness_evidence.csv.gz": {
+      "parent_sha256": "d413fe26c24f11843bba1f52baf9d0729bb30252c9ffef11d4ec612f692123c5",
+      "new_sha256": "36d3906bfb173852156dab88f63c8384d448c1026ea3cf44f332f73d52cabcf2",
+      "appended_rows": 2912
+    },
+    "all_category_scores.csv": {
+      "parent_sha256": "bfab776004e54b23757cb2ba810613c0e1509332bcdd17443aded7e9f503bfa9",
+      "new_sha256": "ebe1d1af75d4f3c63abd20e744dd05441e3a7fc884fc0c28ad31bb427b097afd",
+      "appended_rows": 86
+    }
+  },
+  "primary_retries": 0
+}

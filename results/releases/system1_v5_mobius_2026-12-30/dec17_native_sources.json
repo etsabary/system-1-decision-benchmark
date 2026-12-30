@@ -1,0 +1,271 @@
+{
+  "parent_manifest_sha256": "ceafc3a5e82be7e9762812dd832f06553816de6198d98cbf34ef70b06ce4b2f5",
+  "question_sha256": "d6d7e830447c95b35e0b37f2c2dc46e29a6233ec59fac3569615606ef62715f3",
+  "order_sha256": "c4797e1ec12c9af54772af5c5d8ce7edb24475e6b3a9b02972b8eab7f12b23c1",
+  "evidence_sha256": "d7550b7e90ec8de060f5d714e63ba443339286af1bfa84321b117337ee6fe70a",
+  "scored_retries": 0,
+  "readiness_excluded": true,
+  "models": {
+    "clef2": {
+      "model_id": "clef2",
+      "requested_model": "cloudflare/clef-2",
+      "declared_checkpoint": "cloudflare/clef-2-20261211",
+      "provider": "Cloudflare",
+      "provider_tag": "cloudflare",
+      "route": "https://openrouter.ai/api/v1/decisions",
+      "precision": "unknown",
+      "context_tokens": 65536,
+      "rates_usd_per_token": {
+        "prompt": "0.00000024",
+        "completion": "0"
+      },
+      "tariff_source": "OpenRouter endpoint catalogue",
+      "state_protocol": "Original native text state",
+      "collection_state": "complete",
+      "identity_limit": "Catalogue and response fields identify the measured route and declared snapshot. Exact weights remain independently unverified.",
+      "collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
+      "readiness_hashes": {
+        "probe_long.json": "84928edb397de3b6c58f45d5fd017c4d018ac8625d2b902af3b3d4ed05a6a4c2",
+        "probe_short.json": "b13fc3d22c84ea7a0e174a554cdaa36f08bc2951efda4851b35c86e119bfc67e"
+      },
+      "plan_sha256": "26019c48d86a4bc2cdf45710157dc678df248c8e66034e0bb15174dd37bd6b34",
+      "manifest_sha256": "11c4cf84773c3f793d71a5c4e99b14ea515751751e2182bc2341d9d5e506f52a",
+      "terminal_sha256": "6e743050e1ec0a444fd9461c47de9383cd2823c6c6336153eb5d493f3f3073a1",
+      "audit_receipt_sha256": "389062b35129e3d8997c44a78f4c33576875d148b1a28865356ef6597db2cd22",
+      "audit_bindings_sha256": "4735f27fc10b79332445b4a299b6df7780fe622504c8c5b345f73722e2350daf",
+      "catalogue_before_sha256": "cab454aa2192679d76b005931921dc777e964ccd0e9d3a95a76383bd04371259",
+      "catalogue_after_sha256": "c40b80caaa92f8c9933f7e6bc09a9c370aa0d68f7af7f6dce03b9890abd8e7c7"
+    },
+    "drex_max_v2": {
+      "model_id": "drex_max_v2",
+      "requested_model": "drex-max-v2",
+      "declared_checkpoint": "drex-max-v2",
+      "provider": "Nace",
+      "provider_tag": "",
+      "route": "https://console.nace.ai/v1/systemone",
+      "precision": "unknown",
+      "context_tokens": null,
+      "rates_usd_per_token": {
+        "prompt": "0.00000004",
+        "completion": "0"
+      },
+      "tariff_source": "https://console.nace.ai/docs/drex/reference/models",
+      "state_protocol": "Original native text state",
+      "collection_state": "complete",
+      "identity_limit": "Catalogue and response fields identify the measured route and declared snapshot. Exact weights remain independently unverified.",
+      "collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
+      "readiness_hashes": {
+        "probe_long.json": "f216a960fb946062eec8a975041c5c27e55698318f1e7b7ed22267a44e1fab8a",
+        "probe_short.json": "433fd9b754df68cfa62df8e9fff12a4f70043700da476c4d1cc32047e6b0308d"
+      },
+      "plan_sha256": "4f987656d898e42bb33a0eba6e9a6bd41c8f4dbcb7ace5e152343f324927d653",
+      "manifest_sha256": "b40b0a1d3f127790c5618c62bc73002e873b38fda8b1e7c1af6e8000e4335c31",
+      "terminal_sha256": "56b398615c673d45bc4c7a289e9aa8ff44647f4186ce8d2d2675aef581bcd7ae",
+      "audit_receipt_sha256": "51acd424d6e82cadaee8ff44043bd978b75155efcddd0ab00f4e61e826918883",
+      "audit_bindings_sha256": "1cf8095abfec1b93c6b3900441ec6299ced19af77c1268155c053a84121d06dc",
+      "catalogue_before_sha256": "70cd6ae1fcbf44a38d7762640013a31f956ddd742e37445c25bd9e6fc158e9b8",
+      "catalogue_after_sha256": "30fdf4766ce7dae452c2c40c891a95ad7a7f149ded5e7854e000132408b4cd71",
+      "aggregate_debit": {
+        "debit_usd": "0.03155612",
+        "readiness_tariff_estimate_usd": "0.00010680",
+        "scored_tariff_estimate_usd": "0.03144932",
+        "postflight_utc": "2026-12-17T23:17:55.379989+00:00",
+        "receipt_sha256": "578bd2a944f50f2b763194d95dea8da3f45e05864b14751774686c1f55ca1101"
+      }
+    },
+    "fastino_glide_ro27_bf16": {
+      "model_id": "fastino_glide_ro27_bf16",
+      "requested_model": "fastino/GLiDE",
+      "declared_checkpoint": "glide_ro27",
+      "provider": "Fastino",
+      "provider_tag": "",
+      "route": "https://api.fastino.ai/v1/systemone",
+      "precision": "bf16",
+      "context_tokens": null,
+      "rates_usd_per_token": {
+        "prompt": "0.00000004",
+        "completion": "0"
+      },
+      "tariff_source": "https://docs.fastino.ai/concepts/models",
+      "state_protocol": "Original native text state",
+      "collection_state": "complete",
+      "identity_limit": "Catalogue-declared 27B looped/read-once BF16 B200 with observed glide_ro27. Explicit mapping to the marketed GLiDE v1.3 name remains unverified.",
+      "collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
+      "readiness_hashes": {
+        "probe_1.json": "01770507966e04aa4122f45a44ea8a314cbf6f6d0f3c7a6d1b0d7e5466ee832f",
+        "probe_2.json": "17761b2c9db72b24e825f6fbe762d1ccfdeabb131c438bf7e2941f5efc71a723"
+      },
+      "plan_sha256": "4bd60f1a4f1d4c137e7f36fed61541f524e8007c1c73092d159196f004419e28",
+      "manifest_sha256": "6d8dec61f7cd123856782248c39c965891656badf7d130bbc96a54e3167a1d08",
+      "terminal_sha256": "e4df2cf69d91c51df598ad0122ac0c05562f8b91fef2ffd1f8e0d9e974a3befb",
+      "audit_receipt_sha256": "b6440bd1882569362df6607d21f3284e1ca54ed85033c1f5d2817da3920408b3",
+      "audit_bindings_sha256": "8ccb8761c559c322e62ff6515baa69a51f32a9ee603bd300390fb9b3dbd21b80",
+      "catalogue_before_sha256": "5dc37efc71e1417c35c957c54bdc782fd75d21d6712eaf2f2e78c52b91bfa038",
+      "catalogue_after_sha256": "ba653e492fa0cfa040b0e5a24326dc3c1f440e8411193a7286600a322e179687"
+    },
+    "gemini_decision2": {
+      "model_id": "gemini_decision2",
+      "requested_model": "google/gemini-decision-2",
+      "declared_checkpoint": "google/gemini-decision-2-20261215",
+      "provider": "Google AI Studio",
+      "provider_tag": "google-ai-studio",
+      "route": "https://openrouter.ai/api/v1/decisions",
+      "precision": "unknown",
+      "context_tokens": 262144,
+      "rates_usd_per_token": {
+        "prompt": "0.0000001",
+        "completion": "0"
+      },
+      "tariff_source": "OpenRouter endpoint catalogue",
+      "state_protocol": "Original native text state",
+      "collection_state": "complete",
+      "identity_limit": "Catalogue and response fields identify the measured route and declared snapshot. Exact weights remain independently unverified.",
+      "collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
+      "readiness_hashes": {
+        "probe_long.json": "4a2aea3467417fdf9e01a51e232d81d0eadc90c26b276c7ba4a2926a8d8c096c",
+        "probe_short.json": "483c638f67f8712a2fe797d496f102361aa99afb2f3663f486e3bb31ceea2829"
+      },
+      "plan_sha256": "5178feb1252be43a034f3da3edd0bf166769a6643073a37b99fd480a5d77c3c4",
+      "manifest_sha256": "76fbb9a94690673ddea74a186c8702530648e6b3ad8e75205fa0d48700302bdf",
+      "terminal_sha256": "95a1b128e0e02c8e4824165395f54d3109d80b322740cf3fa42ba06f901724da",
+      "audit_receipt_sha256": "5fe81f6c9ac839024764cfcb96036cbd05110298712423205a3011c5e99cf001",
+      "audit_bindings_sha256": "a015c1e86c6d9263fc1143fbf2f68ac262dc0971b52efe6d39662868edce6591",
+      "catalogue_before_sha256": "e4710531ce50e6309efd5f5141823b02af43332161f088312c7846b636b8789c",
+      "catalogue_after_sha256": "49cb2f864f55ff18ebed0059d860110eeafcda697386c9761649b1c45b93f41a"
+    },
+    "perplexity_guardian1": {
+      "model_id": "perplexity_guardian1",
+      "requested_model": "perplexity/guardian-1-decider",
+      "declared_checkpoint": "perplexity/guardian-1-decider-20261216",
+      "provider": "Perplexity",
+      "provider_tag": "perplexity",
+      "route": "https://openrouter.ai/api/v1/decisions",
+      "precision": "unknown",
+      "context_tokens": 262144,
+      "rates_usd_per_token": {
+        "prompt": "0.00000002",
+        "completion": "0"
+      },
+      "tariff_source": "OpenRouter endpoint catalogue",
+      "state_protocol": "Original native text state",
+      "collection_state": "complete",
+      "identity_limit": "Catalogue and response fields identify the measured route and declared snapshot. Exact weights remain independently unverified.",
+      "collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
+      "readiness_hashes": {
+        "probe_long.json": "c8dbb38d91a1a0318ff4d758a060afa485ea6337fcdbd4bed4068bc9c3080c60",
+        "probe_short.json": "73891e4a6b558f0a5c86268d42f9ed8eb976413fa96858de849bb83a706d18fa"
+      },
+      "plan_sha256": "09c694a7ce398687bebf5e3a4c81dbafd2ee79908a1bd27013ca194cb7d0e236",
+      "manifest_sha256": "5d469a7b569afc1bf8211872d91f85bd8bd187029031fdd9035d6d2b6778cfc6",
+      "terminal_sha256": "4052393bdb879d92553badcc5e0d69838b409fe1d8bb9473c0417df06f817da8",
+      "audit_receipt_sha256": "b72babe3dccedb0fde3b84c430df6b300dcc0c61dd9289e1a409e4a01cacba28",
+      "audit_bindings_sha256": "1f447f7d6c176798e0c285e45a18830accf2d190f34347ba7e95a0d3176cd388",
+      "catalogue_before_sha256": "6a6ba5982e14e18d5c2f0d329a936f1a6b5e44ebe3c00e1f706664554315a8af",
+      "catalogue_after_sha256": "6092c70b46fcc8228ae355a0f483f1697487b103b0a7a20dff4d643af35f7b07"
+    },
+    "jev116": {
+      "model_id": "jev116",
+      "requested_model": "typesafe/jev-1.16",
+      "declared_checkpoint": "typesafe/jev-1.16-20261216",
+      "provider": "TypeSafe",
+      "provider_tag": "typesafe",
+      "route": "https://openrouter.ai/api/v1/decisions",
+      "precision": "unknown",
+      "context_tokens": 262144,
+      "rates_usd_per_token": {
+        "prompt": "0.000000021",
+        "completion": "0"
+      },
+      "tariff_source": "OpenRouter endpoint catalogue",
+      "state_protocol": "Original native text state",
+      "collection_state": "complete",
+      "identity_limit": "Catalogue and response fields identify the measured route and declared snapshot. Exact weights remain independently unverified.",
+      "collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
+      "readiness_hashes": {
+        "probe_long.json": "27d56ee5a49199ef91e312af0102d72398cfcd5e3fcd3ab490d5d7e901df69bf",
+        "probe_short.json": "78db1c3aef9cdee9cdba52bc7b8dd1e54db374025cc46e915aa6248635ab5621"
+      },
+      "plan_sha256": "fc7a7609bcba44120044ced58c61a1c49e8ea23a79b7d527266ab8ddec583d10",
+      "manifest_sha256": "17490a8c08e1df2835ff6b9c0bf405fb03ba10ff2cb85bdc632034c5f86e5efc",
+      "terminal_sha256": "872201310e030b0ebc6e8f0bb385f7ce1680f27d065ce6d83e3b0f5c033a5216",
+      "audit_receipt_sha256": "285387d608d1f820e58d637dbc6870c23876c6a5b670b4d66bed580a2d1b62fc",
+      "audit_bindings_sha256": "dc5ceaf0e637e441ab7a23eb9ad806d76513e2ce67760300eb25735c6543060e",
+      "catalogue_before_sha256": "a1422d660edd4f50acb5f4a9b50391912bce2cab2e6302e80eb8966d3312d7cc",
+      "catalogue_after_sha256": "d9efaf661d3428a79db52c5898f95f339e8c9b546f6b1a10d6a5122aff896b65"
+    },
+    "liquid13": {
+      "model_id": "liquid13",
+      "requested_model": "liquid/d1.3",
+      "declared_checkpoint": "liquid/d1.3-20261210",
+      "provider": "Liquid",
+      "provider_tag": "liquid",
+      "route": "https://openrouter.ai/api/v1/decisions",
+      "precision": "unknown",
+      "context_tokens": 65536,
+      "rates_usd_per_token": {
+        "prompt": "0.00000002",
+        "completion": "0"
+      },
+      "tariff_source": "OpenRouter endpoint catalogue",
+      "state_protocol": "Original native text state",
+      "collection_state": "complete",
+      "identity_limit": "Catalogue and response fields identify the measured route and declared snapshot. Exact weights remain independently unverified.",
+      "collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
+      "readiness_hashes": {
+        "probe_long.json": "eaf5d4a456b18f3999cf238b460f69f4ee6c868c218ebe0ff188a7a4d717b400",
+        "probe_short.json": "21a5879759e6056f96d5a9fd361ef32f40ce08f5da8d9fb8d51796c4667fa9cf"
+      },
+      "plan_sha256": "beda43c50d149829b741e68064a522dd13280fc9692b8f757173618cb4c0c601",
+      "manifest_sha256": "d4adbd0cce3b8ec0cd308f4f9a9a6530e720e7249b0e9ca16956a28a459399e9",
+      "terminal_sha256": "1593302a38cefe0a47973eda3e3ab1a79692c7ce84ee1eb38dc7444f4bec3645",
+      "audit_receipt_sha256": "6a9913cfcb5a10fd1350385d53c1930de1acf6dd35c8d2bfb772375d6f13b1a6",
+      "audit_bindings_sha256": "824718164e301b65a52728f6699a2fa798a008e0d0e026cd2e9ccc25780246c1",
+      "catalogue_before_sha256": "dd125d0c2e1a780181521284c03cf201d28b1040903f932f966e5342aabf0bb2",
+      "catalogue_after_sha256": "c61e3594fc3a214306282c99a02eecadb6ac6ff9b5d53abaa570669a29019c26"
+    },
+    "nemotron35_decision_8b_bf16": {
+      "model_id": "nemotron35_decision_8b_bf16",
+      "requested_model": "nvidia/nemotron-3.5-decision-8b",
+      "declared_checkpoint": "nvidia/nemotron-3.5-decision-8b-20261208",
+      "provider": "DeepInfra",
+      "provider_tag": "deepinfra/bf16",
+      "route": "https://openrouter.ai/api/v1/decisions",
+      "precision": "bf16",
+      "context_tokens": 131072,
+      "rates_usd_per_token": {
+        "prompt": "0.000000042",
+        "completion": "0"
+      },
+      "tariff_source": "OpenRouter endpoint catalogue",
+      "state_protocol": "Original native text state",
+      "collection_state": "complete",
+      "identity_limit": "Catalogue and response fields identify the measured route and declared snapshot. Exact weights remain independently unverified.",
+      "collection_limit": "One first native attempt per frozen question. Readiness, catalogue checks and dispatch pacing are outside the scored timers.",
+      "readiness_hashes": {
+        "probe_long.json": "a5c9eb222c9cd19281b3b511382b56476f373624f5ba5b71217889b55c75e9e2",
+        "probe_short.json": "02b7110cae58b08ab42ec56dcea5ddc58525621789c99412138b1ecdde1ed3d1"
+      },
+      "plan_sha256": "0eaa0e9aaa573e49e4e3c09a532500b1793ebf8e9eee5ad905f794af9951f58a",
+      "manifest_sha256": "5d44a7d6f6f8d107191a8b2ccee8ac6e2abfcf7c2120d359fd8ed5711d123670",
+      "terminal_sha256": "050dd1cf2e9343c6624f346ed1f62fcefc0dcfb2ba7bee70ab54fa50f2b0e412",
+      "audit_receipt_sha256": "d3ae5dfa5c0005e22c02dbd09149c229e48023c40c9f44b346b8001936c6578c",
+      "audit_bindings_sha256": "bacc65b1787ade1bcac15e9afdacc1c5dd4d23c84f6ede9f51fbe3514b25ac29",
+      "catalogue_before_sha256": "2a5f8468f83aff325b7749b1ea7ed1bb4285461850d80ef616bddbd8777e247c",
+      "catalogue_after_sha256": "fb9db461d3d8a3c539623e669f75f8eb449a127dab75efb07ba61fd58900b5bf"
+    }
+  },
+  "blocked_readiness": {
+    "telnyx_flash": {
+      "scored_rows": 0,
+      "http_status": 403,
+      "readiness_sha256": "ed4b8019d554f047972cc8ddffe5db07a972f6ecfa14b49028a1f129886483ec",
+      "terminal_sha256": "6e314ea8ffb8c6af098661c4cb9d635258d8fdceb70faaa6b196dda01991102a"
+    },
+    "telnyx_pro": {
+      "scored_rows": 0,
+      "http_status": 403,
+      "readiness_sha256": "248dab2c5c0bf494463647a204dc74e3c66aea808ed36737be7c387bd7649675",
+      "terminal_sha256": "6e314ea8ffb8c6af098661c4cb9d635258d8fdceb70faaa6b196dda01991102a"
+    }
+  }
+}

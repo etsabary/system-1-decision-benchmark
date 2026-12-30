@@ -1,29 +1,31 @@
 # System 1 Decision Benchmark · provisional v5
 
-This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 56 preceding configurations retain their recorded answers. The December 17 native runs use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
+This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. The 66 previous configurations retain their recorded answers. The December 17 native runs use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
 
-**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 66 complete configurations. The active graph includes 42 after applying the threshold and version choices. The archive has 18 superseded configurations.
+**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 68 complete configurations. The active graph includes 44 after applying the threshold and version choices. The archive has 18 superseded configurations.
 
 [REAX 1.5 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#reax15) · [Raven-1 partial benchmark](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#raven-partial) · [December 17 hosted decision models](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec17-native) · [HY4 Flash and Qwen 4 Max](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#openrouter-references) · [T-Decision-1 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#t-decision-update) · [December 11 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec11-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
 
-[Koa Decisions results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#koa-decisions)
+[MOBIUS results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#mobius) · [Koa Decisions results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#koa-decisions)
 
 ## Main comparison
 
 **Model-name colors.** Teal for hosted decisions, purple for single-computer local, rose for two-computer Ethernet local, and gold for reasoning-off LLM references.
 
-![Accuracy on the 1,456 retained questions](results/releases/system1_v5_koa_2026-12-26/comparison_accuracy.png)
+![Accuracy on the 1,456 retained questions](results/releases/system1_v5_mobius_2026-12-30/comparison_accuracy.png)
 
 | Configuration | Correct / 1,456 | Accuracy | Median | p95 | Selected-record known cost | Cost / 1,000 | Usable | Cost evidence |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | GPT-6.1 Terra · no reasoning | 1188/1,456 | 81.59% | 🟥 1,160 ms | 🟥 1,729 ms | 🟥 $0.75733 + ? | 🟥 $0.52014 + ? | 1454/1,456 | 1454 reported; 0 estimates; 0 free-access; 2 no-price/usage |
 | REAX 1.5 · EU text | 1111/1,456 | 76.30% | 🟧 795 ms | 🟥 1,097 ms | 🟨 $0.02291 FX est. | 🟨 $0.01574 FX est. | 1456/1,456 | EUR 0.021433644 API-reported across 1,456 records. USD values are ECB FX estimates. |
+| MOBIUS-1 30B | 1102/1,456 | 75.69% | 🟥 1,302 ms | 🟥 3,683 ms | ⬜ Free access | ⬜ Free access | 1456/1,456 | Free research access. The API supplied no monetary charges. Commercial pricing is unknown. |
 | Salesforce Koa Decisions (Preview) | 1072/1,456 | 73.63% | 🟧 538 ms | 🟧 830 ms | ⬜ Free access + ? | ⬜ Free access + ? | 1449/1,456 | Free preview access for 1,449 usable requests. Seven charges unknown. API monetary telemetry and a production tariff were unavailable. |
 | Fastino GLiDE 27B read-once BF16 | 1070/1,456 | 73.49% | 🟩 210 ms | 🟨 358 ms | 🟨 $0.02993 | 🟨 $0.02056 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | GPT-6 Sol · no reasoning | 1059/1,456 | 72.73% | 🟧 986 ms | 🟥 1,520 ms | 🟥 $1.51532 | 🟥 $1.04074 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Gemini Decision 2 | 1055/1,456 | 72.46% | 🟩 195 ms | 🟨 301 ms | 🟥 $0.07751 | 🟥 $0.05323 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Liquid d1.3-ultra | 1030/1,456 | 70.74% | 🟩 227 ms | 🟥 1,210 ms | 🟨 $0.02881 + ? | 🟨 $0.01979 + ? | 1450/1,456 | 1450 reported; 0 estimates; 0 free-access; 6 no-price/usage |
 | D3 Ultra | 1024/1,456 | 70.33% | 🟩 172 ms | 🟨 338 ms | ⬜ Free access + ? | ⬜ Free access + ? | 1456/1,456 | 0 reported; 0 estimates; 1236 free-access; 220 no-price/usage |
+| MOBIUS-1 Flash 9B | 1012/1,456 | 69.51% | 🟥 1,193 ms | 🟥 1,424 ms | ⬜ Free access | ⬜ Free access | 1456/1,456 | Free research access. The API supplied no monetary charges. Commercial pricing is unknown. |
 | Drex Max v2 | 996/1,456 | 68.41% | 🟨 277 ms | 🟨 395 ms | 🟨 $0.03145 | 🟨 $0.02160 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | Perplexity Decider v1.3 · native | 984/1,456 | 67.58% | 🟩 216 ms | 🟨 335 ms | 🟨 $0.01535 | 🟨 $0.01054 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | Jev 1.16 | 983/1,456 | 67.51% | 🟩 150 ms | 🟨 268 ms | 🟨 $0.02368 | 🟨 $0.01626 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
@@ -59,9 +61,21 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | Super Decider | 669/1,456 | 45.95% | 🟩 215 ms | 🟨 263 ms | 🟨 $0.02412 | 🟨 $0.01657 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Perplexity Decider Flash v1.3 · native | 667/1,456 | 45.81% | 🟩 125 ms | 🟩 147 ms | 🟩 $0.00767 | 🟩 $0.00527 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 
+## MOBIUS-1 and MOBIUS-1 Flash
+
+REAX 1.5 leads the specialized decision models with 1,111/1,456 (76.30%). MOBIUS-1 30B ranks second with 1,102 (75.69%), ahead of Salesforce Koa (1,072) and Fastino GLiDE 27B (1,070). GPT-6.1 Terra remains first overall at 81.59%. MOBIUS-1 answered 101 questions correctly that REAX missed, and REAX answered 110 correctly that MOBIUS-1 missed.
+
+Quantitative reasoning accounts for much of the difference. REAX scored 147/200 and MOBIUS-1 scored 128/200. Across the other 42 categories, MOBIUS-1 scored 974/1,256 and REAX scored 964/1,256. MOBIUS-1 led in scheduling (49/54 vs. 45/54) and spatial tracking (31/35 vs. 28/35). The quantitative questions were selected around earlier models’ errors. The breakdown describes this particular bank.
+
+MOBIUS-1 Flash 9B scored 1,012/1,456 (69.51%). It matched the 30B model on scheduling (49/54) and edged it on quantitative reasoning (130/200). Flash struggled with contextual content policy (13/27) and truth-teller consistency (44/69). Its median and p95 were 1,193 and 1,424 ms, compared with 1,302 and 3,683 ms for the 30B model. REAX recorded 795 and 1,097 ms.
+
+Both models ran through System Duo’s native text API on December 29, 2026 (Toronto). Each returned 1,456 usable first attempts, with zero reported output tokens and no generated text observed. Timings include network overhead and exclude client pacing. Free research access. The API supplied no monetary charges. Commercial pricing is unknown.
+
+[Audit](results/releases/system1_v5_mobius_2026-12-30/mobius_audit.json) · [Usage evidence](results/releases/system1_v5_mobius_2026-12-30/mobius_usage.csv.gz) · [Research access](https://app.vllm-sr.ai/terms)
+
 ## Salesforce Koa Decisions
 
-Salesforce Koa Decisions (Preview) scored 1,072/1,456 (73.63%), placing second among specialized decision models and third overall, behind REAX 1.5 and GPT-6.1 Terra. Median response time was 537.56 ms and p95 was 829.90 ms. Koa edged Fastino GLiDE 27B by two correct answers (143 Koa-only and 141 Fastino-only), with a 2.56× higher median response time.
+Salesforce Koa Decisions (Preview) scored 1,072/1,456 (73.63%), placing third among specialized decision models and fourth overall in the December 30 comparison. Median response time was 537.56 ms and p95 was 829.90 ms. Koa edged Fastino GLiDE 27B by two correct answers (143 Koa-only and 141 Fastino-only), with a 2.56× higher median response time.
 
 Koa led Fastino on quantitative reasoning (137/200 vs. 94/200) and sequential procedures (24/47 vs. 17/47). Fastino led on truth-teller consistency (64/69 vs. 56/69), robust decisions without a prior (19/39 vs. 11/39), and probabilistic risk (23/30 vs. 18/30). The quantitative sample was selected around errors by earlier models, which limits generalization.
 
@@ -69,7 +83,7 @@ The native preview was tested over two Toronto dates. December 23 yielded 997 us
 
 Free preview access for 1,449 usable requests. Seven charges unknown. API monetary telemetry and a production tariff were unavailable.
 
-[Audit](results/releases/system1_v5_koa_2026-12-26/koa_audit.json) · [Usage evidence](results/releases/system1_v5_koa_2026-12-26/koa_usage_evidence.csv.gz) · [Preview access](https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview)
+[Audit](results/releases/system1_v5_mobius_2026-12-30/koa_audit.json) · [Usage evidence](results/releases/system1_v5_mobius_2026-12-30/koa_usage_evidence.csv.gz) · [Preview access](https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview)
 
 ## REAX 1.5
 
@@ -77,7 +91,7 @@ REAX 1.5 led the specialized decision models with 1,111/1,456 correct (76.30%). 
 
 The largest gain over Fastino was in quantitative reasoning (147/200 vs. 94/200), followed by sequential procedures (27/47 vs. 17/47). Fastino led truth-teller consistency (64/69 vs. 57/69) and had a lower median response time (209.73 ms). The quantitative sample was selected around errors by earlier models, which limits generalization.
 
-[Audit](results/releases/system1_v5_koa_2026-12-26/reax15_audit.json) · [Native EUR charges](results/releases/system1_v5_koa_2026-12-26/native_currency_cost_evidence.csv.gz)
+[Audit](results/releases/system1_v5_mobius_2026-12-30/reax15_audit.json) · [Native EUR charges](results/releases/system1_v5_mobius_2026-12-30/native_currency_cost_evidence.csv.gz)
 
 ## December 17 hosted decision models
 
@@ -410,65 +424,65 @@ Morph Reflex’s selected 1,456 primaries have API-reported USD charges of $0.03
 
 ### Response time
 
-![Response time for provisional v5](results/releases/system1_v5_koa_2026-12-26/comparison_latency.png)
+![Response time for provisional v5](results/releases/system1_v5_mobius_2026-12-30/comparison_latency.png)
 
 ### Cost per 1,000 questions
 
-![Cost per 1,000 questions for provisional v5](results/releases/system1_v5_koa_2026-12-26/comparison_cost.png)
+![Cost per 1,000 questions for provisional v5](results/releases/system1_v5_mobius_2026-12-30/comparison_cost.png)
 
 ## Category results
 
 The category scale is fixed at 0–100%. Each cell shows correct/retained total and percentage; ★ marks all tied leaders. Category sizes vary after removal.
 
-![Fixed accuracy scale](results/releases/system1_v5_koa_2026-12-26/accuracy_legend.png)
+![Fixed accuracy scale](results/releases/system1_v5_mobius_2026-12-30/accuracy_legend.png)
 
 ### Rules, evidence and logical scope
 
 F01 Lookup and filtering (n=5); F02 Forward conditionals (n=22); F03 Necessary conditions (n=32); F04 Boolean scope (n=18); F05 Quantifiers and sets (n=9); F11 Sufficiency and inconsistency (n=29).
 
-![Rules, evidence and logical scope accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_rules.png)
+![Rules, evidence and logical scope accuracy with retained counts and tied leaders](results/releases/system1_v5_mobius_2026-12-30/categories_rules.png)
 
 ### Ordering, schedules and assignments
 
 F06 Comparisons (n=7); F07 Scheduling (n=54); F08 One-to-one assignments (n=44); F14 Temporal intervals (n=25); F22 Preference ordering (n=9).
 
-![Ordering, schedules and assignments accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_ordering.png)
+![Ordering, schedules and assignments accuracy with retained counts and tied leaders](results/releases/system1_v5_mobius_2026-12-30/categories_ordering.png)
 
 ### State tracking and perspectives
 
 F09 Exact truth counting (n=68); F10 Truth-teller consistency (n=69); F12 Object swaps (n=43); F13 Sequential procedures (n=47); F15 Spatial tracking (n=35); F16 Reference binding (n=35); F17 Beliefs and perspectives (n=19).
 
-![State tracking and perspectives accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_state.png)
+![State tracking and perspectives accuracy with retained counts and tied leaders](results/releases/system1_v5_mobius_2026-12-30/categories_state.png)
 
 ### Causes, plans and authoritative evidence
 
 F18 Causal intervention (n=37); F19 Exceptions and priorities (n=24); F20 Planning (n=16); F21 Directed reachability (n=5); F23 Rule counterexamples (n=14); F24 Authority and stale records (n=8); F25 Fault diagnosis (n=11).
 
-![Causes, plans and authoritative evidence accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_causes.png)
+![Causes, plans and authoritative evidence accuracy with retained counts and tied leaders](results/releases/system1_v5_mobius_2026-12-30/categories_causes.png)
 
 ### Decisions under uncertainty
 
 F26 Probabilistic risk (n=30); F27 Value of information (n=40); F28 Robust decisions without a prior (n=39); F29 Strategic decisions (n=39); F30 Concurrent-history consistency (n=38); F31 Information-flow security (n=36).
 
-![Decisions under uncertainty accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_uncertainty.png)
+![Decisions under uncertainty accuracy with retained counts and tied leaders](results/releases/system1_v5_mobius_2026-12-30/categories_uncertainty.png)
 
 ### Practical decisions: scope, policy and actions
 
 P01 Understanding requests and routing (n=31); P02 Recognizing multiple requested actions (n=34); P03 Tracking current conversational intention (n=33); P04 Selecting a tool or requesting clarification (n=35); P05 Checking authorization and scope (n=35).
 
-![Practical decisions: scope, policy and actions accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_practical_actions.png)
+![Practical decisions: scope, policy and actions accuracy with retained counts and tied leaders](results/releases/system1_v5_mobius_2026-12-30/categories_practical_actions.png)
 
 ### Practical decisions: evidence, security and quality
 
 P06 Making decisions with untrusted content (n=35); P07 Applying a contextual content policy (n=27); P08 Extracting and normalizing facts (n=36); P09 Checking claims against supplied evidence (n=32); P10 Assigning severity or priority from a rubric (n=31).
 
-![Practical decisions: evidence, security and quality accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_practical_evidence.png)
+![Practical decisions: evidence, security and quality accuracy with retained counts and tied leaders](results/releases/system1_v5_mobius_2026-12-30/categories_practical_evidence.png)
 
 ### IQ sequences and admissions-style mathematics
 
 F32 Numerical pattern recognition (n=20); F33 Quantitative reasoning (n=200).
 
-![IQ sequences and admissions-style mathematics accuracy with retained counts and tied leaders](results/releases/system1_v5_koa_2026-12-26/categories_numerical.png)
+![IQ sequences and admissions-style mathematics accuracy with retained counts and tied leaders](results/releases/system1_v5_mobius_2026-12-30/categories_numerical.png)
 
 ## ASUS native v5 partial screens
 
@@ -683,6 +697,6 @@ The [scripts/](scripts/README.md) support offline validation without credentials
 
 ```sh
 python3 scripts/publish_system1_v5_raven_partial_2026_12_17.py verify results/releases/system1_v5_raven_partial_2026-12-17 results/releases/system1_v5_native_2026-12-17
-python3 scripts/validate_system1_v5_koa_2026_12_26.py results/releases/system1_v5_koa_2026-12-26 results/releases/system1_v5_reax15_2026-12-23 --mirror docs/v5 --repo .
+python3 scripts/validate_system1_v5_mobius_2026_12_30.py results/releases/system1_v5_mobius_2026-12-30 results/releases/system1_v5_koa_2026-12-26 --mirror docs/v5 --repo .
 python3 scripts/validate_october21_release.py
 ```

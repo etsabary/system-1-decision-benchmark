@@ -1,6 +1,6 @@
 # Historical initial v5 selection notes only
 
-The original body below describes the initial 32-configuration, 26-model provisional v5 recalculation and its reuse-only inference scope. This dated successor has 66 complete configurations and 42 active graph models. It preserves all earlier sessions and adds audited December 17 hosted native configurations. The 1,456-question bank, original removal cohort and 45% cutoff are unchanged. See [DREX_VERSION_NOTES.md](DREX_VERSION_NOTES.md), [prior hosted-session notes](HOSTED_MODEL_NOTES.md) and [current results](statistics.json) for the applicable versions and scopes. The original selection-note body follows as historical provenance.
+The original body below describes the initial 32-configuration, 26-model provisional v5 recalculation and its reuse-only inference scope. This dated successor has 68 complete configurations and 44 active graph models. It preserves all earlier sessions and adds audited December 17 hosted native configurations. The 1,456-question bank, original removal cohort and 45% cutoff are unchanged. See [DREX_VERSION_NOTES.md](DREX_VERSION_NOTES.md), [prior hosted-session notes](HOSTED_MODEL_NOTES.md) and [current results](statistics.json) for the applicable versions and scopes. The original selection-note body follows as historical provenance.
 
 ---
 
@@ -40,3 +40,5 @@ SOURCE_AND_LICENSES.md and the retained per-question source metadata.
 REAX 1.5 is the active REAX version on the same bank.
 
 Salesforce Koa Decisions (Preview) joins the active comparison on the same bank.
+
+MOBIUS-1 and MOBIUS-1 Flash join the active comparison on the same bank.

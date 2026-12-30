@@ -1,0 +1,206 @@
+{
+  "t_decision_1_2b_q8_0_llamacpp_ctx4096_lan": {
+    "model_id": "t_decision_1_2b_q8_0_llamacpp_ctx4096_lan",
+    "label": "T-Decision-1 2B Q8_0",
+    "requested_model": "t-decision-1-2b-q8-0",
+    "returned_model": "t-decision-1-2b-q8-0",
+    "endpoint": "LAN router /v1/systemone",
+    "precision": "Q8_0",
+    "serving_configuration": {
+      "context_tokens": 4096,
+      "batch_tokens": 4096,
+      "microbatch_tokens": 4096,
+      "cache_prompt": false,
+      "context_shift": false,
+      "devices": [
+        "CUDA0",
+        "RPC0"
+      ],
+      "tensor_split": [
+        0.47,
+        0.53
+      ],
+      "gpu_layer_setting": 99,
+      "parallel_slots": 1,
+      "weight_preset_filename": "T-Decision-1-2B-Q8_0-rpc-compat.gguf"
+    },
+    "n": 50,
+    "correct": 16,
+    "usable": 50,
+    "mean_ms": 7889.446921660856,
+    "median_ms": 7869.953729001281,
+    "p95_ms": 8546.507575146097,
+    "first_primaries_only": true,
+    "readiness_excluded": true,
+    "scored_retries": 0,
+    "elapsed_above_five_seconds": 50,
+    "raw_output_tokens": 0,
+    "generated_text_count": 0,
+    "raw_input_tokens": 27320,
+    "zero_generation_attested": false,
+    "cost_summary": {
+      "model_id": "t_decision_1_2b_q8_0_llamacpp_ctx4096_lan",
+      "n": 50,
+      "reported_count": 0,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 50,
+      "reported_subtotal_usd": null,
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": null,
+      "known_usd_per_1000": null
+    },
+    "collection_dates_toronto": {
+      "2026-12-11": 50
+    },
+    "source_run_manifest_sha256": "2db8de017461ea22bebe0d42b66bd74298c3b6de48519518ed70b2c4615cc7db",
+    "source_admission_sha256": "d97327fd911812bb10c95b06dc69f2763408749c02ba31bcd99c23d55079940d",
+    "source_terminal_sha256": "def68b004830ebe32f1c6195419fd36af6ea2e4dc899cf3df861c0f4ac360005",
+    "publisher_token_lengths": {
+      "matched": 50,
+      "max_all_inputs": 1614,
+      "reported": 50,
+      "revision": "3f0d7bbb2836f22b559af575e4f055f430afb2e2"
+    },
+    "catalogue_checks": 1,
+    "scope": "partial_speed_stop",
+    "stopping_rule": "50-question speed screen stopped when median exceeded 5 seconds. No full-bank rank assigned."
+  },
+  "t_decision_1_4b_q4km_llamacpp_ctx4096_lan": {
+    "model_id": "t_decision_1_4b_q4km_llamacpp_ctx4096_lan",
+    "label": "T-Decision-1 4B Q4_K_M",
+    "requested_model": "t-decision-1-4b-q4-k-m",
+    "returned_model": "t-decision-1-4b-q4-k-m",
+    "endpoint": "LAN router /v1/systemone",
+    "precision": "Q4_K_M",
+    "serving_configuration": {
+      "context_tokens": 4096,
+      "batch_tokens": 4096,
+      "microbatch_tokens": 4096,
+      "cache_prompt": false,
+      "context_shift": false,
+      "devices": [
+        "CUDA0",
+        "RPC0"
+      ],
+      "tensor_split": [
+        0.47,
+        0.53
+      ],
+      "gpu_layer_setting": 99,
+      "parallel_slots": 1,
+      "weight_preset_filename": "T-Decision-1-4B-Q4_K_M-rpc-compat.gguf"
+    },
+    "n": 50,
+    "correct": 27,
+    "usable": 50,
+    "mean_ms": 4636.6981300586485,
+    "median_ms": 7446.716499995091,
+    "p95_ms": 9050.790937649435,
+    "first_primaries_only": true,
+    "readiness_excluded": true,
+    "scored_retries": 0,
+    "elapsed_above_five_seconds": 26,
+    "raw_output_tokens": 0,
+    "generated_text_count": 0,
+    "raw_input_tokens": 27320,
+    "zero_generation_attested": false,
+    "cost_summary": {
+      "model_id": "t_decision_1_4b_q4km_llamacpp_ctx4096_lan",
+      "n": 50,
+      "reported_count": 0,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 50,
+      "reported_subtotal_usd": null,
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": null,
+      "known_usd_per_1000": null
+    },
+    "collection_dates_toronto": {
+      "2026-12-11": 50
+    },
+    "source_run_manifest_sha256": "7c994a2a75c18bcf9a4aecd810b1dfc3cd16cf58b8c52071944dc3a085bbad40",
+    "source_admission_sha256": "4070396343860173712c5f6e59eb1ac3efdc13c885df18f7f13bd451d80c4764",
+    "source_terminal_sha256": "774411abda733cc194052a419dbd0d91274687cc4d38c05f5a4c731b786cb2de",
+    "publisher_token_lengths": {
+      "matched": 50,
+      "max_all_inputs": 1614,
+      "reported": 50,
+      "revision": "400edda1f311ee966cce8598ba74c9bba85fae1c"
+    },
+    "catalogue_checks": 1,
+    "scope": "partial_speed_stop",
+    "stopping_rule": "50-question speed screen stopped when median exceeded 5 seconds. No full-bank rank assigned."
+  },
+  "t_decision_1_9b_q5km_llamacpp_ctx4096_lan": {
+    "model_id": "t_decision_1_9b_q5km_llamacpp_ctx4096_lan",
+    "label": "T-Decision-1 9B Q5_K_M",
+    "requested_model": "t-decision-1-9b-q5-k-m",
+    "returned_model": "t-decision-1-9b-q5-k-m",
+    "endpoint": "LAN router /v1/systemone",
+    "precision": "Q5_K_M",
+    "serving_configuration": {
+      "context_tokens": 4096,
+      "batch_tokens": 4096,
+      "microbatch_tokens": 4096,
+      "cache_prompt": false,
+      "context_shift": false,
+      "devices": [
+        "CUDA0",
+        "RPC0"
+      ],
+      "tensor_split": [
+        0.55,
+        0.45
+      ],
+      "gpu_layer_setting": 99,
+      "parallel_slots": 1,
+      "weight_preset_filename": "T-Decision-1-9B-Q5_K_M-rpc-compat.gguf"
+    },
+    "n": 1456,
+    "correct": 807,
+    "usable": 1456,
+    "mean_ms": 2045.5013288379373,
+    "median_ms": 638.1753965033568,
+    "p95_ms": 9276.242708499922,
+    "first_primaries_only": true,
+    "readiness_excluded": true,
+    "scored_retries": 0,
+    "elapsed_above_five_seconds": 209,
+    "raw_output_tokens": 0,
+    "generated_text_count": 0,
+    "raw_input_tokens": 747341,
+    "zero_generation_attested": false,
+    "cost_summary": {
+      "model_id": "t_decision_1_9b_q5km_llamacpp_ctx4096_lan",
+      "n": 1456,
+      "reported_count": 0,
+      "tariff_estimate_count": 0,
+      "free_access_tariff_count": 0,
+      "unknown_count": 0,
+      "local_unmeasured_count": 1456,
+      "reported_subtotal_usd": null,
+      "estimate_only_subtotal_usd": null,
+      "known_subtotal_usd": null,
+      "known_usd_per_1000": null
+    },
+    "collection_dates_toronto": {
+      "2026-12-11": 1456
+    },
+    "source_run_manifest_sha256": "999ffb9824fde9a912170693e45a656f5e28f610b0cb466edfdf7e238d041153",
+    "source_admission_sha256": "e8446b05bf39644ae42f16bef32db5b2d8eea9f4c879812cffdcc74b90692641",
+    "source_terminal_sha256": "a7742ac2db907c7f24fe212120733746947f21a83517057e2c69795b19032add",
+    "publisher_token_lengths": {
+      "matched": 1456,
+      "max_all_inputs": 1614,
+      "reported": 1456,
+      "revision": "fae554a1c08d675c1a4cfda91f3106bef101b604"
+    },
+    "catalogue_checks": 15,
+    "scope": "full_bank",
+    "stopping_rule": null
+  }
+}
