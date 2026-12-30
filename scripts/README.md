@@ -430,5 +430,13 @@ python3 scripts/validate_system1_v5_reax15_2026_12_23.py results/releases/system
 Validate the frozen parent, Koa evidence and Pages mirror.
 
 ```sh
-python3 scripts/validate_system1_v5_koa_2026_12_26.py results/releases/system1_v5_koa_2026-12-26 results/releases/system1_v5_reax15_2026-12-23 --mirror docs/v5 --repo .
+python3 scripts/validate_system1_v5_koa_2026_12_26.py results/releases/system1_v5_koa_2026-12-26 results/releases/system1_v5_reax15_2026-12-23 --repo .
+```
+
+## December 30 MOBIUS text benchmarks
+
+Validate the frozen parent, MOBIUS evidence and Pages mirror.
+
+```sh
+python3 scripts/validate_system1_v5_mobius_2026_12_30.py results/releases/system1_v5_mobius_2026-12-30 results/releases/system1_v5_koa_2026-12-26 --mirror docs/v5 --repo .
 ```

@@ -1,12 +1,12 @@
 # System 1 Decision Benchmark · provisional v5
 
-This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. All 56 preceding configurations retain their recorded answers. The December 17 native runs use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
+This provisional successor contains **1,456 questions across 43 categories**. It removes the exact 701 questions answered correctly by all 26 configurations in the original v4 main graph, while retaining every remaining question and recorded primary response. The 66 previous configurations retain their recorded answers. The December 17 native runs use the frozen v5 bank. The complete v4 bank and reports remain unchanged.
 
-**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 66 complete configurations. The active graph includes 42 after applying the threshold and version choices. The archive has 18 superseded configurations.
+**Inclusion threshold: 45% (at least 656/1,456 correct).** The user set this cutoff after reviewing Super Decider’s 669/1,456 (45.95%), the lowest score among the preceding graph models. Inclusion uses the exact rule **correct ×100 ≥45 ×1,456**, requiring at least **656 correct**, including ties. The downloads include 68 complete configurations. The active graph includes 44 after applying the threshold and version choices. The archive has 18 superseded configurations.
 
 [December 17 hosted decision models](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec17-native) · [HY4 Flash and Qwen 4 Max](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#openrouter-references) · [T-Decision-1 results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#t-decision-update) · [December 11 hosted results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#dec11-update) · [Interactive provisional v5 report](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html) · [Category rankings](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#rankings) · [Cost evidence](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#cost) · [Archived full v4](https://etsabary.github.io/system-1-decision-benchmark/v4/report.html)
 
-[Koa Decisions results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#koa-decisions)
+[MOBIUS results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#mobius) · [Koa Decisions results](https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#koa-decisions)
 
 ## Main comparison
 
@@ -18,12 +18,14 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | GPT-6.1 Terra · no reasoning | 1188/1,456 | 81.59% | 🟥 1,160 ms | 🟥 1,729 ms | 🟥 $0.75733 + ? | 🟥 $0.52014 + ? | 1454/1,456 | 1454 reported; 0 estimates; 0 free-access; 2 no-price/usage |
 | REAX 1.5 · EU text | 1111/1,456 | 76.30% | 🟧 795 ms | 🟥 1,097 ms | 🟨 $0.02291 FX est. | 🟨 $0.01574 FX est. | 1456/1,456 | EUR 0.021433644 API-reported across 1,456 records. USD values are ECB FX estimates. |
+| MOBIUS-1 30B | 1102/1,456 | 75.69% | 🟥 1,302 ms | 🟥 3,683 ms | ⬜ Free access | ⬜ Free access | 1456/1,456 | Free research access. The API supplied no monetary charges. Commercial pricing is unknown. |
 | Salesforce Koa Decisions (Preview) | 1072/1,456 | 73.63% | 🟧 538 ms | 🟧 830 ms | ⬜ Free access + ? | ⬜ Free access + ? | 1449/1,456 | Free preview access for 1,449 usable requests. Seven charges unknown. API monetary telemetry and a production tariff were unavailable. |
 | Fastino GLiDE 27B read-once BF16 | 1070/1,456 | 73.49% | 🟩 210 ms | 🟨 358 ms | 🟨 $0.02993 | 🟨 $0.02056 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | GPT-6 Sol · no reasoning | 1059/1,456 | 72.73% | 🟧 986 ms | 🟥 1,520 ms | 🟥 $1.51532 | 🟥 $1.04074 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Gemini Decision 2 | 1055/1,456 | 72.46% | 🟩 195 ms | 🟨 301 ms | 🟥 $0.07751 | 🟥 $0.05323 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
 | Liquid d1.3-ultra | 1030/1,456 | 70.74% | 🟩 227 ms | 🟥 1,210 ms | 🟨 $0.02881 + ? | 🟨 $0.01979 + ? | 1450/1,456 | 1450 reported; 0 estimates; 0 free-access; 6 no-price/usage |
 | D3 Ultra | 1024/1,456 | 70.33% | 🟩 172 ms | 🟨 338 ms | ⬜ Free access + ? | ⬜ Free access + ? | 1456/1,456 | 0 reported; 0 estimates; 1236 free-access; 220 no-price/usage |
+| MOBIUS-1 Flash 9B | 1012/1,456 | 69.51% | 🟥 1,193 ms | 🟥 1,424 ms | ⬜ Free access | ⬜ Free access | 1456/1,456 | Free research access. The API supplied no monetary charges. Commercial pricing is unknown. |
 | Drex Max v2 | 996/1,456 | 68.41% | 🟨 277 ms | 🟨 395 ms | 🟨 $0.03145 | 🟨 $0.02160 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | Perplexity Decider v1.3 · native | 984/1,456 | 67.58% | 🟩 216 ms | 🟨 335 ms | 🟨 $0.01535 | 🟨 $0.01054 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 | Jev 1.16 | 983/1,456 | 67.51% | 🟩 150 ms | 🟨 268 ms | 🟨 $0.02368 | 🟨 $0.01626 | 1456/1,456 | 1456 reported; 0 estimates; 0 free-access; 0 no-price/usage |
@@ -59,9 +61,21 @@ This provisional successor contains **1,456 questions across 43 categories**. It
 | Super Decider | 669/1,456 | 45.95% | 🟩 215 ms | 🟨 263 ms | 🟨 $0.02412 | 🟨 $0.01657 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage |
 | Perplexity Decider Flash v1.3 · native | 667/1,456 | 45.81% | 🟩 125 ms | 🟩 147 ms | 🟩 $0.00767 | 🟩 $0.00527 | 1456/1,456 | 0 reported; 1456 estimates; 0 free-access; 0 no-price/usage; actual API charges unreported |
 
+## MOBIUS-1 and MOBIUS-1 Flash
+
+REAX 1.5 leads the specialized decision models with 1,111/1,456 (76.30%). MOBIUS-1 30B ranks second with 1,102 (75.69%), ahead of Salesforce Koa (1,072) and Fastino GLiDE 27B (1,070). GPT-6.1 Terra remains first overall at 81.59%. MOBIUS-1 answered 101 questions correctly that REAX missed, and REAX answered 110 correctly that MOBIUS-1 missed.
+
+Quantitative reasoning accounts for much of the difference. REAX scored 147/200 and MOBIUS-1 scored 128/200. Across the other 42 categories, MOBIUS-1 scored 974/1,256 and REAX scored 964/1,256. MOBIUS-1 led in scheduling (49/54 vs. 45/54) and spatial tracking (31/35 vs. 28/35). The quantitative questions were selected around earlier models’ errors. The breakdown describes this particular bank.
+
+MOBIUS-1 Flash 9B scored 1,012/1,456 (69.51%). It matched the 30B model on scheduling (49/54) and edged it on quantitative reasoning (130/200). Flash struggled with contextual content policy (13/27) and truth-teller consistency (44/69). Its median and p95 were 1,193 and 1,424 ms, compared with 1,302 and 3,683 ms for the 30B model. REAX recorded 795 and 1,097 ms.
+
+Both models ran through System Duo’s native text API on December 29, 2026 (Toronto). Each returned 1,456 usable first attempts, with zero reported output tokens and no generated text observed. Timings include network overhead and exclude client pacing. Free research access. The API supplied no monetary charges. Commercial pricing is unknown.
+
+[Audit](mobius_audit.json) · [Usage evidence](mobius_usage.csv.gz) · [Research access](https://app.vllm-sr.ai/terms)
+
 ## Salesforce Koa Decisions
 
-Salesforce Koa Decisions (Preview) scored 1,072/1,456 (73.63%), placing second among specialized decision models and third overall, behind REAX 1.5 and GPT-6.1 Terra. Median response time was 537.56 ms and p95 was 829.90 ms. Koa edged Fastino GLiDE 27B by two correct answers (143 Koa-only and 141 Fastino-only), with a 2.56× higher median response time.
+Salesforce Koa Decisions (Preview) scored 1,072/1,456 (73.63%), placing third among specialized decision models and fourth overall in the December 30 comparison. Median response time was 537.56 ms and p95 was 829.90 ms. Koa edged Fastino GLiDE 27B by two correct answers (143 Koa-only and 141 Fastino-only), with a 2.56× higher median response time.
 
 Koa led Fastino on quantitative reasoning (137/200 vs. 94/200) and sequential procedures (24/47 vs. 17/47). Fastino led on truth-teller consistency (64/69 vs. 56/69), robust decisions without a prior (19/39 vs. 11/39), and probabilistic risk (23/30 vs. 18/30). The quantitative sample was selected around errors by earlier models, which limits generalization.
 

@@ -2,10 +2,11 @@
 
 ## Current: provisional System 1 Decision Benchmark v5
 
-[1,456 questions across 43 categories](releases/system1_v5_koa_2026-12-26/report.html), with **42 qualifying configurations at exactly 45%** and **66 complete configurations**. T-Decision-1 9B Q5_K_M scored **807/1,456 (55.43%)**, the highest recorded local result on this bank.
+[1,456 questions across 43 categories](releases/system1_v5_mobius_2026-12-30/report.html), with **44 qualifying configurations at exactly 45%** and **68 complete configurations**. T-Decision-1 9B Q5_K_M scored **807/1,456 (55.43%)**, the highest recorded local result on this bank.
 
-This release adds Koa’s 1,456 first attempts and retains the previous 65 model results and 94,640 rows in each main ledger. Two separate 50-question speed screens cover the 2B and 4B variants.
+Both MOBIUS runs add 2,912 first attempts to the previous 96,096 rows in each main ledger. Two separate 50-question speed screens cover the 2B and 4B variants.
 
+- [MOBIUS results](releases/system1_v5_mobius_2026-12-30/report.html#mobius) · [audit](releases/system1_v5_mobius_2026-12-30/mobius_audit.json).
 - [Koa Decisions results](releases/system1_v5_koa_2026-12-26/report.html#koa-decisions) · [audit](releases/system1_v5_koa_2026-12-26/koa_audit.json).
 - [REAX 1.5 and same-bank comparisons](releases/system1_v5_reax15_2026-12-23/report.html#reax15) · [audit](releases/system1_v5_reax15_2026-12-23/reax15_audit.json).
 - [Archived December 19 deployment colors](releases/system1_v5_llm_priced_2026-12-19/report.html#model-deployment-key) · [Cost rule and evidence](releases/system1_v5_llm_priced_2026-12-19/llm_priced_decision_models.json) · presentation only; every measurement is unchanged from the Raven-1 partial release.
